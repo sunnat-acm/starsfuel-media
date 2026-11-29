@@ -1,0 +1,38 @@
+[
+ {
+  "title": "Drift Phonk Beat By JH.mp3",
+  "artist": "Johnnie_Holiday",
+  "url": "https://cdn.freesound.org/previews/704/704714_4819210-hq.mp3",
+  "page": "https://freesound.org/people/Johnnie_Holiday/sounds/704714",
+  "source": "freesound",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "duration_s": 51,
+  "attribution": "\"Drift Phonk Beat By JH.mp3\" by Johnnie_Holiday is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+  "file": "01_drift-phonk-beat-by-jh-mp3.mp3"
+ },
+ {
+  "title": "Alexi Action, Dedpled - Negative (Phonk House)",
+  "artist": "Alexi Action",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexi_Action%2C_Dedpled_-_Negative_%28Phonk_House%29.opus",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=153384747",
+  "source": "wikimedia_audio",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "duration_s": 136,
+  "attribution": "\"Alexi Action, Dedpled - Negative (Phonk House)\" by Alexi Action is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/.",
+  "file": "02_alexi-action-dedpled-negative-phonk-house.opus"
+ },
+ {
+  "title": "Alexi Action - Nightmare (Atmospheric Hip-Hop-Phonk)",
+  "artist": "Alexi Action",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Alexi_Action_-_Nightmare_%28Atmospheric_Hip-Hop-Phonk%29.ogg",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=153500680",
+  "source": "wikimedia_audio",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "duration_s": 157,
+  "attribution": "\"Alexi Action - Nightmare (Atmospheric Hip-Hop-Phonk)\" by Alexi Action is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/.",
+  "file": "03_alexi-action-nightmare-atmospheric-hip-hop-phonk.ogg"
+ }
+]
