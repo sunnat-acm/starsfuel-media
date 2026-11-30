@@ -1,0 +1,155 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(../slides/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../slides/inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(../slides/inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(../slides/inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I;color:#fff}
+#bg{position:absolute;inset:-200px}
+#dots{position:absolute;inset:0;opacity:.18;background-image:radial-gradient(circle,#fff 3px,transparent 3.5px);background-size:44px 44px}
+.L{position:absolute;inset:0}
+.st{position:absolute;white-space:nowrap;font-weight:900;letter-spacing:-3px;line-height:.95;color:#fff;-webkit-text-stroke:16px #2A0A1C;paint-order:stroke fill;text-align:center}
+.stk{position:absolute;filter:drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 22px 26px rgba(40,0,20,.35))}
+.card{position:absolute;left:110px;width:860px;border-radius:44px;background:#fff;color:#111;box-shadow:0 40px 90px rgba(40,0,20,.45);overflow:hidden}
+.card .top{display:flex;align-items:center;gap:22px;padding:30px 34px 18px}
+.card .av{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#7FD3FF,#3A7BEA);display:flex;align-items:center;justify-content:center;font:900 38px I;color:#fff}
+.card .nm{font:800 34px I}.card .sub{font:600 24px I;color:#8a8a93;margin-top:2px}
+.card .ph{margin:6px 34px 0;height:330px;border-radius:28px;background:linear-gradient(135deg,#FFD36E,#FF7A9A 55%,#8C6BFF);position:relative;overflow:hidden}
+.card .ph b{position:absolute;left:34px;bottom:28px;font:900 58px I;letter-spacing:-2px;color:#fff;text-shadow:0 6px 20px rgba(0,0,0,.25)}
+.card .tx{padding:22px 34px 6px;font:600 30px/1.35 I;color:#333}
+.card .rx{display:flex;flex-wrap:wrap;gap:14px;padding:16px 34px 30px;min-height:96px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:10px;height:66px;padding:0 22px 0 14px;border-radius:33px;background:#EEF3FF;font:800 30px I;color:#2a5bd7}
+.chip img{width:44px;height:44px}
+.chip.me{background:#3A7BEA;color:#fff}
+.zero{font:700 30px I;color:#9a9aa3}
+.pill{position:absolute;display:flex;align-items:center;gap:22px;height:150px;padding:0 60px 0 24px;border-radius:75px;background:#fff;color:#2A0A1C;font:900 66px I;letter-spacing:-2px;box-shadow:0 30px 60px rgba(40,0,20,.4);white-space:nowrap}
+.pill img{width:108px;height:108px}
+.num{position:absolute;left:0;right:0;text-align:center;font:900 190px I;letter-spacing:-8px;color:#fff;-webkit-text-stroke:18px #2A0A1C;paint-order:stroke fill;font-variant-numeric:tabular-nums}
+.lab{position:absolute;left:0;right:0;text-align:center;font:900 60px I;letter-spacing:-1px;color:#FFE3EE;text-shadow:0 4px 0 #2A0A1C,0 0 18px rgba(42,10,28,.6)}
+#fl{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="v"><div id="bg"></div><div id="dots"></div><div class="L" id="FX"></div>
+ <div class="L" id="S0"></div><div class="L" id="S1"></div><div class="L" id="S2"></div><div class="L" id="S3"></div><div class="L" id="S4"></div><div class="L" id="S5"></div>
+<div id="fl"></div></div>
+<script>
+const D=20.4;
+const B=[0.07,0.93,1.9,2.72,3.72,4.69,5.69,6.71,7.71,8.71,9.68,10.7,11.7,12.7,13.7,14.7,15.72,16.93,17.93,18.92,19.92];
+const ON=[0.07,0.46,0.56,0.67,0.93,1.16,1.56,1.67,1.93,2.07,2.18,2.55,2.69,2.93,3.16,3.46,3.55,3.69,3.92,4.18,4.55,4.69,4.92,5.18,5.46,5.55,5.67,5.92,6.18,6.55,6.69,6.92,7.15,7.55,7.69,7.92,8.17,8.48,8.54,8.68,8.92,9.17,9.43,9.54,9.68,9.91,10.17,10.54,10.7,10.91,11.17,11.42,11.54,11.7,11.91,12.19,12.45,12.56,12.68,12.91,13.17,13.42,13.68,13.91,14.16,14.54,14.7,14.91,15.16,15.42,15.56,15.7,15.93,16.16,16.53,16.67,16.93,17.18,17.41,17.68,17.93,18.18,18.55,18.68,18.93,19.18,19.55,19.68,19.92];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3);
+const bk=x=>{const c=2.2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}; // back out
+const el=x=>x<=0?0:x>=1?1:Math.pow(2,-10*x)*Math.sin((x*10-.75)*2*Math.PI/3)+1; // elastic
+const pulse=(t,ts,len=.22)=>{let m=0;for(const b of ts){const d=t-b;if(d>=0&&d<len)m=Math.max(m,1-d/len)}return m};
+const E=c=>`emoji/${c}.png`,$=id=>document.getElementById(id);
+const AV='../../reaksiya/brand/avatar_main.svg';
+let R=1;const rnd=()=>(R=(R*16807)%2147483647)/2147483647;
+
+// ---------- build DOM ----------
+const POST=(id,top)=>`<div class="card" id="${id}" style="top:${top}px">
+ <div class="top"><div class="av">K</div><div><div class="nm">Kanalingiz</div><div class="sub">1 248 obunachi</div></div></div>
+ <div class="ph"><b>Yangi post</b></div>
+ <div class="tx">Bugungi yangilik — o'qing va fikringizni bildiring.</div>
+ <div class="rx" id="${id}rx"></div></div>`;
+$('S0').innerHTML=`<div class="st" id="h0a" style="left:0;right:0;top:300px;font-size:120px">Postingizda</div>
+ <div class="st" id="h0b" style="left:0;right:0;top:430px;font-size:150px;color:#FF6F9A">reaksiya</div>
+ <div class="st" id="h0c" style="left:0;right:0;top:590px;font-size:150px">yo'qmi?</div>${POST('p0',820)}`;
+$('p0rx').innerHTML=`<span class="zero">Reaksiyalar: 0</span>`;
+$('S1').innerHTML=`<img class="stk" id="lg" src="${AV}" style="left:290px;top:420px;width:500px">
+ <div class="st" id="h1a" style="left:0;right:0;top:1000px;font-size:150px">Reaksiya</div>
+ <div class="st" id="h1b" style="left:0;right:0;top:1150px;font-size:150px;color:#FFE066">bot bor!</div>
+ <div class="lab" id="h1c" style="top:1360px;font-size:50px">kanal va guruhlar uchun</div>`;
+const RX=[['2764','31'],['1f525','24'],['1f44d','19'],['1f60d','15'],['1f389','12'],['1f4af','9'],['1f44f','7'],['1f929','5']];
+$('S2').innerHTML=`<div class="st" id="h2a" style="left:0;right:0;top:250px;font-size:112px">8 ta bot</div>
+ <div class="st" id="h2b" style="left:0;right:0;top:370px;font-size:112px;color:#FFE066">= 8 reaksiya</div>${POST('p2',560)}
+ <div class="lab" id="h2c" style="top:1490px;font-size:54px">har bir postingizga</div>`;
+$('p2rx').innerHTML=RX.map((r,i)=>`<span class="chip${i==0?' me':''}" id="c${i}"><img src="${E(r[0])}"><span id="n${i}">1</span></span>`).join('');
+$('S3').innerHTML=`<div class="lab" style="top:230px;font-size:56px;color:#FFE3EE" id="h3t">Bizga ishonishadi</div>
+ <div class="num" id="u0" style="top:340px">0</div><div class="lab" id="l0" style="top:545px">foydalanuvchi</div>
+ <div class="num" id="u1" style="top:660px">0</div><div class="lab" id="l1" style="top:865px">kanal</div>
+ <div class="num" id="u2" style="top:980px">0</div><div class="lab" id="l2" style="top:1185px">guruh</div>
+ <div id="tot" style="position:absolute;left:90px;right:90px;top:1330px;height:190px;border-radius:95px;background:#FFE066;color:#2A0A1C;display:flex;align-items:center;justify-content:center;gap:24px;font:900 84px I;letter-spacing:-3px;box-shadow:0 30px 60px rgba(40,0,20,.4)">Jami <span id="u3">380 784</span></div>`;
+$('S4').innerHTML=`<div class="st" id="tk" style="left:0;right:0;top:640px;font-size:250px;letter-spacing:-10px;color:#C6FF4A">TEKIN.</div>
+ <div class="lab" id="h4a" style="top:1000px;font-size:66px">Pul yo'q. Obuna yo'q.</div>
+ <div class="lab" id="h4b" style="top:1090px;font-size:66px;color:#FFE066">Premium emoji ham bor.</div>
+ <img class="stk" id="e40" src="${E('1f4af')}" style="left:110px;top:330px;width:190px">
+ <img class="stk" id="e41" src="${E('1f525')}" style="left:790px;top:360px;width:190px">
+ <img class="stk" id="e42" src="${E('1f929')}" style="left:470px;top:1250px;width:160px">`;
+$('S5').innerHTML=`<img class="stk" id="lg5" src="${AV}" style="left:340px;top:300px;width:400px">
+ <div class="st" id="h5a" style="left:0;right:0;top:770px;font-size:120px">Botni admin</div>
+ <div class="st" id="h5b" style="left:0;right:0;top:890px;font-size:120px;color:#FFE066">qiling — tamom.</div>
+ <div class="pill" id="pl" style="left:50%;top:1100px"><img src="${AV}">@ReaksiyaApp</div>
+ <div class="lab" id="h5c" style="top:1300px;font-size:46px;color:#FFE3EE">Telegram'da qidiring · Tekin</div>`;
+// confetti / floating emoji pool
+const POOL=['2764','1f525','1f44d','1f60d','1f389','1f4af','1f44f','1f929','1f970','26a1'];
+let fx='';for(let i=0;i<16;i++)fx+=`<img class="stk" id="f${i}" src="${E(POOL[i%POOL.length])}" style="width:${90+Math.floor(rnd()*70)}px;left:0;top:0;opacity:0">`;
+$('FX').innerHTML=fx;
+const FXP=[...Array(16)].map(()=>({x:rnd()*1000-40,sp:.55+rnd()*.6,ph:rnd(),rot:(rnd()-.5)*50,dx:(rnd()-.5)*160}));
+
+// ---------- helpers ----------
+const S=(el,o,tr)=>{el.style.opacity=o;el.style.transform=tr||''};
+const pop=(el,t,t0,base='')=>{const k=P(t,t0,t0+.38);S(el,t<t0?0:1,`${base} scale(${t<t0?0:bk(k)})`)};
+const slam=(el,t,t0,base='')=>{const k=P(t,t0,t0+.22);S(el,t<t0?0:cl(k*3),`${base} scale(${t<t0?2.4:2.4-1.4*e3(k)}) rotate(${(1-k)*-6}deg)`)};
+const rise=(el,t,t0,base='')=>{const k=eo(P(t,t0,t0+.45));S(el,t<t0?0:k,`${base} translateY(${(1-k)*80}px)`)};
+const fmt=n=>Math.round(n).toLocaleString('en-US').replace(/,/g,' ');
+const scene=t=>t<1.9?0:t<4.69?1:t<8.71?2:t<12.7?3:t<15.72?4:5;
+const BGC=[['#2a2730','#1b1a20','#3a3640'],['#FF4F8B','#FF8A3D','#B83BFF'],['#FF5C93','#FF9F45','#7A5CFF'],['#5B1E6E','#2A0A3C','#C2367E'],['#FF3D7F','#FF7A2E','#FF2E63'],['#FF4F8B','#B83BFF','#FF9A3C']];
+
+window.seek=t=>{
+ const sc=scene(t),c=BGC[sc],bp=pulse(t,B,.3);
+ const a=t*18,bx=Math.sin(t*.7)*120,by=Math.cos(t*.5)*140;
+ $('bg').style.background=`radial-gradient(900px 900px at ${540+bx}px ${600+by}px,${c[1]},transparent 70%),radial-gradient(1000px 1000px at ${800-bx}px ${1700-by}px,${c[2]},transparent 70%),${c[0]}`;
+ $('bg').style.transform=`scale(${1+bp*.025}) rotate(${Math.sin(t*.4)*2}deg)`;
+ $('dots').style.backgroundPosition=`${a}px ${a*.6}px`;$('dots').style.opacity=sc==0?.06:.18;
+ for(let i=0;i<6;i++)$('S'+i).style.display=i==sc?'block':'none';
+ // white flash on scene cuts
+ $('fl').style.opacity=sc==0?0:Math.max(0,.75*(1-P(t,1.9,2.05)))*(t>=1.9&&t<2.1?1:0)+[4.69,8.71,12.7,15.72].reduce((m,b)=>Math.max(m,t>=b&&t<b+.16?.55*(1-(t-b)/.16):0),0);
+ const shake=pulse(t,B,.15)*(sc==4?14:6);
+ $('v').style.transform=`translate(${Math.sin(t*90)*shake}px,${Math.cos(t*77)*shake}px)`;
+
+ if(sc==0){ // sad hook
+  pop($('h0a'),t,0.07);slam($('h0b'),t,0.93);pop($('h0c'),t,1.56);
+  const k=eo(P(t,0.2,0.9));S($('p0'),k,`translateY(${(1-k)*400}px) rotate(${(1-k)*4}deg)`);
+  $('p0').style.filter='grayscale(1)';
+ }
+ if(sc==1){
+  const k=P(t,1.9,2.6);S($('lg'),1,`scale(${el(k)}) rotate(${(1-el(k))*-30+Math.sin(t*3)*4}deg)`);
+  slam($('h1a'),t,2.72);slam($('h1b'),t,3.16);rise($('h1c'),t,3.72);
+  $('lg').style.transform+=` scale(${1+pulse(t,B,.25)*.08})`;
+ }
+ if(sc==2){
+  pop($('h2a'),t,4.69);pop($('h2b'),t,5.18);rise($('h2c'),t,7.71);
+  const k=eo(P(t,4.69,5.1));S($('p2'),k,`translateY(${(1-k)*500}px) scale(${.9+.1*k})`);
+  const hits=ON.filter(x=>x>=5.18&&x<8.6);
+  RX.forEach((r,i)=>{const t0=hits[Math.min(hits.length-1,Math.floor(i*hits.length/8))];const ch=$('c'+i);
+   if(t<t0){ch.style.display='none';return}ch.style.display='inline-flex';
+   const kk=P(t,t0,t0+.35);ch.style.transform=`scale(${bk(kk)})`;
+   const target=+r[1],grow=P(t,t0,8.71+1);$('n'+i).textContent=Math.max(1,Math.round(target*e3(grow)));});
+ }
+ if(sc==3){
+  rise($('h3t'),t,8.71);
+  [[215098,8.71],[148522,9.68],[17164,10.7]].forEach(([n,t0],i)=>{const u=$('u'+i),l=$('l'+i);
+   const k=P(t,t0,t0+.6);S(u,t<t0?0:1,`scale(${t<t0?0:bk(P(t,t0,t0+.3))})`);u.textContent=fmt(n*e3(k));rise(l,t,t0+.1);});
+  const k=P(t,11.7,12.0);S($('tot'),t<11.7?0:1,`scale(${t<11.7?0:bk(k)*(1+pulse(t,B,.2)*.05)})`);
+ }
+ if(sc==4){
+  slam($('tk'),t,12.7);$('tk').style.transform+=` scale(${1+pulse(t,[13.7,14.7],.25)*.12})`;
+  rise($('h4a'),t,13.17);rise($('h4b'),t,13.7);
+  ['e40','e41','e42'].forEach((id,i)=>{const t0=[12.91,13.42,14.16][i];pop($(id),t,t0,`rotate(${[-14,12,-6][i]+Math.sin(t*4+i)*6}deg)`)});
+ }
+ if(sc==5){
+  const k=P(t,15.72,16.4);S($('lg5'),1,`scale(${el(k)*(1+pulse(t,B,.25)*.07)}) rotate(${Math.sin(t*2)*5}deg)`);
+  slam($('h5a'),t,16.16);slam($('h5b'),t,16.67);
+  const kp=P(t,16.93,17.35);S($('pl'),t<16.93?0:1,`translateX(-50%) scale(${t<16.93?0:bk(kp)*(1+pulse(t,B.filter(b=>b>17),.22)*.06)})`);
+  rise($('h5c'),t,17.93);
+ }
+ // emoji rain: S1 burst, S3 total, S4, S5
+ const on=(sc==1&&t>1.9)||(sc==2&&t>7.2)||(sc==3&&t>11.7)||sc==4||sc==5;
+ FXP.forEach((p,i)=>{const f=$('f'+i);if(!on||(sc==5&&i%2)){f.style.opacity=0;return}
+  const y=((t*p.sp*0.9+p.ph)%1);f.style.opacity=.85;
+  f.style.transform=`translate(${p.x+Math.sin(t*2+i)*p.dx*.3}px,${2050-y*2350}px) rotate(${p.rot+t*40*(i%2?1:-1)}deg)`;});
+ // end fade
+ $('v').style.filter=`brightness(${1-P(t,19.9,20.4)})`;
+};
+Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});
+</script></body></html>
