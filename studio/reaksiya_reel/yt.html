@@ -39,11 +39,11 @@ html,body{margin:0;background:#000}*{box-sizing:border-box}
 </style></head><body>
 <div id="v"><div id="bg"></div><canvas id="cv" width="1920" height="1080"></canvas><div id="world"></div><div id="ui"></div><div id="fade"></div></div>
 <script>
-const T=[0,5.92,12.93,19.71,26.56,33.69,40.7,47.72,54.54,61.67,68.71],END=77.7;
-const BT=[0.95,1.93,2.93,3.92,4.92,5.92,6.92,7.92,8.94,9.94,10.94,11.94,12.93,13.93,14.93,15.91,16.72,17.72,18.69,19.71,20.71,21.71,22.69,23.71,24.68,25.57,26.56,27.7,28.7,29.65,30.7,31.72,32.72,33.69,34.69,35.71,36.71,37.71,38.68,39.71,40.7,41.7,42.7,43.72,44.72,45.7,46.7,47.72,48.72,49.71,50.71,51.71,52.69,53.55,54.54,55.64,56.68,57.7,58.56,59.56,60.56,61.67,62.69,63.72,64.71,65.71,66.69,67.71,68.71,69.71,70.68,71.7,72.7,73.7,74.68,75.72,76.72,77.69];
+const T=[0,5.92,13.93,21.71,29.65,37.71,45.7,53.55,61.67,69.71],END=79.7;const MV=1.8,TT=T.map(x=>x+0.6);
+const BT=[0.95,1.93,2.93,3.92,4.92,5.92,6.92,7.92,8.94,9.94,10.94,11.94,12.93,13.93,14.93,15.91,16.72,17.72,18.69,19.71,20.71,21.71,22.69,23.71,24.68,25.57,26.56,27.7,28.7,29.65,30.7,31.72,32.72,33.69,34.69,35.71,36.71,37.71,38.68,39.71,40.7,41.7,42.7,43.72,44.72,45.7,46.7,47.72,48.72,49.71,50.71,51.71,52.69,53.55,54.54,55.64,56.68,57.7,58.56,59.56,60.56,61.67,62.69,63.72,64.71,65.71,66.69,67.71,68.71,69.71,70.68,71.7,72.7,73.7,74.68,75.72,76.72,77.69,78.69,79.7];
 const GAP=1900,X=T.map((_,i)=>960+i*GAP),WW=X[X.length-1]+1200;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
-const eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3),io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const ss=x=>x*x*x*(x*(6*x-15)+10),eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3),io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
 const bk=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const pulse=(t,ts,len=.25)=>{let m=0;for(const b of ts){const d=t-b;if(d>=0&&d<len)m=Math.max(m,1-d/len)}return m};
 const nb=(t0,k=0)=>{const a=BT.filter(b=>b>=t0-0.02);return a[Math.min(k,a.length-1)]};
@@ -60,7 +60,13 @@ const CH=[
  {tag:'HIKOYA',ttl:"Kanal ochdingiz.<br>Post joyladingiz…",sub:"…lekin reaksiya yo'q. Tanish holatmi?",hand:'boshlanishi',
   ph:`<div class="tg" style="background:#d9d9de">${POST('r1','<span style="font:700 16px I;color:#999">Reaksiyalar: 0</span>')}</div>`},
  {tag:'1-QADAM',ttl:'Botni oching',sub:"Telegram'da <b>@ReaksiyaApp</b> ni topib, <b>Start</b> bosing.",hand:'@ReaksiyaApp',
-  ph:`<img src="yt/profile.jpg" style="width:100%;height:100%;object-fit:cover">`},
+  ph:`<div class="tg" style="background:#101114">
+   <div style="display:flex;justify-content:space-between;padding:16px 18px;font:700 22px I;color:#cfd0d6"><span>←</span><span>⋮</span></div>
+   <img src="${AV}" id="pa2" style="display:block;width:118px;margin:0 auto">
+   <div style="text-align:center;font:800 28px I;margin-top:12px">Reaksiya bot</div>
+   <div style="text-align:center;font:600 16px I;color:#8b8d96;margin-top:4px">30 375 oylik foydalanuvchi</div>
+   <div style="display:flex;gap:8px;padding:16px 16px 0">${['Xabar','Ovozli','Ulashish',"To'xtatish"].map(x=>`<div style="flex:1;height:54px;border-radius:12px;background:#1e1f24;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font:700 12px I;color:#dcdde2;position:relative"><i style="position:absolute;top:9px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;border:2.5px solid #dcdde2;display:block"></i>${x}</div>`).join('')}</div>
+   <div id="st2" style="position:absolute;left:16px;right:16px;bottom:16px;height:56px;border-radius:14px;background:#3A7BEA;display:flex;align-items:center;justify-content:center;font:900 20px I;letter-spacing:2px;overflow:hidden">BOSHLASH<i id="rp2" style="position:absolute;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.45);display:block"></i></div></div>`},
  {tag:'2-QADAM',ttl:"8 ta botni qo'shing",sub:"Asosiy bot — qizil, 7 ta yordamchi — yashil.<br><b>@REAKE01BOT … @REAKE08BOT</b>",hand:'8 ta bot',
   ph:`<div class="grid">${[...Array(8)].map((_,i)=>`<div id="g${i}"><img src="${i?AH:AV}">REAKE0${i+1}</div>`).join('')}</div>`},
  {tag:'3-QADAM',ttl:'Admin qiling',sub:"Har bir botga <b>“Xabarlarni boshqarish”</b> ruxsatini bering.",hand:'admin huquqi',
@@ -84,11 +90,13 @@ const CH=[
   ph:`<div class="tg" style="background:radial-gradient(circle at 50% 35%,#6b3bd6,#1b0f3a)"><img id="pe8" src="${E('1f31f')}" style="position:absolute;left:113px;top:60px;width:160px">
    <div style="position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center;gap:12px"><span class="chip me" style="height:52px;font-size:22px;padding:0 18px 0 12px"><img id="sw8" src="${E('2764')}" style="width:36px;height:36px">42</span><span class="chip" style="height:52px;font-size:22px;padding:0 18px 0 12px"><img src="${E('1f31f')}" style="width:36px;height:36px">18</span></div>
    <div style="position:absolute;left:0;right:0;top:322px;text-align:center;font:800 18px I;color:#d9c8ff;letter-spacing:2px">PREMIUM EMOJI</div></div>`},
- {tag:'NATIJA',ttl:'Jami 380 784',sub:"215 098 foydalanuvchi<br>148 522 kanal · 17 164 guruh<br><b>Hammasi tekin.</b>",hand:'tekin!',
-  ph:`<div class="tg" style="background:linear-gradient(160deg,#FF7A9A,#8C3BFF)"><div style="position:absolute;left:0;right:0;top:92px;text-align:center;font:900 22px I;letter-spacing:4px;opacity:.9">JAMI</div>
-   <div id="n9" style="position:absolute;left:0;right:0;top:128px;text-align:center;font:900 86px I;letter-spacing:-3px">0</div>
-   <div style="position:absolute;left:0;right:0;top:250px;text-align:center"><span style="display:inline-block;background:#C6FF4A;color:#1b2a00;font:900 40px I;border-radius:30px;padding:10px 30px;letter-spacing:2px" id="tk9">TEKIN</span></div></div>`},
- {tag:'BOSHLANG',ttl:"Hoziroq sinab ko'ring",sub:"To'liq qo'llanma:<br><b>telegra.ph/REAKSIYA-BOT-09-16</b>",hand:'Reaksiya bot',ph:`<div class="tg" style="background:radial-gradient(circle,#ff8aa8,#c2366e)"><img src="${AV}" id="lg10" style="position:absolute;left:73px;top:73px;width:240px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.3))"></div>`}
+ {tag:'RAHMAT',ttl:"Bizni tanlaganingiz<br>uchun rahmat!",sub:"To'liq qo'llanma:<br><b>telegra.ph/REAKSIYA-BOT-09-16</b>",hand:'birgamiz ♥',
+  ph:`<div class="tg" style="background:linear-gradient(160deg,#FF7A9A,#8C3BFF)"><div style="display:flex;align-items:center;justify-content:center;gap:10px;padding-top:20px;font:900 18px I;letter-spacing:3px;opacity:.92"><img src="${AV}" style="width:34px">REAKSIYA BOT</div>
+   <div style="text-align:center;font:800 16px I;letter-spacing:3px;margin-top:8px;opacity:.85">JAMI</div>
+   <div id="n9" style="text-align:center;font:900 62px I;letter-spacing:-3px;line-height:1">0</div>
+   <div style="margin:10px 22px 0;border-radius:18px;background:rgba(255,255,255,.16);padding:6px 16px">
+   ${[['1f464','215098','foydalanuvchi'],['1f4e2','148522','kanal'],['1f465','17164','guruh']].map((r,j)=>`<div id="sr${j}" style="display:flex;align-items:center;gap:12px;padding:6px 0;${j<2?'border-bottom:1px solid rgba(255,255,255,.2);':''}font:700 19px I"><img src="${E(r[0])}" style="width:30px"><span style="flex:1">${r[2]}</span><b id="sv${j}" data-n="${r[1]}" style="font:900 24px I">0</b></div>`).join('')}</div>
+   <div style="text-align:center;margin-top:10px"><span id="tk9" style="display:inline-block;background:#C6FF4A;color:#1b2a00;font:900 22px I;border-radius:20px;padding:6px 20px;letter-spacing:2px">TEKIN</span></div></div>`}
 ];
 // clip svg
 const CLIP=`<svg class="clip" viewBox="0 0 84 70"><path d="M26 34 C 24 6, 60 6, 58 34" fill="none" stroke="#e8e8ee" stroke-width="5"/><path d="M33 34 C 32 16, 52 16, 51 34" fill="none" stroke="#bdbdc6" stroke-width="4"/><rect x="10" y="32" width="64" height="34" rx="5" fill="#141418"/><rect x="10" y="32" width="64" height="8" rx="3" fill="#2a2a30"/></svg>`;
@@ -104,20 +112,20 @@ for(let i=1;i<CH.length;i++){const c=CH[i],px=X[i]-420;
  [[-250,-60,-30],[200,200,30],[-250,160,190]].forEach((s,j)=>W+=`<svg id="sp${i}${j}" style="position:absolute;left:${px+s[0]-30}px;top:${yL(px)+36+260+s[1]-30}px;width:60px;height:60px;transform:rotate(${s[2]}deg)" viewBox="0 0 60 60"><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M30 6v14"/><path d="M10 22l10 8"/><path d="M50 22l-10 8"/></g></svg>`);
 }
 $('world').innerHTML=W;
-$('k10').insertAdjacentHTML('beforeend',`<div id="o1" style="display:inline-flex;align-items:center;gap:18px;height:100px;margin-top:34px;padding:0 42px 0 14px;border-radius:50px;background:#fff;color:#2A0A2C;font:900 52px I;letter-spacing:-1.5px;box-shadow:0 24px 50px rgba(20,0,40,.35)"><img src="${AV}" style="width:74px">@ReaksiyaApp</div>`);
+$('k9').insertAdjacentHTML('beforeend',`<div id="o1" style="display:inline-flex;align-items:center;gap:18px;height:100px;margin-top:34px;padding:0 42px 0 14px;border-radius:50px;background:#fff;color:#2A0A2C;font:900 52px I;letter-spacing:-1.5px;box-shadow:0 24px 50px rgba(20,0,40,.35)"><img src="${AV}" style="width:74px">@ReaksiyaApp</div>`);
 $('ui').innerHTML=`<svg id="pl" style="position:absolute;left:0;top:0;width:130px;height:110px" viewBox="0 0 130 110"><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 52 L122 8 L84 100 L62 64 Z"/><path d="M62 64 L122 8"/><path d="M62 64 L60 92 L74 76"/></g></svg>
  <div id="sb" style="position:absolute;right:56px;bottom:48px;display:flex;align-items:center;gap:14px;height:64px;padding:0 26px 0 12px;border-radius:32px;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);font:800 26px I"><img src="${AV}" style="width:44px">@ReaksiyaApp</div>`;
 // split title/sub words for reveal
-for(let i=1;i<=10;i++)['kh','ks'].forEach(p=>{const el=$(p+i);el.innerHTML=el.innerHTML.split(/(<br>|<b>.*?<\/b>|\s+)/).map(s=>!s||/^\s+$/.test(s)||s=='<br>'?s:`<span class="w">${s}</span>`).join('')});
+for(let i=1;i<CH.length;i++)['kh','ks'].forEach(p=>{const el=$(p+i);el.innerHTML=el.innerHTML.split(/(<br>|<b>.*?<\/b>|\s+)/).map(s=>!s||/^\s+$/.test(s)||s=='<br>'?s:`<span class="w">${s}</span>`).join('')});
 
 const cv=$('cv'),cx=cv.getContext('2d');
 const S=(el,o,tr)=>{el.style.opacity=o;if(tr!==undefined)el.style.transform=tr};
-const camAt=t=>{let i=0;while(i<T.length-1&&t>=T[i+1])i++;if(i==0)return X[0];const k=io(P(t,T[i],T[i]+1.3));return X[i-1]+(X[i]-X[i-1])*k};
+const camAt=t=>{let i=0;while(i<T.length-1&&t>=T[i+1])i++;if(i==0)return X[0];const k=ss(P(t,T[i],T[i]+MV));return X[i-1]+(X[i]-X[i-1])*k};
 
 window.seek=t=>{
  const cam=camAt(t),ox=cam-960;
  let ci=0;while(ci<T.length-1&&t>=T[ci+1])ci++;
- const lt=t-T[ci],moving=ci>0&&lt<1.3;
+ const lt=t-T[ci],moving=ci>0&&lt<MV;
  $('world').style.transform=`translateX(${-ox}px)`;
  // background
  const u0=ox/WW,u1=(ox+1920)/WW;
@@ -137,7 +145,7 @@ window.seek=t=>{
  path();cx.strokeStyle=`rgba(255,${200-80*u0},${200},.55)`;cx.lineWidth=18+bp*10;cx.shadowColor='rgba(255,180,230,1)';cx.shadowBlur=40+bp*30;cx.stroke();
  path();cx.shadowBlur=12;cx.shadowColor='#fff';cx.strokeStyle='#fff';cx.lineWidth=5;cx.stroke();cx.shadowBlur=0;
  // plane + dashed loop trail
- const surge=moving?Math.sin(P(t,T[ci],T[ci]+1.3)*Math.PI):0;
+ const surge=moving?Math.sin(P(t,T[ci],T[ci]+MV)*Math.PI):0;
  const intro=t<2.3?e3(draw):1;
  const px=t<2.3?-200+1700*intro:1500+40*Math.sin(t*.8)+120*surge, py=150+24*Math.sin(t*1.3)-40*surge;
  $('pl').style.transform=`translate(${px}px,${py}px) rotate(${-8-12*surge+4*Math.sin(t*1.3)}deg)`;
@@ -150,31 +158,33 @@ window.seek=t=>{
   S($('it1'),eo(k2),`translateY(${(1-eo(k2))*60}px)`);S($('it2'),eo(k3),`translateY(${(1-eo(k3))*40}px)`);}
  // chapters
  for(let i=1;i<CH.length;i++){
-  const p=$('p'+i),l=t-T[i],ar=T[i]+1.0;
+  const p=$('p'+i),l=t-T[i],ar=T[i]+MV*0.85;
   if(Math.abs(X[i]-cam)>2600){p.style.display='none';continue}p.style.display='block';
-  const la=t-ar,sw=la<0?(t>T[i]-0.4&&i==ci?-14*P(t,T[i]-0.4,ar):0):14*Math.exp(-la*2.2)*Math.cos(la*7);
-  p.style.transform=`rotate(${(i==ci||i==ci+1?sw:0)+1.4*Math.sin(t*1.2+i)}deg) scale(1.18)`;
+  const la=t-ar,sw=la<0?-10*Math.sin(Math.PI/2*P(t,T[i],ar)):10*Math.exp(-la*1.8)*Math.cos(la*6);
+  p.style.transform=`rotate(${(t>=T[i]?sw:0)+1.4*Math.sin(t*1.2+i)}deg) scale(1.18)`;
   [0,1,2].forEach(j=>{const s=$('sp'+i+j),k=P(t,nb(ar,0)+j*.08,nb(ar,0)+j*.08+.35);s.style.opacity=k>0&&k<1?1-Math.pow(k,3):0;s.style.transform=s.style.transform.replace(/scale\([^)]*\)/,'')+` scale(${.4+.9*e3(k)})`});
-  {const t1=nb(T[i]+0.9,0),t2=nb(T[i]+0.9,1),t3=nb(T[i]+0.9,2);
+  {const t1=nb(T[i]+1.4,0),t2=nb(T[i]+1.4,1),t3=nb(T[i]+1.4,2);
    const a=P(t,t1,t1+.35);S($('kt'+i),t<t1?0:1,`scale(${t<t1?0:bk(a)})`);
    [...$('kh'+i).querySelectorAll('.w')].forEach((w,j)=>{const k=eo(P(t,t2+j*.07,t2+j*.07+.45));S(w,k,`translateY(${(1-k)*50}px)`)});
    [...$('ks'+i).querySelectorAll('.w')].forEach((w,j)=>{const k=eo(P(t,t3+j*.03,t3+j*.03+.4));S(w,k,`translateY(${(1-k)*24}px)`)});}
  }
  // chapter inner animations
- {const l=t-T[3];for(let j=0;j<8;j++){const k=P(l,1.2+j*.18,1.5+j*.18);S($('g'+j),cl(k*2),`scale(${l<1.2+j*.18?0:bk(k)})`)}}
- {const k=P(t,T[4]+2.9,T[4]+3.2);$('tk4').style.transform=`translateX(${24*e3(k)}px)`;$('tg4').style.background=k>0?`rgba(52,199,89,${k})`:'#3a3b42';
-  $('hl').style.background=`rgba(58,123,234,${.25*pulse(t,[T[4]+3.0,T[4]+4.0],.9)})`;$('sv4').style.transform=`scale(${1-.05*pulse(t,[T[4]+4.6],.3)})`;}
- {const k=P(t,T[5]+2.9,T[5]+3.2);[0,1,2].forEach(j=>{$('rb'+j).style.borderColor=j==0&&k>0?'#3A7BEA':'#555';$('rb'+j).style.boxShadow=j==0&&k>0?`inset 0 0 0 ${7*e3(k)}px #3A7BEA`:'none'});
-  [...$('em5').children].forEach((e,j)=>{const kk=P(t,T[5]+3.4+j*.12,T[5]+3.7+j*.12);e.style.transform=`scale(${t<T[5]+3.4+j*.12?.0:bk(kk)})`});}
- {const hits=BT.filter(b=>b>T[6]+1.4&&b<T[7]).concat([]);RX.forEach((r,j)=>{const t0=T[6]+1.6+j*.45,c=$('c6'+j);c.style.display=t<t0?'none':'inline-flex';c.style.transform=`scale(${bk(P(t,t0,t0+.3))})`;$('n6'+j).textContent=Math.max(1,Math.round(r[1]*e3(P(t,t0,T[7]))))});}
- {const k=P(t,T[7]+1.4,T[7]+1.8),k2=P(t,T[7]+2.4,T[7]+2.8);S($('b7'),eo(k),`translateY(${(1-eo(k))*30}px)`);S($('l7'),eo(k2),`translateY(${(1-eo(k2))*30}px)`);
-  RX.slice(0,5).forEach((r,j)=>{const t0=T[7]+3.6+j*.3;S($('c7'+j),t<t0?0:1,`scale(${t<t0?0:bk(P(t,t0,t0+.3))})`)});}
- {const l=t-T[8];$('pe8').style.transform=`scale(${1+.12*pulse(t,BT,.35)}) rotate(${Math.sin(t*2)*8}deg)`;$('sw8').src=E(l>3.9?'1f525':'2764');$('sw8').style.transform=`scale(${l>3.9?bk(P(l,3.9,4.2)):1})`;}
- {const k=P(t,T[9]+1.2,T[9]+3.2);$('n9').textContent=Math.round(380784*e3(k)).toLocaleString('en-US').replace(/,/g,' ');$('tk9').style.transform=`scale(${t<T[9]+3.4?0:bk(P(t,T[9]+3.4,T[9]+3.7))*(1+.06*pulse(t,BT,.25))})`;}
- {$('lg10').style.transform=`scale(${1+.06*pulse(t,BT,.3)}) rotate(${Math.sin(t*1.5)*5}deg)`;const k1=P(t,nb(T[10]+1.2),nb(T[10]+1.2)+.4),k2=P(t,nb(T[10]+1.2,1),nb(T[10]+1.2,1)+.5);
-  const t4=nb(T[10]+0.9,3);S($('o1'),t<t4?0:1,`scale(${t<t4?0:bk(P(t,t4,t4+.35))*(1+.04*pulse(t,BT,.25))})`);}
+ {const l=t-TT[3];for(let j=0;j<8;j++){const k=P(l,1.2+j*.18,1.5+j*.18);S($('g'+j),cl(k*2),`scale(${l<1.2+j*.18?0:bk(k)})`)}}
+ {const k=P(t,TT[4]+2.9,TT[4]+3.2);$('tk4').style.transform=`translateX(${24*e3(k)}px)`;$('tg4').style.background=k>0?`rgba(52,199,89,${k})`:'#3a3b42';
+  $('hl').style.background=`rgba(58,123,234,${.25*pulse(t,[TT[4]+3.0,TT[4]+4.0],.9)})`;$('sv4').style.transform=`scale(${1-.05*pulse(t,[TT[4]+4.6],.3)})`;}
+ {const k=P(t,TT[5]+2.9,TT[5]+3.2);[0,1,2].forEach(j=>{$('rb'+j).style.borderColor=j==0&&k>0?'#3A7BEA':'#555';$('rb'+j).style.boxShadow=j==0&&k>0?`inset 0 0 0 ${7*e3(k)}px #3A7BEA`:'none'});
+  [...$('em5').children].forEach((e,j)=>{const kk=P(t,TT[5]+3.4+j*.12,TT[5]+3.7+j*.12);e.style.transform=`scale(${t<TT[5]+3.4+j*.12?.0:bk(kk)})`});}
+ {const hits=BT.filter(b=>b>TT[6]+1.4&&b<T[7]).concat([]);RX.forEach((r,j)=>{const t0=TT[6]+1.6+j*.45,c=$('c6'+j);c.style.display=t<t0?'none':'inline-flex';c.style.transform=`scale(${bk(P(t,t0,t0+.3))})`;$('n6'+j).textContent=Math.max(1,Math.round(r[1]*e3(P(t,t0,T[7]))))});}
+ {const k=P(t,TT[7]+1.4,TT[7]+1.8),k2=P(t,TT[7]+2.4,TT[7]+2.8);S($('b7'),eo(k),`translateY(${(1-eo(k))*30}px)`);S($('l7'),eo(k2),`translateY(${(1-eo(k2))*30}px)`);
+  RX.slice(0,5).forEach((r,j)=>{const t0=TT[7]+3.6+j*.3;S($('c7'+j),t<t0?0:1,`scale(${t<t0?0:bk(P(t,t0,t0+.3))})`)});}
+ {const l=t-TT[8];$('pe8').style.transform=`scale(${1+.12*pulse(t,BT,.35)}) rotate(${Math.sin(t*2)*8}deg)`;$('sw8').src=E(l>3.9?'1f525':'2764');$('sw8').style.transform=`scale(${l>3.9?bk(P(l,3.9,4.2)):1})`;}
+ {const F=TT[9],k=P(t,F+1.0,F+3.0);$('n9').textContent=Math.round(380784*e3(k)).toLocaleString('en-US').replace(/,/g,' ');
+  [0,1,2].forEach(j=>{const v=$('sv'+j),kk=P(t,F+1.4+j*.35,F+2.8+j*.35);v.textContent=Math.round(+v.dataset.n*e3(kk)).toLocaleString('en-US').replace(/,/g,' ');S($('sr'+j),cl(kk*4),`translateX(${(1-eo(cl(kk*2)))*30}px)`)});
+  $('tk9').style.transform=`scale(${t<F+3.4?0:bk(P(t,F+3.4,F+3.7))*(1+.06*pulse(t,BT,.25))})`;
+  const t4=nb(T[9]+1.4,3);S($('o1'),t<t4?0:1,`scale(${t<t4?0:bk(P(t,t4,t4+.35))*(1+.04*pulse(t,BT,.25))})`);}
+ {const tp=TT[2]+2.6,k=P(t,tp,tp+.6);$('rp2').style.transform=`scale(${t<tp?0:12*e3(k)})`;$('rp2').style.opacity=t<tp?0:1-k;$('st2').style.transform=`scale(${1-.05*pulse(t,[tp],.3)})`;$('pa2').style.transform=`scale(${1+.05*pulse(t,BT,.3)})`;}
  // persistent badge
- $('sb').style.opacity=t>3.5&&t<T[10]?1:0;
+ $('sb').style.opacity=cl((t-3.5)*3)*(1-P(t,T[9],T[9]+1));
  $('fade').style.opacity=Math.max(1-P(t,0,.6),P(t,END-1.2,END));
 };
 Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});

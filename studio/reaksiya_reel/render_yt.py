@@ -15,4 +15,4 @@ with sync_playwright() as p:
     else:
         a,z=int(sys.argv[2]),int(sys.argv[3]);os.makedirs(OUT+'/fr',exist_ok=True)
         for f in range(a,z):
-            pg.evaluate(f'seek({f/30})');pg.screenshot(path=f'{OUT}/fr/{f:05d}.jpg',type='jpeg',quality=92)
+            pg.evaluate(f'seek({f/60})');pg.screenshot(path=f'{OUT}/fr/{f:05d}.jpg',type='jpeg',quality=92)
