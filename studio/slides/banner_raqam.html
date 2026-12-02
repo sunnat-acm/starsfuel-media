@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:radial-gradient(800px 600px at 85% 8%,rgba(124,196,72,.35),transparent 65%),radial-gradient(700px 600px at 5% 100%,rgba(42,157,244,.30),transparent 65%),linear-gradient(170deg,#141a14,#0e1110 55%,#0b0e12)}
+.grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .2 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}
+.a{position:absolute}
+.hd{left:60px;right:60px;top:52px;display:flex;justify-content:space-between;align-items:center;font:800 22px I;letter-spacing:3.5px}
+.hd .l{display:flex;align-items:center;gap:14px}.hd img{width:44px}
+.hd .r{color:rgba(255,255,255,.6)}
+.tag{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 24px 0 8px;border-radius:28px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.16);font:800 21px I;letter-spacing:2.5px}
+.tag img{width:42px}
+.h{font:900 138px I;letter-spacing:-6px;line-height:.9}
+.g{color:#8BD14F}
+.lead{font:600 36px/1.35 I;color:rgba(255,255,255,.78)}.lead b{color:#fff;font-weight:900}
+.cards{left:60px;right:60px;top:690px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.c{border-radius:28px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);padding:20px 8px 18px;text-align:center;backdrop-filter:blur(16px)}
+.c img{width:92px;height:92px;display:block;margin:0 auto}
+.c .n{font:800 22px I;margin-top:10px;letter-spacing:-.3px;white-space:nowrap}
+.c .cc{font:700 16px I;color:rgba(255,255,255,.5);margin-top:2px;letter-spacing:2px}
+.c .ok{display:inline-flex;align-items:center;gap:6px;margin-top:12px;height:34px;padding:0 12px;border-radius:17px;background:rgba(139,209,79,.16);border:1.5px solid rgba(139,209,79,.5);color:#9EE05E;font:800 15px I;letter-spacing:1px}
+.feat{left:60px;right:60px;top:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.f{display:flex;align-items:center;gap:16px;border-radius:26px;padding:18px;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.1)}
+.f .t{width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;flex:none}
+.f .t img{width:46px}
+.f b{display:block;font:800 25px I;letter-spacing:-.5px}.f span{font:600 18px I;color:rgba(255,255,255,.6)}
+.cta{left:60px;right:60px;top:1140px;height:130px;border-radius:65px;background:#8BD14F;color:#10200a;display:flex;align-items:center;padding:0 16px 0 18px;gap:20px;box-shadow:0 30px 60px rgba(139,209,79,.25)}
+.cta .lg{width:98px;height:98px;border-radius:50%;background:#10200a;display:flex;align-items:center;justify-content:center}
+.cta .lg img{width:58px}
+.cta .tx{flex:1}.cta .tx b{display:block;font:900 46px I;letter-spacing:-1.5px}.cta .tx span{font:700 21px I;opacity:.75}
+.cta .ar{width:98px;height:98px;border-radius:50%;background:#10200a;color:#8BD14F;display:flex;align-items:center;justify-content:center;font:900 44px I}
+.ic{filter:drop-shadow(0 26px 34px rgba(0,0,0,.5))}
+</style></head><body>
+<div id="b"><div class="grain"></div>
+ <div class="a hd"><div class="l"><img src="../../brand/logo_white.png">STARSFUEL</div><div class="r">@STARSFUELAPP</div></div>
+ <div class="a" style="left:60px;top:150px"><span class="tag"><img src="../tg_icons/ios/png/ios_086.png">TELEGRAM AKKAUNT</span></div>
+ <div class="a h" style="left:60px;top:240px">Raqamlar<br><span class="g">to'ldirildi!</span></div>
+ <div class="a lead" style="left:60px;top:520px;width:640px">Bemalol xarid qiling — har bir raqam <b>10 000 so'm.</b></div>
+ <img class="a ic" src="../tg_icons/ios/png/ios_044.png" style="left:770px;top:170px;width:230px;transform:rotate(10deg)">
+ <img class="a ic" src="../tg_icons/ios/png/ios_042.png" style="left:900px;top:380px;width:120px;transform:rotate(-8deg)">
+ <img class="a ic" src="../tg_icons/ios/png/ios_092.png" style="left:760px;top:440px;width:110px;transform:rotate(6deg)">
+ <div class="a cards" id="cards"></div>
+ <div class="a feat">
+  <div class="f"><div class="t" style="background:linear-gradient(135deg,#2AABEE,#1E7FD0)"><img src="../tg_icons/android/png/android_199.png"></div><div><b>SMS kod</b><span>WebApp'da</span></div></div>
+  <div class="f"><div class="t" style="background:linear-gradient(135deg,#8BD14F,#4E9B2A)"><img src="../tg_icons/android/png/android_174.png"></div><div><b>Karta bilan</b><span>qulay to'lov</span></div></div>
+  <div class="f"><div class="t" style="background:linear-gradient(135deg,#FF9F45,#E5623A)"><img src="../tg_icons/android/png/android_243.png"></div><div><b>5 ta davlat</b><span>tanlang</span></div></div>
+ </div>
+ <div class="a cta"><div class="lg"><img src="../../brand/logo_white.png"></div><div class="tx"><b>@StarsFuelApp</b><span>Xizmatlar → Telegram Akkaunt</span></div><div class="ar">→</div></div>
+</div>
+<script>
+const C=[['1f1fa-1f1f8','AQSh','US'],['1f1e7-1f1e9','Bangladesh','BD'],['1f1e8-1f1f4','Kolumbiya','CO'],['1f1ee-1f1e9','Indoneziya','ID'],['1f1f2-1f1f2','Myanma','MM']];
+document.getElementById('cards').innerHTML=C.map(c=>`<div class="c"><img src="flags160/${c[0]}.png"><div class="n">${c[1]}</div><div class="cc">${c[2]}</div><div class="ok">✓ MAVJUD</div></div>`).join('');
+Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.fonts.ready).then(()=>window.ready=true);
+</script></body></html>
