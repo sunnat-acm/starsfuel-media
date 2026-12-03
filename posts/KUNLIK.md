@@ -1,0 +1,31 @@
+# StarsFuel kunlik postlar (har kuni 09:00 va 18:00, Asia/Tashkent)
+
+Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Instagram (Buffer) + Telegram kanal @starsFuel (GitHub navbat). Oddiy Telegram xabar (rich emas).
+
+## Qoidalar
+- Faqat haqiqiy narxlar: 50 Stars 11 000; 100 Stars 22 000; Premium 1 oy 45 000 (admin orqali), 3/6/12 oy 190 000 / 250 000 / 400 000; Telegram raqam 10 000; MLBB olmos 9 967 so'mdan. Gift, NFT, PUBG UC, Free Fire — narx yozilmaydi ("botda").
+- Bot: @StarsFuelApp, havola https://t.me/StarsFuelApp?start=true. Instagramda @ siz "StarsFuelApp — havola bio'da", ≤5 heshteg.
+- Rasmiy logo (brand/), static. Emoji o'rniga iOS/Android ikonlar (studio/tg_icons/*/png). Pul/kupyura taqlidi yo'q. Model krediti yozilmaydi. Yolg'on statistika/sharh yo'q.
+- Har safar oldingi postlardan BOSHQA g'oya va uslub (pastdagi jurnalga qarang).
+- Rasmlar posts/ ga commit; Instagram URL: https://raw.githubusercontent.com/sunnat-acm/starsfuel-media/<full_sha>/posts/<fayl> (jsDelivr yangi commitlarda ishlamayapti).
+- Instagram: mcp Buffer create_post, channel 6adee5532f1f5ed648d4ac12, schedulingType automatic, mode customScheduled, dueAt aniq 09:00 yoki 18:00 (+05:00), metadata instagram {type: post, shouldShareToFeed: true, isAiGenerated: true}.
+- Telegram: telegram/queue/<YYYY-MM-DD_HHMM_nom>.json, type photo/album, send_at aniq 09:00 yoki 18:00 +05:00, tugma "⭐ Botga kirish".
+
+## G'oya banki (ishlatilmaganlari)
+- "Bilasizmi?" fakt kartasi (Stars nima uchun kerak)
+- Premium imkoniyatlari ro'yxati (Telegram Premium nimalar beradi)
+- Savol-javob (FAQ) karusel: to'lov qanday, qancha vaqt, xavfsizmi
+- "Do'stingizga sovg'a" — Gift/Stars sovg'a qilish g'oyasi
+- Hafta kunlari mavzusi (Dushanba motivatsiya, Juma o'yinlar donati)
+- Taqqoslash: "Odatiy yo'l vs StarsFuel" (karta bilan, bot ichida)
+- MLBB / o'yin donati banneri
+- Telegram raqam: qaysi davlatlar mavjud
+- Mini qo'llanma 3 qadam (karusel)
+- Chiptaga/kvitansiyaga o'xshamagan "chek" uslubi YO'Q (yolg'on hujjat bo'lmasin)
+
+## Jurnal (eng yangisi pastda)
+- 2026-11-20: editorial 5 slayd (krem/terrakota) — IG
+- 2026-11-20: panorama 4 slayd (ulangan) — IG
+- 2026-11-22: chat uslubida 3 slayd — IG
+- 2026-12-02: "Raqamlar to'ldirildi" banneri
+- 2026-12-03 15:30: "Menyu" (restoran menyusi uslubi) — IG + TG
