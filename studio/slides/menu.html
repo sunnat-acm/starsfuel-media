@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:PF;font-weight:900;font-style:italic;src:url(../poster/playfair-display-latin-900-italic.woff2)}
+@font-face{font-family:PF;font-weight:700;font-style:italic;src:url(../poster/playfair-display-latin-700-italic.woff2)}
+@font-face{font-family:PN;font-weight:900;src:url(../poster/playfair-display-latin-900-normal.woff2)}
+@font-face{font-family:SM;font-weight:700;src:url(../poster/space-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:#2A160F;font-family:I}
+.paper{position:absolute;left:70px;top:70px;width:940px;height:1210px;background:#FBF4EE;border-radius:14px;box-shadow:0 40px 80px rgba(0,0,0,.5);color:#2A160F;padding:52px 70px}
+.paper:before{content:"";position:absolute;inset:18px;border:2px solid #B06750;border-radius:8px;pointer-events:none}
+.paper:after{content:"";position:absolute;inset:26px;border:1px solid rgba(176,103,80,.5);border-radius:6px;pointer-events:none}
+.tex{position:absolute;inset:0;border-radius:14px;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .13 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+.top{text-align:center;position:relative}
+.top img{width:58px}
+.br{font:800 20px I;letter-spacing:8px;color:#B06750;margin-top:12px}
+.t{font:900 124px PN;letter-spacing:-2px;line-height:.9;margin-top:10px}
+.st{font:700 italic 36px PF;color:#B06750;margin-top:6px}
+.orn{display:flex;align-items:center;gap:18px;justify-content:center;margin:12px 0 4px;color:#B06750;font:900 22px I}
+.orn i{flex:none;width:150px;height:2px;background:#B06750;display:block}
+.sec{font:900 19px I;letter-spacing:5px;color:#B06750;margin:16px 0 2px;display:flex;align-items:center;gap:12px}
+.sec img{width:40px}
+.it{display:flex;align-items:baseline;gap:12px;font:800 30px I;letter-spacing:-.5px;padding:6px 0}
+.it .dot{flex:1;border-bottom:3px dotted rgba(42,22,15,.35);transform:translateY(-8px)}
+.it .p{font:700 31px SM;letter-spacing:-1px;white-space:nowrap}
+.it small{font:700 16px I;letter-spacing:2px;color:#fff;background:#B06750;border-radius:10px;padding:4px 9px;margin-left:10px;transform:translateY(-5px);display:inline-block}
+.ft{position:absolute;left:70px;right:70px;bottom:62px;display:flex;align-items:center;justify-content:space-between;border-top:2px solid #B06750;padding-top:22px}
+.ft .q{font:700 italic 30px PF;color:#2A160F}
+.ft .h{display:flex;align-items:center;gap:12px;height:68px;padding:0 26px 0 10px;border-radius:34px;background:#2A160F;color:#FBF4EE;font:900 28px I}
+.ft .h img{width:50px}
+.stamp{position:absolute;right:60px;top:66px;width:150px;height:150px;border-radius:50%;border:4px solid #B06750;color:#B06750;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(14deg);font:900 18px I;letter-spacing:2px;text-align:center;line-height:1.2;opacity:.9}
+.stamp b{font:900 italic 34px PF;letter-spacing:0}
+</style></head><body>
+<div id="b"><div class="paper"><div class="tex"></div>
+ <div class="top"><img src="../../brand/logo_terracotta.svg"><div class="br">STARSFUEL</div>
+  <div class="t">Menyu</div><div class="st">Telegram uchun — bugungi tanlov</div></div>
+ <div class="orn"><i></i>✦<i></i></div>
+ <div class="stamp">KARTA<b>bilan</b>TO'LOV</div>
+ <div class="sec"><img src="../tg_icons/ios/png/ios_093.png">STARS</div>
+ <div class="it">50 Stars<span class="dot"></span><span class="p">11 000</span></div>
+ <div class="it">100 Stars<span class="dot"></span><span class="p">22 000</span></div>
+ <div class="sec"><img src="../tg_icons/ios/png/ios_077.png">PREMIUM</div>
+ <div class="it">1 oy<small>ADMIN ORQALI</small><span class="dot"></span><span class="p">45 000</span></div>
+ <div class="it">3 oy<span class="dot"></span><span class="p">190 000</span></div>
+ <div class="it">6 oy · 12 oy<span class="dot"></span><span class="p">250 000 · 400 000</span></div>
+ <div class="sec"><img src="../tg_icons/ios/png/ios_044.png">YANA</div>
+ <div class="it">Telegram raqam<span class="dot"></span><span class="p">10 000</span></div>
+ <div class="it">MLBB olmos<span class="dot"></span><span class="p">9 967 dan</span></div>
+ <div class="it">Gift · NFT · PUBG UC · Free Fire<span class="dot"></span><span class="p">botda</span></div>
+ <div class="ft"><div class="q">narxlar so'mda ✦</div><div class="h"><img src="../../brand/logo_white.png">@StarsFuelApp</div></div>
+</div></div>
+<script>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.fonts.ready).then(()=>window.ready=true);</script>
+</body></html>
