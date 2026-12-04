@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:JM;font-weight:500;src:url(jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:JM;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#FFF4E6;
+ background:radial-gradient(900px 700px at 50% 38%,#8E1F2E 0%,#5A0F1C 55%,#2E0710 100%)}
+/* snow dots */
+#b:before{content:"";position:absolute;inset:0;opacity:.18;
+ background-image:radial-gradient(circle,#fff 1.6px,transparent 2px),radial-gradient(circle,#fff 1px,transparent 1.5px);
+ background-size:120px 120px,70px 70px;background-position:0 0,35px 40px}
+.top{position:absolute;left:72px;right:72px;top:60px;display:flex;justify-content:space-between;align-items:center}
+.top .l{display:flex;align-items:center;gap:14px;font:900 26px I;letter-spacing:5px}
+.top .l img{width:58px}
+.top .tag{font:700 20px JM;letter-spacing:3px;color:#F5C76B;border:2px solid #F5C76B;border-radius:30px;padding:8px 18px}
+h1{position:absolute;left:72px;right:72px;top:160px;margin:0;font:900 92px/1 I;letter-spacing:-3.5px;text-align:center}
+h1 span{color:#F5C76B}
+.sub{position:absolute;left:120px;right:120px;top:368px;text-align:center;font:600 29px/1.35 I;color:#F3D9C8}
+/* envelope behind */
+.env{position:absolute;left:150px;top:520px;width:780px;height:520px;background:#E9D3B5;border-radius:18px;transform:rotate(-5deg);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.env:after{content:"";position:absolute;left:0;right:0;top:0;height:260px;background:#DCC09B;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:18px 18px 0 0}
+/* card */
+.card{position:absolute;left:160px;top:500px;width:760px;height:560px;background:#FFFBF4;color:#3A0A14;border-radius:22px;transform:rotate(3deg);box-shadow:0 40px 80px rgba(0,0,0,.5);padding:44px 52px;overflow:hidden}
+.card:before{content:"";position:absolute;inset:16px;border:2px dashed #D9B98F;border-radius:14px;pointer-events:none}
+.ribbon{position:absolute;right:-60px;top:38px;width:260px;transform:rotate(45deg);background:#C8283E;color:#fff;font:800 18px I;letter-spacing:3px;text-align:center;padding:9px 0}
+.row{position:relative;display:flex;align-items:baseline;gap:18px;font:700 22px JM;color:#9A6B57;letter-spacing:2px}
+.row b{font:800 34px I;letter-spacing:-.5px;color:#3A0A14}
+.row+.row{margin-top:14px}
+.line{position:relative;height:2px;background:#EADBC6;margin:26px 0 24px}
+.gifts{position:relative;display:flex;flex-direction:column;gap:16px}
+.g{display:flex;align-items:center;gap:20px;background:#FBEFE0;border-radius:18px;padding:14px 22px}
+.g img{width:64px;height:64px;flex:none}
+.g .t{font:800 30px I;letter-spacing:-.4px}
+.g .p{margin-left:auto;font:800 28px I;color:#C8283E;white-space:nowrap}
+.g .p small{font:600 20px I;color:#9A6B57}
+.bot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;align-items:center;justify-content:space-between}
+.bot .c{font:800 34px I;letter-spacing:-.5px}
+.bot .c small{display:block;font:600 22px I;color:#F3D9C8;letter-spacing:0;margin-top:4px}
+.btn{display:flex;align-items:center;gap:12px;background:#F5C76B;color:#3A0A14;font:900 28px I;padding:20px 30px;border-radius:50px}
+.btn img{width:42px}
+</style></head><body>
+<div id="b">
+ <div class="top"><div class="l"><img src="../../brand/logo_white.png">STARSFUEL</div><div class="tag">SOVG'A MAVSUMI</div></div>
+ <h1>Do'stingizga<br><span>yulduz</span> sovg'a qiling</h1>
+ <div class="sub">Yangi yil yaqin. Stars yoki Premium'ni<br>do'stingiz username'iga oling — botda bir necha qadam.</div>
+ <div class="env"></div>
+ <div class="card">
+  <div class="ribbon">SIZ UCHUN</div>
+  <div class="row">KIMGA: <b>@do'stingiz</b></div>
+  <div class="row">KIMDAN: <b>siz, mehr bilan</b></div>
+  <div class="line"></div>
+  <div class="gifts">
+   <div class="g"><img src="../tg_icons/ios/png/ios_093.png"><div class="t">50 Stars</div><div class="p">11 000 <small>so'm</small></div></div>
+   <div class="g"><img src="../tg_icons/ios/png/ios_071.png"><div class="t">100 Stars</div><div class="p">22 000 <small>so'm</small></div></div>
+   <div class="g"><img src="../tg_icons/ios/png/ios_077.png"><div class="t">Premium 3 oy</div><div class="p">190 000 <small>so'm</small></div></div>
+  </div>
+ </div>
+ <div class="bot"><div class="c">@StarsFuelApp<small>Telegram ichida, kartadan to'lov</small></div><div class="btn"><img src="../tg_icons/ios/png/ios_070.png">Sovg'a yuborish</div></div>
+</div>
+<script>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true)</script>
+</body></html>
