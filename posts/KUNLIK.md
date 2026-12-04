@@ -13,7 +13,6 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 
 ## G'oya banki (ishlatilmaganlari)
 - Savol-javob (FAQ) karusel: to'lov qanday, qancha vaqt, xavfsizmi
-- "Do'stingizga sovg'a" — Gift/Stars sovg'a qilish g'oyasi
 - Hafta kunlari mavzusi (Dushanba motivatsiya, Juma o'yinlar donati)
 - Taqqoslash: "Odatiy yo'l vs StarsFuel" (karta bilan, bot ichida)
 - MLBB / o'yin donati banneri
@@ -29,3 +28,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-03 15:30: "Menyu" (restoran menyusi uslubi) — IG + TG
 - 2026-12-03 18:00: "Premium sozlamalar" (iOS sozlamalar ro'yxati, toggle uslubi) — IG + TG
 - 2026-12-04 09:00: "Bilasizmi? Stars" (lug'at/izohli lug'at maqolasi uslubi, ko'k-oq qog'oz) — IG + TG
+- 2026-12-04 18:00: "Do'stingizga sovg'a" (bordo otkritka + konvert uslubi, Yangi yil kayfiyati) — IG + TG
