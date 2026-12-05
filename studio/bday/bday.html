@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:700;src:url(../slides/inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(../slides/inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(../slides/inter-latin-900-normal.woff2)}
+@font-face{font-family:PF;font-weight:900;font-style:italic;src:url(../poster/playfair-display-latin-900-italic.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I;color:#fff}
+#bg{position:absolute;inset:-100px}
+canvas{position:absolute;left:0;top:0}
+.a{position:absolute}
+.h{left:0;right:0;text-align:center;font:900 112px I;letter-spacing:-4px;line-height:.95;text-shadow:0 10px 40px rgba(80,0,60,.35)}
+.s{font-family:PF;font-style:italic;font-weight:900;letter-spacing:-1px;color:#FFE066}
+.chips{left:0;right:0;top:440px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:0 60px}
+.chip{display:flex;align-items:center;gap:14px;height:96px;padding:0 32px 0 14px;border-radius:48px;background:rgba(255,255,255,.95);color:#3A1240;font:900 38px I;letter-spacing:-1px;box-shadow:0 18px 40px rgba(60,0,50,.3)}
+.chip img{width:70px}
+.pill{left:50%;top:1700px;display:flex;align-items:center;gap:18px;height:124px;padding:0 50px 0 18px;border-radius:62px;background:#FFE066;color:#3A1240;font:900 60px I;letter-spacing:-2px;box-shadow:0 24px 50px rgba(60,0,50,.35);white-space:nowrap}
+.pill img{width:92px}
+.sub{left:0;right:0;text-align:center;font:800 40px I;color:#FFE6F2}
+.hd{left:56px;right:56px;top:56px;display:flex;justify-content:space-between;align-items:center;font:800 24px I;letter-spacing:4px}
+.hd span{display:flex;align-items:center;gap:12px}.hd img{width:44px}
+</style></head><body>
+<div id="v"><div id="bg"></div>
+ <canvas id="cf" width="1080" height="1920"></canvas>
+ <div class="a hd"><span><img src="../../brand/logo_white.png">STARSFUEL</span><span style="opacity:.75">@STARSFUELAPP</span></div>
+ <div class="a h" id="t1" style="top:200px">Do'stingizning<br><span class="s" style="font-size:100px">tug'ilgan kunimi?</span></div>
+ <div class="a h" id="t2" style="top:200px">Sovg'a<br><span class="s" style="font-size:118px">tayyor!</span></div>
+ <div class="a chips" id="ch">
+  <div class="chip" id="c0"><img src="../tg_icons/ios/png/ios_077.png">Premium</div>
+  <div class="chip" id="c1"><img src="../tg_icons/ios/png/ios_070.png">Gift</div>
+  <div class="chip" id="c2"><img src="../tg_icons/ios/png/ios_093.png">Stars</div></div>
+ <div class="a h" id="t3" style="top:200px;font-size:100px">Sovg'ani<br><span class="s" style="font-size:88px">bir zumda yuboring</span></div>
+ <canvas id="dog" width="1080" height="1920"></canvas>
+ <div class="a sub" id="s3" style="top:1625px">Karta bilan · bot ichida</div>
+ <div class="a pill" id="pl"><img src="../../brand/logo_on_terracotta.png" style="border-radius:50%">@StarsFuelApp</div>
+</div>
+<script>
+const N=332,FPS=30,D=11.0,$=id=>document.getElementById(id);
+const ON=[0.09,0.28,0.51,0.84,0.95,1.16,1.42,1.95,2.72,3.44,3.65,4.37,4.44,4.81,5.57,5.78,6.66,7.45,7.57,8.29,8.45,9.36,9.5,9.82,10.59,10.75,10.82,11.05];
+const BIG=[0.95,2.72,3.44,5.57,7.57,8.29,10.59];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>x>=1?1:1-Math.pow(2,-10*x),bk=x=>{const c=2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const pulse=(t,ts,len=.25)=>{let m=0;for(const b of ts){const d=t-b;if(d>=0&&d<len)m=Math.max(m,1-d/len)}return m};
+const S=(el,o,tr)=>{el.style.opacity=o;el.style.transform=tr||''};
+let R=7;const rnd=()=>(R=(R*16807)%2147483647)/2147483647;
+// confetti bursts at BIG beats + gentle fall
+const COL=['#FFE066','#FF5C93','#7FE3FF','#B98CFF','#8BD14F','#fff'];
+const PARTS=[];BIG.forEach(b=>{for(let i=0;i<70;i++){const a=-Math.PI/2+(rnd()-.5)*2.4,sp=900+rnd()*1300;PARTS.push({t0:b,x:540+(rnd()-.5)*200,y:1150,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,c:COL[i%6],w:12+rnd()*14,h:20+rnd()*16,r:rnd()*6,vr:(rnd()-.5)*14})}});
+const FALL=[...Array(60)].map(()=>({x:rnd()*1080,sp:120+rnd()*200,ph:rnd()*2200,c:COL[Math.floor(rnd()*6)],w:10+rnd()*10,h:16+rnd()*12,vr:(rnd()-.5)*4}));
+const imgs=[];
+const load=Promise.all([...Array(N)].map((_,i)=>{const im=new Image();im.src=`k/${String(i+1).padStart(4,'0')}.png`;imgs[i]=im;return im.decode()}));
+const cf=$('cf').getContext('2d'),dg=$('dog').getContext('2d');
+window.seek=t=>{
+ // background
+ const h=(t*12)%360;
+ $('bg').style.background=`radial-gradient(900px 900px at ${540+Math.sin(t)*160}px ${700+Math.cos(t*.8)*120}px,#FF6FA8,transparent 70%),radial-gradient(900px 900px at ${300-Math.sin(t*.7)*160}px 1600px,#8C4BFF,transparent 70%),radial-gradient(700px 700px at 950px 1200px,#FF9A3C,transparent 70%),#5A1F7A`;
+ $('bg').style.transform=`scale(${1+pulse(t,BIG,.35)*.03})`;
+ // confetti
+ cf.clearRect(0,0,1080,1920);
+ FALL.forEach(p=>{const y=((t*p.sp+p.ph)%2200)-140;cf.save();cf.translate(p.x+Math.sin(t*2+p.ph)*30,y);cf.rotate(t*p.vr);cf.fillStyle=p.c;cf.globalAlpha=.55;cf.fillRect(-p.w/2,-p.h/2,p.w,p.h);cf.restore()});
+ PARTS.forEach(p=>{const d=t-p.t0;if(d<0||d>2.2)return;const x=p.x+p.vx*d*.9,y=p.y+p.vy*d+1400*d*d;cf.save();cf.translate(x,y);cf.rotate(p.r+p.vr*d);cf.globalAlpha=1-P(d,1.4,2.2);cf.fillStyle=p.c;cf.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(d*8+p.r)));cf.restore()});
+ // dog
+ const fi=Math.min(N-1,Math.floor(t*FPS)),im=imgs[fi];
+ dg.clearRect(0,0,1080,1920);
+ const intro=bk(P(t,0,.45)),sc=1.45*intro*(1+pulse(t,ON,.18)*.035),cx=540,by=1600+(1-intro)*300;
+ const w=720*sc,hh=1280*sc,ox=cx-363.5*sc,oy=by-1022*sc; // bbox center x 363.5, bottom 1022
+ dg.save();dg.fillStyle='rgba(40,0,40,.35)';dg.filter='blur(18px)';dg.beginPath();dg.ellipse(cx,by-20,300*sc/1.45,40,0,0,Math.PI*2);dg.fill();dg.restore();
+ dg.drawImage(im,ox,oy,w,hh);
+ // texts
+ const k1=P(t,0.09,0.5),k1o=P(t,3.3,3.55);S($('t1'),eo(k1)*(1-k1o),`translateY(${(1-eo(k1))*60-k1o*40}px) scale(${1+pulse(t,[0.95,2.72],.25)*.04})`);
+ const k2=P(t,3.44,3.8),k2o=P(t,7.3,7.55);S($('t2'),eo(k2)*(1-k2o),`scale(${t<3.44?0:bk(k2)})`);
+ [0,1,2].forEach(i=>{const t0=[4.37,4.81,5.57][i],k=P(t,t0,t0+.35);S($('c'+i),t<t0||t>7.55?0:1-P(t,7.3,7.55),`scale(${t<t0?0:bk(k)*(1+pulse(t,BIG,.2)*.05)}) rotate(${[-4,3,-2][i]}deg)`)});
+ const k3=P(t,7.45,7.8);S($('t3'),eo(k3),`translateY(${(1-eo(k3))*60}px)`);
+ const k4=P(t,8.29,8.65);S($('pl'),t<8.29?0:1,`translateX(-50%) scale(${t<8.29?0:bk(k4)*(1+pulse(t,[9.36,10.59],.25)*.05)})`);
+ const k5=P(t,9.36,9.7);S($('s3'),eo(k5),`translateY(${(1-eo(k5))*30}px)`);
+};
+load.then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});
+</script></body></html>
