@@ -1,3 +1,6 @@
 # Har qatorga bitta so'rov (qo'shiq nomi, ijrochi yoki janr). Push qilinsa GitHub Actions yuklab beradi.
 phonk
 baby wow
+lofi chill
+soft piano
+uplifting ambient
