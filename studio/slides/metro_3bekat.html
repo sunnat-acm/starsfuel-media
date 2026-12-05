@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:JM;font-weight:500;src:url(jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:JM;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#16181D;background:#F4F1EA}
+/* faint map grid + ghost lines */
+#b:before{content:"";position:absolute;inset:0;opacity:.5;
+ background-image:linear-gradient(#E6E1D6 1.5px,transparent 1.5px),linear-gradient(90deg,#E6E1D6 1.5px,transparent 1.5px);background-size:54px 54px}
+.hdr{position:absolute;left:0;right:0;top:0;height:250px;background:#16181D;color:#fff;padding:52px 72px 0}
+.hdr .r1{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:16px;font:900 26px I;letter-spacing:5px}
+.brand img{width:56px}
+.lin{display:flex;align-items:center;gap:12px;font:700 21px JM;letter-spacing:3px;color:#C9CCD3}
+.lin i{display:inline-block;width:46px;height:46px;border-radius:50%;background:#E8553A;color:#fff;font:900 22px/46px I;font-style:normal;text-align:center;letter-spacing:0}
+.hdr h1{margin:34px 0 0;font:900 76px/1 I;letter-spacing:-2.8px}
+.hdr h1 span{color:#F2B544}
+svg.map{position:absolute;left:0;top:0}
+.st{position:absolute;left:330px;right:64px}
+.st .k{font:700 20px JM;letter-spacing:3px;color:#E8553A}
+.st .t{margin-top:8px;font:900 50px/1.04 I;letter-spacing:-1.6px}
+.st .d{margin-top:12px;font:600 26px/1.38 I;color:#4B4F58}
+.st .d b{color:#16181D}
+.chips{margin-top:18px;display:flex;flex-direction:column;gap:12px}
+.chip{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid #E2DDD2;border-radius:16px;padding:10px 20px 10px 12px}
+.chip img{width:50px;height:50px;flex:none}
+.chip .n{font:800 27px I;letter-spacing:-.3px}
+.chip .p{margin-left:auto;font:800 27px I;color:#E8553A;white-space:nowrap}
+.chip .p small{font:600 19px I;color:#7A7F89}
+.ic{display:flex;gap:12px;margin-top:16px}
+.ic img{width:58px;height:58px}
+.foot{position:absolute;left:72px;right:72px;bottom:58px;display:flex;align-items:center;justify-content:space-between}
+.foot .c{font:800 34px I;letter-spacing:-.6px}
+.foot .c small{display:block;margin-top:4px;font:600 21px JM;letter-spacing:1px;color:#6B707A}
+.btn{display:flex;align-items:center;gap:12px;background:#16181D;color:#fff;font:900 27px I;padding:20px 30px;border-radius:50px}
+.btn img{width:40px}
+</style></head><body>
+<div id="b">
+ <div class="hdr">
+  <div class="r1"><div class="brand"><img src="../../brand/logo_white.png">STARSFUEL</div><div class="lin"><i>SF</i>LINIYA · 3 BEKAT</div></div>
+  <h1>Stars'gacha <span>3 bekat</span></h1>
+ </div>
+ <svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <!-- main line -->
+  <path d="M170 250 V420 L250 500 V760 L170 840 V1150" fill="none" stroke="#E8553A" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- stations -->
+  <g fill="#fff" stroke="#16181D" stroke-width="10">
+   <circle cx="170" cy="345" r="34"/>
+   <circle cx="250" cy="610" r="34"/>
+   <circle cx="170" cy="1010" r="34"/>
+  </g>
+  <g font-family="I" font-weight="900" font-size="30" text-anchor="middle" fill="#16181D">
+   <text x="170" y="356">1</text><text x="250" y="621">2</text><text x="170" y="1021">3</text>
+  </g>
+  <!-- terminal -->
+  <rect x="130" y="1125" width="80" height="22" rx="11" fill="#16181D"/>
+  <!-- connectors -->
+  <g stroke="#16181D" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round">
+   <line x1="210" y1="345" x2="310" y2="345"/>
+   <line x1="290" y1="610" x2="310" y2="610"/>
+   <line x1="210" y1="1010" x2="310" y2="1010"/>
+  </g>
+ </svg>
+
+ <div class="st" style="top:296px">
+  <div class="k">1-BEKAT</div>
+  <div class="t">Botni oching</div>
+  <div class="d">Telegram'da <b>@StarsFuelApp</b> → «Start». Ilova o'rnatish shart emas.</div>
+ </div>
+
+ <div class="st" style="top:500px">
+  <div class="k">2-BEKAT</div>
+  <div class="t">Xizmatni tanlang</div>
+  <div class="chips">
+   <div class="chip"><img src="../tg_icons/ios/png/ios_093.png"><div class="n">50 Stars</div><div class="p">11 000 <small>so'm</small></div></div>
+   <div class="chip"><img src="../tg_icons/ios/png/ios_078.png"><div class="n">100 Stars</div><div class="p">22 000 <small>so'm</small></div></div>
+   <div class="chip"><img src="../tg_icons/ios/png/ios_077.png"><div class="n">Premium 3 oy</div><div class="p">190 000 <small>so'm</small></div></div>
+  </div>
+ </div>
+
+ <div class="st" style="top:960px">
+  <div class="k">3-BEKAT · OXIRGI</div>
+  <div class="t">Kartadan to'lang</div>
+  <div class="d">To'lov bot ichida. Buyurtma o'zingizga yoki do'stingiz username'iga.</div>
+ </div>
+
+ <div class="foot">
+  <div class="c">@StarsFuelApp<small>GIFT · RAQAM · O'YINLAR — BOTDA</small></div>
+  <div class="btn"><img src="../tg_icons/ios/png/ios_086.png">Yo'lga chiqish</div>
+ </div>
+</div>
+<script>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true)</script>
+</body></html>
