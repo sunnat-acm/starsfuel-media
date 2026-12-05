@@ -1,0 +1,133 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(../slides/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../slides/inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(../slides/inter-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../slides/roboto-mono-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../slides/roboto-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I;color:#ededed;background:#000}
+#bg{position:absolute;inset:-150px}
+#grid{position:absolute;inset:0;opacity:1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:120px 120px;-webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 45%,#000 40%,transparent 100%)}
+.L{position:absolute;inset:0;display:none}
+.a{position:absolute}
+.ic{position:absolute;border-radius:24%;filter:drop-shadow(0 30px 44px rgba(0,0,0,.6))}
+.big{position:absolute;left:0;right:0;text-align:center;font:800 150px I;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.gr{color:#a9c788}.big .gr{margin-left:.22em}
+.u{font:700 64px I;letter-spacing:-.02em;color:#9a9a9a;margin-left:24px}.mono{font-family:M;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bub{position:absolute;padding:24px 32px;border-radius:30px;font:600 44px I;letter-spacing:-.5px;background:#182533;color:#e6edf3;border:1px solid #22303e}
+.tile{position:absolute;width:300px;height:300px;border-radius:32px;background:#0a0a0a;border:1px solid #2e2e2e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;font:700 36px I;letter-spacing:-.02em;box-shadow:0 30px 80px -30px rgba(0,0,0,.9)}
+.tile img{width:140px;border-radius:24%}
+.search{position:absolute;left:90px;right:90px;top:520px;height:120px;border-radius:24px;background:#0a0a0a;border:1px solid #2e2e2e;color:#ededed;display:flex;align-items:center;gap:22px;padding:0 36px;font:600 50px I}
+.res{position:absolute;left:90px;right:90px;top:680px;height:170px;border-radius:28px;background:#0a0a0a;border:1px solid #1f1f1f;display:flex;align-items:center;gap:28px;padding:0 34px}
+.res img{width:110px}
+.pill{position:absolute;left:50%;display:flex;align-items:center;gap:20px;height:136px;padding:0 54px 0 22px;border-radius:34px;background:#2AABEE;color:#fff;font:800 62px I;letter-spacing:-.03em;white-space:nowrap;box-shadow:0 24px 60px -18px rgba(42,171,238,.65)}
+.pill img{width:96px}
+#cap{position:absolute;left:60px;right:60px;top:1500px;text-align:center;font:700 62px/1.18 I;letter-spacing:-.03em}
+#cap span{display:inline-block;margin:0 8px}
+.hd{left:0;right:0;top:0;height:150px;padding:60px 56px 0;display:flex;justify-content:space-between;align-items:center;font:700 26px I;letter-spacing:.02em;border-bottom:1px solid #1f1f1f;background:rgba(0,0,0,.6)}
+.hd span{display:flex;align-items:center;gap:14px}.hd img{width:46px}
+.chip{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 24px 0 10px;border:1px solid #2e2e2e;border-radius:999px;background:#0a0a0a;font:600 28px I}
+.chip i{width:14px;height:14px;border-radius:50%;background:#8AAC62;box-shadow:0 0 16px #8AAC62;display:block;margin-left:8px}
+#fl{position:absolute;inset:0;background:#8AAC62;opacity:0;mix-blend-mode:screen}
+</style></head><body>
+<div id="v"><div id="bg"></div><div id="grid"></div>
+ <div class="a hd" id="hd"><span><img src="../../brand/logo_white.png">StarsFuel</span><span class="chip"><i></i>Bot ishlayapti</span></div>
+ <div class="L" id="S1">
+  <img class="ic" id="i1" src="../tg_icons/ios/png/ios_093.png" style="left:150px;top:420px;width:420px">
+  <img class="ic" id="i2" src="../tg_icons/ios/png/ios_077.png" style="left:540px;top:640px;width:400px">
+  <div class="big" id="q1" style="top:1150px;font-size:120px">Stars <span class="gr">kerakmi?</span></div></div>
+ <div class="L" id="S2">
+  <div class="bub" id="b1" style="left:80px;top:420px">Salom, Stars bormi?</div>
+  <div class="bub" id="b2" style="right:80px;top:600px;background:#2b5278;border-color:#2b5278">Kuting…</div>
+  <div class="bub" id="b3" style="left:80px;top:780px">Hali ham kutyapman...</div>
+  <div class="bub" id="b4" style="right:80px;top:960px;background:#2b5278;border-color:#2b5278">Ertaga yozing</div>
+  <svg class="a" id="x2" style="left:240px;top:420px" width="600" height="700" viewBox="0 0 600 700"><path id="xp1" d="M60 60 L540 640" stroke="#e5735f" stroke-width="44" stroke-linecap="round" fill="none"/><path id="xp2" d="M540 60 L60 640" stroke="#e5735f" stroke-width="44" stroke-linecap="round" fill="none"/></svg></div>
+ <div class="L" id="S3">
+  <img class="a" id="lg3" src="../../brand/logo_white.png" style="left:390px;top:210px;width:300px">
+  <img class="a" id="ph3" src="../slides/ph3d/phone_buy_uz.png" style="left:230px;top:470px;width:620px;filter:drop-shadow(0 60px 70px rgba(0,0,0,.6))">
+  <div class="big" id="t3" style="top:1150px;font-size:110px;display:none"></div></div>
+ <div class="L" id="S4">
+  <img class="ic" id="i4" src="../tg_icons/ios/png/ios_093.png" style="left:340px;top:250px;width:400px">
+  <div class="big" id="n4" style="top:700px;font-size:210px">50 Stars</div>
+  <div class="big mono gr" id="p4" style="top:990px;font-size:170px">11 000<span class="u">so'm</span></div></div>
+ <div class="L" id="S5">
+  <img class="ic" id="i5" src="../tg_icons/ios/png/ios_077.png" style="left:340px;top:250px;width:400px">
+  <div class="big" id="n5" style="top:700px;font-size:150px">Premium · 1 oy</div>
+  <div class="big mono" id="p5" style="top:990px;font-size:170px;color:#ededed">45 000<span class="u">so'm</span></div></div>
+ <div class="L" id="S6">
+  <div class="tile" id="g0" style="left:70px;top:330px"><img src="../tg_icons/ios/png/ios_070.png">Gift</div>
+  <div class="tile" id="g1" style="left:390px;top:330px"><img src="../tg_icons/ios/png/ios_094.png">NFT</div>
+  <div class="tile" id="g2" style="left:710px;top:330px"><img src="../tg_icons/ios/png/ios_044.png">Raqam</div>
+  <div class="tile" id="g3" style="left:230px;top:670px"><img src="../tg_icons/ios/png/ios_020.png">PUBG UC</div>
+  <div class="tile" id="g4" style="left:550px;top:670px"><img src="../reaksiya_reel/emoji/1f525.png">Free Fire</div>
+  <div class="big" id="t6" style="top:1080px;font-size:110px">Hammasi <span class="gr">shu yerda.</span></div></div>
+ <div class="L" id="S7">
+  <img class="a" id="ph7" src="../slides/ph3d/phone_ok_uz.png" style="left:160px;top:300px;width:760px;filter:drop-shadow(0 60px 70px rgba(0,0,0,.6))">
+  <img class="ic" id="c7" src="../tg_icons/ios/png/ios_092.png" style="left:60px;top:560px;width:230px">
+  <img class="ic" id="k7" src="../tg_icons/ios/png/ios_042.png" style="left:790px;top:860px;width:240px"></div>
+ <div class="L" id="S8">
+  <div class="search" id="se"><svg width="54" height="54" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" stroke="#888" stroke-width="2.6" fill="none"/><path d="M16 16l5 5" stroke="#888" stroke-width="2.6" stroke-linecap="round"/></svg><span id="ty"></span><i id="cu" style="width:4px;height:60px;background:#2a7de0;display:block"></i></div>
+  <div class="res" id="rs"><img src="../../brand/logo_on_terracotta.png" style="border-radius:50%"><div><div style="font:900 50px I;letter-spacing:-1px">StarsFuel</div><div style="font:700 32px I;color:#7fc0ff">@StarsFuelApp · bot</div></div></div>
+  <div class="big" id="t8" style="top:960px;font-size:130px">Hoziroq <span class="gr">kiring!</span></div>
+  <div class="pill" id="pl" style="top:1230px"><img src="../../brand/logo_on_terracotta.png" style="border-radius:50%">@StarsFuelApp</div></div>
+ <div id="cap"></div><div id="fl"></div>
+</div>
+<script>
+const D=24.6;
+const W=[["Telegram'da",0,.58],["Stars",.58,.92],["kerakmi?",.92,1.58],["Premium-chi?",1.72,2.52],
+["Endi",2.66,2.96],["odam",2.96,3.22],["qidirib,",3.22,3.58],["kutib",3.58,3.84],["o'tirmang.",3.84,4.38],
+["Stars",4.56,4.92],["Fuel",4.92,5.22],["bot —",5.22,5.5],["hammasi",5.72,6.2],["bitta",6.2,6.6],["joyda!",6.6,7.02],
+["Ellik",7.24,7.6],["Stars —",7.6,8],["atigi",8.16,8.48],["11 000",8.48,9.2],["so'm.",9.2,9.42],
+["Telegram",9.56,10.02],["Premium —",10.02,10.46],["bir",10.66,10.88],["oyligi",10.88,11.18],["45 000",11.18,11.88],["so'm.",11.88,12.2],
+["Gift,",12.36,12.86],["NFT,",12.86,13.58],["Telegram",13.58,14.04],["raqam,",14.04,14.54],["PUBG",14.54,14.88],["UC",14.88,15.32],["va",15.52,15.66],["Free",15.66,15.94],["Fire —",15.94,16.18],["hammasi",16.18,16.9],["shu",16.9,17.12],["yerda.",17.12,17.52],
+["Karta",17.64,17.96],["bilan",17.96,18.2],["to'laysiz,",18.2,18.84],["bot",18.86,19.12],["to'lovni",19.12,19.5],["o'zi",19.5,19.82],["aniqlaydi.",19.82,20.4],
+["Stars",20.6,21],["Fuel",21,21.32],["App —",21.32,21.6],["Telegram'da",21.72,22.28],["qidiring.",22.28,22.72],["Hoziroq",22.86,23.36],["kiring!",23.36,23.7]];
+// caption groups (phrases)
+const G=[[0,3],[3,4],[4,9],[9,12],[12,15],[15,20],[20,26],[26,32],[32,38],[38,41],[41,45],[45,48],[48,50],[50,52]];
+const SC=[0,2.6,4.5,7.15,9.5,12.3,17.58,20.5]; // scene starts
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3),bk=x=>{const c=2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const el=x=>x<=0?0:x>=1?1:Math.pow(2,-10*x)*Math.sin((x*10-.75)*2*Math.PI/3)+1;
+const $=id=>document.getElementById(id),S=(e,o,tr)=>{e.style.opacity=o;e.style.transform=tr||''};
+const pop=(e,t,t0,extra='')=>{const k=P(t,t0,t0+.4);S(e,t<t0?0:1,`${extra} scale(${t<t0?0:bk(k)})`)};
+const slam=(e,t,t0,extra='')=>{const k=P(t,t0,t0+.2);S(e,t<t0?0:cl(k*3),`${extra} scale(${t<t0?2.2:2.2-1.2*e3(k)})`)};
+const rise=(e,t,t0,extra='')=>{const k=eo(P(t,t0,t0+.45));S(e,t<t0?0:k,`${extra} translateY(${(1-k)*70}px)`)};
+const HITS=[.58,1.72,3.84,4.56,7.24,8.48,11.18,12.36,12.86,13.58,14.54,15.66,16.18,19.82,20.6,22.86];
+const pulse=(t,ts,len=.25)=>{let m=0;for(const b of ts){const d=t-b;if(d>=0&&d<len)m=Math.max(m,1-d/len)}return m};
+const COLS=[['#8AAC62','#2AABEE'],['#e5735f','#2AABEE'],['#8AAC62','#a9c788'],['#8AAC62','#2AABEE'],['#2AABEE','#8AAC62'],['#8AAC62','#2AABEE'],['#2AABEE','#8AAC62'],['#8AAC62','#2AABEE']];
+let lastG=-1;
+window.seek=t=>{
+ let sc=0;while(sc<SC.length-1&&t>=SC[sc+1])sc++;
+ for(let i=0;i<8;i++)$('S'+(i+1)).style.display=i==sc?'block':'none';
+ const c=COLS[sc],bp=pulse(t,HITS,.3);
+ $('bg').style.background=`radial-gradient(800px 800px at ${540+Math.sin(t*.8)*180}px ${700+Math.cos(t*.6)*160}px,${c[0]}30,transparent 70%),radial-gradient(900px 900px at ${540-Math.sin(t*.5)*220}px 1700px,${c[1]}22,transparent 70%)`;
+ $('bg').style.transform=`scale(${1+bp*.03})`;
+ $('grid').style.backgroundPosition=`0 ${t*40}px`;
+ $('fl').style.opacity=SC.slice(1).reduce((m,b)=>Math.max(m,t>=b&&t<b+.14?.12*(1-(t-b)/.14):0),0);
+ const sh=bp*2;$('v').style.transform=`translate(${Math.sin(t*93)*sh}px,${Math.cos(t*71)*sh}px)`;
+ // scenes
+ if(sc==0){const k=P(t,.58,1.1);S($('i1'),t<.58?0:1,`scale(${el(k)}) rotate(${-10+Math.sin(t*2)*4}deg)`);const k2=P(t,1.72,2.2);S($('i2'),t<1.72?0:1,`scale(${el(k2)}) rotate(${10+Math.sin(t*2)*4}deg)`);rise($('q1'),t,.92);}
+ if(sc==1){['b1','b2','b3','b4'].forEach((b,i)=>rise($(b),t,2.62+i*.28));
+  const k1=P(t,3.84,4.0),k2=P(t,4.0,4.16);$('xp1').style.strokeDasharray='700';$('xp1').style.strokeDashoffset=700*(1-k1);$('xp2').style.strokeDasharray='700';$('xp2').style.strokeDashoffset=700*(1-k2);
+  ['b1','b2','b3','b4'].forEach(b=>$(b).style.filter=t>3.84?'grayscale(1) brightness(.6)':'none');}
+ if(sc==2){slam($('lg3'),t,4.56);const k=eo(P(t,5.6,6.3));S($('ph3'),k,`translateY(${(1-k)*700}px) rotate(${(1-k)*8+Math.sin(t*1.5)*1.5}deg)`);}
+ if(sc==3){pop($('i4'),t,7.24,`rotate(${Math.sin(t*3)*6}deg)`);rise($('n4'),t,7.6);slam($('p4'),t,8.48);}
+ if(sc==4){pop($('i5'),t,9.56,`rotate(${Math.sin(t*3)*6}deg)`);rise($('n5'),t,10.02);slam($('p5'),t,11.18);}
+ if(sc==5){[12.36,12.86,13.58,14.54,15.66].forEach((t0,i)=>pop($('g'+i),t,t0,`rotate(${[-4,3,-3,4,-2][i]}deg) translateY(${Math.sin(t*2+i)*8}px)`));
+  [0,1,2,3,4].forEach(i=>{if(t>16.18)$('g'+i).style.borderColor=`rgba(138,172,98,${.5+.5*pulse(t,[16.18],.6)})`});rise($('t6'),t,16.18);}
+ if(sc==6){const k=eo(P(t,17.6,18.2));S($('ph7'),k,`translateY(${(1-k)*600}px) rotate(${(1-k)*-6+Math.sin(t*1.5)*1.5}deg)`);pop($('c7'),t,17.64,`rotate(-10deg)`);pop($('k7'),t,19.82,`rotate(8deg)`);}
+ if(sc==7){const typed='StarsFuelApp',n=Math.floor(typed.length*P(t,20.62,21.6));$('ty').textContent=typed.slice(0,n);$('cu').style.opacity=(Math.floor(t*3)%2)?1:0;
+  rise($('se'),t,20.5);rise($('rs'),t,21.72);slam($('t8'),t,22.86);const kp=P(t,23.36,23.8);S($('pl'),t<23.36?0:1,`translateX(-50%) scale(${t<23.36?0:bk(kp)*(1+.04*Math.sin(t*6))})`);}
+ // captions
+ let gi=-1;G.forEach((g,i)=>{if(t>=W[g[0]][1]-.05)gi=i});
+ const capEnd=W[W.length-1][2]+.4;
+ if(gi>=0&&t<capEnd){const g=G[gi];if(gi!=lastG){$('cap').innerHTML=W.slice(g[0],g[1]).map((w,j)=>`<span id="w${g[0]+j}">${w[0]}</span>`).join(' ');lastG=gi}
+  for(let j=g[0];j<g[1];j++){const w=W[j],e=$('w'+j),k=P(t,w[1],w[1]+.15),on=t>=w[1]&&t<w[2]+.08;
+   e.style.opacity=t<w[1]-.02?.0:1;e.style.color=on?'#a9c788':(t>=w[2]?'#ededed':'#ededed');e.style.transform=`translateY(${(1-eo(k))*30}px) scale(${on?1.08:1})`;}
+  $('cap').style.opacity=1;}else{$('cap').style.opacity=0;}
+ $('cap').style.top=(sc==7?1520:1520)+'px';
+ $('v').style.filter=`brightness(${1-P(t,D-.5,D)})`;
+};
+Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});
+</script></body></html>
