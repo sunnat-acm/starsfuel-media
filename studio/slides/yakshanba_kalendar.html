@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;
+ background:radial-gradient(900px 700px at 50% 35%,#5a4a3a 0%,#2b221b 60%,#1a1410 100%)}
+/* wall texture */
+#b:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 2px,transparent 2px 9px)}
+.nail{position:absolute;left:50%;top:44px;width:26px;height:26px;margin-left:-13px;border-radius:50%;
+ background:radial-gradient(circle at 35% 35%,#e8e8e8,#7c7c7c 60%,#3d3d3d);box-shadow:0 6px 10px rgba(0,0,0,.6);z-index:5}
+.pad{position:absolute;left:110px;right:110px;top:70px;height:1150px}
+/* stacked pages under */
+.under{position:absolute;left:8px;right:8px;top:14px;bottom:-14px;background:#e9e2d4;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.under2{left:4px;right:4px;top:7px;bottom:-7px;background:#f1ebdf}
+.page{position:absolute;inset:0;background:#fbf7ef;border-radius:6px;overflow:hidden;color:#1e1a17}
+.bind{height:96px;background:#C8342B;display:flex;align-items:center;justify-content:space-between;padding:0 46px;color:#fff}
+.bind .br{display:flex;align-items:center;gap:14px;font:900 26px I;letter-spacing:3px}
+.bind .br img{width:54px;height:54px}
+.bind .yr{font:800 24px M;letter-spacing:3px;opacity:.9}
+.rings{position:absolute;top:-10px;left:0;right:0;display:flex;justify-content:space-around;padding:0 90px}
+.rings i{width:16px;height:36px;border-radius:8px;background:linear-gradient(90deg,#666,#ddd,#777)}
+.mon{text-align:center;font:900 44px I;letter-spacing:16px;color:#C8342B;margin-top:34px;padding-left:16px}
+.day{text-align:center;font:900 330px/0.9 I;letter-spacing:-14px;color:#C8342B;margin-top:6px}
+.wd{text-align:center;font:900 54px I;letter-spacing:12px;margin-top:8px;padding-left:12px}
+.sub{text-align:center;font:600 24px I;color:#7b6f63;margin-top:10px}
+.rule{margin:30px 50px 0;border-top:3px dashed #d8cdbb}
+.plan{padding:20px 50px 0}
+.plan .h{display:flex;justify-content:space-between;align-items:baseline;font:800 24px I;letter-spacing:4px;color:#C8342B}
+.plan .h span{font:700 20px M;letter-spacing:1px;color:#9a8d7f}
+.row{display:flex;align-items:center;gap:20px;padding:15px 0;border-bottom:2px solid #ece4d6}
+.row img{width:54px;height:54px;flex:none}
+.row .t{flex:1;font:700 30px I}
+.row .p{font:900 32px I;white-space:nowrap}
+.row .p small{font:700 20px I;color:#7b6f63;margin-left:6px}
+.row .p.n{font:800 24px I;color:#7b6f63}
+.foot{position:absolute;left:0;right:0;bottom:0;height:86px;background:#1e1a17;color:#fbf7ef;display:flex;align-items:center;justify-content:center;gap:12px;font:800 25px I;letter-spacing:.3px}
+.foot b{color:#F2B33D}
+.cap{position:absolute;left:0;right:0;bottom:44px;text-align:center;font:800 34px I;color:#fbf7ef;letter-spacing:.5px}
+.cap span{color:#F2B33D}
+</style></head><body><div id="b">
+<div class="nail"></div>
+<div class="pad">
+ <div class="under"></div><div class="under under2"></div>
+ <div class="page">
+  <div class="bind"><div class="br"><img src="../../brand/logo.svg">STARSFUEL</div><div class="yr">2026</div></div>
+  <div class="mon">DEKABR</div>
+  <div class="day">6</div>
+  <div class="wd">YAKSHANBA</div>
+  <div class="sub">Dam olish kuni · haftani chiroyli yoping</div>
+  <div class="rule"></div>
+  <div class="plan">
+   <div class="h">KECHKI REJA<span>18:00 →</span></div>
+   <div class="row"><img src="../tg_icons/ios/png/ios_093.png"><div class="t">50 Stars</div><div class="p">11 000<small>so'm</small></div></div>
+   <div class="row"><img src="../tg_icons/ios/png/ios_093.png"><div class="t">100 Stars</div><div class="p">22 000<small>so'm</small></div></div>
+   <div class="row"><img src="../tg_icons/ios/png/ios_100.png"><div class="t">Premium 3 oy</div><div class="p">190 000<small>so'm</small></div></div>
+   <div class="row" style="border:0"><img src="../tg_icons/ios/png/ios_070.png"><div class="t">Do'stga sovg'a</div><div class="p n">botda</div></div>
+  </div>
+  <div class="foot">Telegram ichida · o'zbek kartasi bilan · <b>@StarsFuelApp</b></div>
+ </div>
+</div>
+<div class="cap">Dushanbadan oldin — <span>o'zingizni siylang</span></div>
+</div>
+<script>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})))).then(()=>window.ready=true)</script>
+</body></html>
