@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:radial-gradient(700px 500px at 50% 0%,#2a3340 0%,transparent 70%),linear-gradient(#1b2027,#111418)}
+/* road */
+.road{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(#22262c,#15181c);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);opacity:.9}
+.lane{position:absolute;left:50%;bottom:0;width:14px;height:520px;transform:translateX(-50%);
+ background:repeating-linear-gradient(#F5C400 0 46px,transparent 46px 92px);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);opacity:.55}
+.pole{position:absolute;top:0;width:22px;height:1350px;background:linear-gradient(90deg,#5d646d,#9aa2ab,#5d646d)}
+.top{position:absolute;left:70px;right:70px;top:58px;display:flex;align-items:center;justify-content:space-between}
+.br{display:flex;align-items:center;gap:16px;font:900 28px I;letter-spacing:3px}
+.br img{width:58px;height:58px}
+.km{font:800 22px I;letter-spacing:2px;background:#fff;color:#1b2027;padding:8px 16px;border-radius:8px}
+.sign{position:absolute;border-radius:22px;border:6px solid #fff;box-shadow:0 0 0 4px rgba(0,0,0,.35),0 30px 60px rgba(0,0,0,.45)}
+.hd{left:60px;right:60px;top:150px;height:250px;background:#0B6B3A;padding:34px 46px}
+.hd .k{font:800 24px I;letter-spacing:5px;color:#BFE8CF}
+.hd h1{margin:12px 0 0;font:900 76px/1.02 I;letter-spacing:-2px}
+.hd h1 span{color:#F5C400}
+.col{top:440px;width:465px;height:500px;padding:30px 32px}
+.l{left:60px;background:#E9A400;color:#1b1b1b;border-color:#1b1b1b;box-shadow:0 0 0 6px #E9A400,0 30px 60px rgba(0,0,0,.45)}
+.r{right:60px;background:#0B6B3A}
+.col .t{display:flex;align-items:center;gap:14px;font:900 38px/1.05 I;letter-spacing:-.5px}
+.col .t svg{flex:none}
+.col .s{font:800 20px I;letter-spacing:3px;margin-top:8px;opacity:.75}
+.col ul{list-style:none;margin:26px 0 0;padding:0}
+.col li{display:flex;align-items:center;gap:16px;font:700 28px/1.2 I;padding:16px 0;border-top:3px solid rgba(0,0,0,.25)}
+.r li{border-top-color:rgba(255,255,255,.25)}
+.col li i{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 26px I;font-style:normal}
+.l li i{background:#1b1b1b;color:#E9A400}
+.r li i{background:#fff;color:#0B6B3A}
+.ex{position:absolute;left:60px;right:60px;top:985px;display:flex;gap:18px}
+.tab{flex:1;background:#1F4FA8;border:5px solid #fff;border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.tab img{width:58px;height:58px;flex:none}
+.tab .n{font:800 22px I;color:#CFE0FF}
+.tab .p{font:900 32px I;letter-spacing:-.5px;white-space:nowrap}
+.tab .p small{font:700 19px I;color:#CFE0FF}
+.cta{position:absolute;left:60px;right:60px;top:1150px;height:130px;background:#fff;color:#0B6B3A;border-radius:22px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.cta .a{font:800 24px I;letter-spacing:3px;color:#5a6470}
+.cta .b{font:900 46px I;letter-spacing:-1px}
+.arr{width:86px;height:86px;border-radius:50%;background:#0B6B3A;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div id="b">
+ <div class="road"></div><div class="lane"></div>
+ <div class="top">
+  <div class="br"><img src="../../brand/logo.svg">STARSFUEL</div>
+  <div class="km">YAKSHANBA · 09:00</div>
+ </div>
+ <div class="sign hd">
+  <div class="k">YO'L KO'RSATKICHI</div>
+  <h1>Stars olishning<br><span>ikki yo'li</span> bor</h1>
+ </div>
+ <div class="sign col l">
+  <div class="t"><svg width="54" height="54" viewBox="0 0 54 54"><path d="M14 46V22a8 8 0 0 1 8-8h18" fill="none" stroke="#1b1b1b" stroke-width="7"/><path d="M34 4l12 10-12 10z" fill="#1b1b1b"/></svg>Aylanma yo'l</div>
+  <div class="s">ODATIY USUL</div>
+  <ul>
+   <li><i>!</i>Chet el kartasi kerak</li>
+   <li><i>!</i>Valyuta, konvertatsiya</li>
+   <li><i>!</i>Begona sayt va ilovalar</li>
+  </ul>
+ </div>
+ <div class="sign col r">
+  <div class="t"><svg width="54" height="54" viewBox="0 0 54 54"><path d="M27 50V16" stroke="#fff" stroke-width="8"/><path d="M27 2l16 18H11z" fill="#fff"/></svg>To'g'ri yo'l</div>
+  <div class="s">STARSFUEL BOTI</div>
+  <ul>
+   <li><i>✓</i>O'zbek kartasi bilan</li>
+   <li><i>✓</i>Narx so'mda</li>
+   <li><i>✓</i>Hammasi Telegram ichida</li>
+  </ul>
+ </div>
+ <div class="ex">
+  <div class="tab"><img src="../tg_icons/ios/png/ios_093.png"><div><div class="n">50 Stars</div><div class="p">11 000 <small>so'm</small></div></div></div>
+  <div class="tab"><img src="../tg_icons/ios/png/ios_078.png"><div><div class="n">100 Stars</div><div class="p">22 000 <small>so'm</small></div></div></div>
+  <div class="tab"><img src="../tg_icons/ios/png/ios_077.png"><div><div class="n">Premium 3 oy</div><div class="p">190 000 <small>so'm</small></div></div></div>
+ </div>
+ <div class="cta">
+  <div><div class="a">KEYINGI CHIQISH</div><div class="b">Telegram: StarsFuelApp</div></div>
+  <div class="arr"><svg width="46" height="46" viewBox="0 0 46 46"><path d="M6 23h28" stroke="#fff" stroke-width="7"/><path d="M44 23L26 7v32z" fill="#fff"/></svg></div>
+ </div>
+</div>
+<script>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})))).then(()=>window.ready=true)</script>
+</body></html>
