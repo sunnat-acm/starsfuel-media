@@ -1,6 +1,6 @@
 # StarsFuel kunlik postlar (har kuni 09:00 va 18:00, Asia/Tashkent)
 
-Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Instagram (Buffer) + Telegram kanal @starsFuel (GitHub navbat). Oddiy Telegram xabar (rich emas).
+Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Instagram (Buffer) + Telegram kanal @starsFuel (GitHub navbat). Telegram: rich xabar, faqat rasm + 1 yashil tugma (pastda).
 
 ## Qoidalar
 - Faqat haqiqiy narxlar: 50 Stars 11 000; 100 Stars 22 000; Premium 1 oy 45 000 (admin orqali), 3/6/12 oy 190 000 / 250 000 / 400 000; Telegram raqam 10 000; MLBB olmos 9 967 so'mdan. Gift, NFT, PUBG UC, Free Fire — narx yozilmaydi ("botda").
@@ -9,7 +9,9 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - Har safar oldingi postlardan BOSHQA g'oya va uslub (pastdagi jurnalga qarang).
 - Rasmlar posts/ ga commit; Instagram URL: https://raw.githubusercontent.com/sunnat-acm/starsfuel-media/<full_sha>/posts/<fayl> (jsDelivr yangi commitlarda ishlamayapti).
 - Instagram: mcp Buffer create_post, channel 6adee5532f1f5ed648d4ac12, schedulingType automatic, mode customScheduled, dueAt aniq 09:00 yoki 18:00 (+05:00), metadata instagram {type: post, shouldShareToFeed: true, isAiGenerated: true}.
-- Telegram: telegram/queue/<YYYY-MM-DD_HHMM_nom>.json, type photo/album, send_at aniq 09:00 yoki 18:00 +05:00, tugma "⭐ Botga kirish".
+- Telegram (2026-12-07 dan): FAQAT rasm + bitta yashil tugma, matn/caption YO'Q. Rich xabar: telegram/queue/<YYYY-MM-DD_HHMM_nom>.json, send_at aniq 09:00 yoki 18:00 +05:00:
+  {"send_at":"...","type":"rich","media":["posts/<fayl>.jpg"],"html":"<figure><img src=\"tg://photo?id=s1\"/></figure><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"success\" url=\"https://t.me/StarsFuelApp?start=true\">⭐ Botga kirish</tg-button></tg-button-row>","fallback":{"type":"photo","media":["posts/<fayl>.jpg"],"text":"","buttons":[[{"text":"⭐ Botga kirish","url":"https://t.me/StarsFuelApp?start=true"}]]}}
+  Sarlavha, paragraf, blockquote qo'shilmaydi. Navbatga qo'yishdan oldin telegram/queue va telegram/sent da shu sana/vaqt posti yo'qligini tekshiring (takror bo'lmasin).
 
 ## G'oya banki (ishlatilmaganlari)
 - Savol-javob (FAQ) karusel: to'lov qanday, qancha vaqt, xavfsizmi
