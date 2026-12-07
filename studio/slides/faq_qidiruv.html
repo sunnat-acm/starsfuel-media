@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:500;src:url(inter-latin-500-normal.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#fff}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#1B1E24;background:#F6F7FA}
+.top{position:absolute;left:64px;right:64px;top:56px;display:flex;align-items:center;gap:16px}
+.top img{width:72px;height:72px;padding:10px;background:#1B1E24;border-radius:20px}
+.top b{font:900 30px I;letter-spacing:3px}
+.top i{margin-left:auto;font:700 22px I;font-style:normal;color:#6B7280;background:#fff;border:2px solid #E4E7EE;border-radius:40px;padding:10px 22px}
+.search{position:absolute;left:64px;right:64px;top:160px;background:#fff;border-radius:44px;box-shadow:0 18px 50px rgba(30,40,80,.12);border:2px solid #E4E7EE;overflow:hidden}
+.bar{display:flex;align-items:center;gap:20px;height:96px;padding:0 34px}
+.mag{width:34px;height:34px;border:5px solid #9AA1AE;border-radius:50%;position:relative;flex:none}
+.mag:after{content:"";position:absolute;width:14px;height:5px;background:#9AA1AE;right:-12px;bottom:-6px;transform:rotate(45deg);border-radius:3px}
+.q{font:600 36px I;white-space:nowrap}
+.cur{display:inline-block;width:3px;height:40px;background:#2F6BFF;vertical-align:-7px;margin-left:3px}
+.sug{border-top:2px solid #EEF0F4;padding:8px 0 14px}
+.s{display:flex;align-items:center;gap:20px;padding:12px 34px;font:500 28px I;color:#444B57}
+.s b{font-weight:800;color:#1B1E24}
+.s .m2{width:22px;height:22px;border:4px solid #C3C8D1;border-radius:50%;flex:none;margin:0 6px}
+.lbl{position:absolute;left:64px;top:590px;font:800 26px I;letter-spacing:2px;color:#6B7280}
+.faq{position:absolute;left:64px;right:64px;top:640px}
+.it{background:#fff;border:2px solid #E4E7EE;border-radius:30px;padding:28px 30px;margin-bottom:20px;display:flex;gap:24px;align-items:flex-start}
+.it img{width:76px;height:76px;flex:none}
+.it .t{flex:1}
+.it h3{margin:4px 0 6px;font:800 32px/1.2 I}
+.it p{margin:0;font:500 26px/1.4 I;color:#4B5260}
+.it p b{color:#1B1E24;font-weight:800}
+.it .ch{width:44px;height:44px;border-radius:50%;background:#EEF2FF;flex:none;margin-top:6px;position:relative}
+.it .ch:after{content:"";position:absolute;left:14px;top:11px;width:12px;height:12px;border-right:4px solid #2F6BFF;border-bottom:4px solid #2F6BFF;transform:rotate(45deg)}
+.cta{position:absolute;left:64px;right:64px;bottom:58px;height:112px;border-radius:56px;background:#2BB24C;display:flex;align-items:center;justify-content:center;gap:18px;color:#fff;font:900 38px I;box-shadow:0 16px 40px rgba(43,178,76,.35)}
+.cta img{width:58px;height:58px}
+</style></head><body>
+<div id="b">
+ <div class="top"><img src="../../brand/logo.svg"><b>STARSFUEL</b><i>Ko'p so'raladi</i></div>
+ <div class="search">
+  <div class="bar"><div class="mag"></div><div class="q">stars qayerdan olsam<span class="cur"></span></div></div>
+  <div class="sug">
+   <div class="s"><span class="m2"></span>stars qayerdan olsam <b>arzon?</b></div>
+   <div class="s"><span class="m2"></span>stars qayerdan olsam <b>so'mda?</b></div>
+   <div class="s"><span class="m2"></span>telegram premium <b>qancha turadi?</b></div>
+  </div>
+ </div>
+ <div class="lbl">JAVOBLAR</div>
+ <div class="faq">
+  <div class="it"><img src="../tg_icons/ios/png/ios_093.png"><div class="t"><h3>Stars qancha turadi?</h3><p><b>50 Stars — 11 000</b> so'm, <b>100 Stars — 22 000</b> so'm.</p></div><div class="ch"></div></div>
+  <div class="it"><img src="../tg_icons/ios/png/ios_077.png"><div class="t"><h3>Premium bormi?</h3><p>Ha: <b>3 oy 190 000</b>, 6 oy 250 000, 12 oy 400 000 so'm.</p></div><div class="ch"></div></div>
+  <div class="it"><img src="../tg_icons/ios/png/ios_044.png"><div class="t"><h3>Qanday buyurtma beraman?</h3><p>@StarsFuelApp botiga kiring, xizmatni tanlang va to'lang.</p></div><div class="ch"></div></div>
+ </div>
+ <div class="cta"><img src="../tg_icons/ios/png/ios_093.png">Botda buyurtma bering</div>
+</div>
+<script>Promise.all([document.fonts.ready,...[...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r}))]).then(()=>window.ready=true)</script>
+</body></html>
