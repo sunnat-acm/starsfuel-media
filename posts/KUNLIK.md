@@ -14,7 +14,6 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
   Sarlavha, paragraf, blockquote qo'shilmaydi. Navbatga qo'yishdan oldin telegram/queue va telegram/sent da shu sana/vaqt posti yo'qligini tekshiring (takror bo'lmasin).
 
 ## G'oya banki (ishlatilmaganlari)
-- Savol-javob (FAQ) karusel: to'lov qanday, qancha vaqt, xavfsizmi
 - Telegram raqam: qaysi davlatlar mavjud
 - Chiptaga/kvitansiyaga o'xshamagan "chek" uslubi YO'Q (yolg'on hujjat bo'lmasin)
 
@@ -32,3 +31,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-06 09:00: "Stars olishning ikki yo'li" (yo'l belgilari/magistral ko'rsatkich uslubi, yashil-sariq, taqqoslash) — IG + TG
 - 2026-12-06 18:00: "Yakshanba — o'zingizni siylang" (varaqli devor kalendari uslubi, qizil-krem qog'oz, hafta kunlari mavzusi) — IG + TG
 - 2026-12-07 09:00: "Dushanba prognozi: Stars yog'adi" (ob-havo ilovasi uslubi, ko'k osmon + glass kartalar, narxlar prognoz sifatida) — IG + TG
+- 2026-12-07 18:00: "Stars qayerdan olsam?" FAQ (qidiruv tizimi uslubi: qidiruv qatori + avtoto'ldirish + javob akkordeoni, oq-och kulrang) — IG + TG
