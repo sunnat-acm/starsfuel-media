@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:500;src:url(inter-latin-500-normal.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:radial-gradient(520px 420px at 82% 12%,rgba(255,214,120,.55),transparent 70%),linear-gradient(170deg,#3E7FD6 0%,#5C9BE6 45%,#8DB9EE 100%)}
+.cloud{position:absolute;background:rgba(255,255,255,.22);border-radius:200px;filter:blur(2px)}
+.top{position:absolute;left:64px;right:64px;top:54px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:14px;font:900 26px I;letter-spacing:3px}
+.br img{width:54px;height:54px}
+.loc{font:700 24px I;opacity:.9}
+.hero{position:absolute;left:64px;top:150px;right:64px}
+.city{font:600 40px I;opacity:.95}
+.temp{display:flex;align-items:center;gap:26px;margin-top:6px}
+.temp b{font:500 190px/1 I;letter-spacing:-8px}
+.temp img{width:170px;height:170px;filter:drop-shadow(0 16px 30px rgba(120,70,0,.35))}
+.cond{font:700 44px I;margin-top:4px}
+.cond span{color:#FFE08A}
+.sub{font:600 28px I;opacity:.85;margin-top:8px}
+.card{position:absolute;left:52px;right:52px;background:rgba(18,52,110,.30);backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.22);border-radius:34px;padding:22px 30px}
+.card .h{display:flex;align-items:center;gap:10px;font:700 20px I;letter-spacing:2px;opacity:.75;padding-bottom:14px;border-bottom:1.5px solid rgba(255,255,255,.2)}
+.hours{display:flex;justify-content:space-between;padding-top:16px}
+.hr{width:180px;text-align:center}
+.hr .t{font:700 24px I;opacity:.85;white-space:nowrap}
+.hr img{width:72px;height:72px;margin:10px 0 6px}
+.hr .p{font:800 30px I;white-space:nowrap}
+.hr .p small{font:600 19px I;opacity:.8}
+.row{display:flex;align-items:center;gap:20px;padding:15px 0;border-top:1.5px solid rgba(255,255,255,.14)}
+.row:first-of-type{border-top:0}
+.row img{width:58px;height:58px;flex:none}
+.row .n{flex:1;font:700 31px I;white-space:nowrap}
+.row .n small{display:block;font:600 20px I;opacity:.75;margin-top:2px}
+.row .bar{width:170px;height:10px;border-radius:6px;background:linear-gradient(90deg,#9FE3FF,#FFD45A);opacity:.9}
+.row .p{width:220px;text-align:right;font:800 32px I;white-space:nowrap}
+.row .p small{font:600 20px I;opacity:.8}
+.cta{position:absolute;left:52px;right:52px;top:1198px;height:104px;background:#fff;border-radius:30px;display:flex;align-items:center;justify-content:space-between;padding:0 34px;color:#2B63B5}
+.cta .a{font:700 22px I;letter-spacing:2px;color:#6b7c95}
+.cta .b{font:900 40px I;letter-spacing:-1px}
+.arr{width:72px;height:72px;border-radius:50%;background:#2B63B5;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div id="b">
+ <div class="cloud" style="width:420px;height:120px;left:-120px;top:120px"></div>
+ <div class="cloud" style="width:300px;height:90px;right:-60px;top:330px"></div>
+ <div class="top">
+  <div class="br"><img src="../../brand/logo.svg">STARSFUEL</div>
+  <div class="loc">Dushanba · 09:00</div>
+ </div>
+ <div class="hero">
+  <div class="city">Telegram, bugun</div>
+  <div class="temp"><b>50<span style="font-size:90px;letter-spacing:0">★</span></b><img src="../tg_icons/ios/png/ios_093.png"></div>
+  <div class="cond">Prognoz: <span>Stars yog'adi</span></div>
+  <div class="sub">Haftani yulduzli boshlang — narxlar ochiq</div>
+ </div>
+ <div class="card" style="top:580px">
+  <div class="h">STARS · PREMIUM PROGNOZI</div>
+  <div class="hours">
+   <div class="hr"><div class="t">50 Stars</div><img src="../tg_icons/ios/png/ios_093.png"><div class="p">11 000</div></div>
+   <div class="hr"><div class="t">100 Stars</div><img src="../tg_icons/ios/png/ios_078.png"><div class="p">22 000</div></div>
+   <div class="hr"><div class="t">Premium 3 oy</div><img src="../tg_icons/ios/png/ios_077.png"><div class="p">190 000</div></div>
+   <div class="hr"><div class="t">Premium 12 oy</div><img src="../tg_icons/ios/png/ios_100.png"><div class="p">400 000</div></div>
+  </div>
+ </div>
+ <div class="card" style="top:850px;padding-top:14px;padding-bottom:6px">
+  <div class="row"><img src="../tg_icons/ios/png/ios_044.png"><div class="n">Telegram raqam<small>yangi akkaunt uchun</small></div><div class="bar"></div><div class="p">10 000</div></div>
+  <div class="row"><img src="../tg_icons/ios/png/ios_094.png"><div class="n">MLBB olmos<small>Mobile Legends</small></div><div class="bar" style="width:120px"></div><div class="p"><small>dan </small>9 967</div></div>
+  <div class="row"><img src="../tg_icons/ios/png/ios_070.png"><div class="n">Gift · PUBG UC · FF<small>narxi botda</small></div><div class="bar" style="width:90px"></div><div class="p" style="font-size:28px">botda</div></div>
+ </div>
+ <div class="cta">
+  <div><div class="a">SO'MDA · BOTDA BUYURTMA</div><div class="b">@StarsFuelApp</div></div>
+  <div class="arr"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M6 17h20M18 8l9 9-9 9" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ </div>
+</div>
+<script>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true)</script>
+</body></html>
