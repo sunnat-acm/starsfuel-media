@@ -29,3 +29,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-05 18:00: "Olmos tugadimi? Reload" (o'yin HUD/inventar uslubi, neon ko'k-binafsha, MLBB/PUBG/FF donati) — IG + TG
 - 2026-12-06 09:00: "Stars olishning ikki yo'li" (yo'l belgilari/magistral ko'rsatkich uslubi, yashil-sariq, taqqoslash) — IG + TG
 - 2026-12-06 18:00: "Yakshanba — o'zingizni siylang" (varaqli devor kalendari uslubi, qizil-krem qog'oz, hafta kunlari mavzusi) — IG + TG
+- 2026-12-07 09:00: "Dushanba prognozi: Stars yog'adi" (ob-havo ilovasi uslubi, ko'k osmon + glass kartalar, narxlar prognoz sifatida) — IG + TG
