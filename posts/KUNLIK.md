@@ -33,3 +33,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-07 09:00: "Dushanba prognozi: Stars yog'adi" (ob-havo ilovasi uslubi, ko'k osmon + glass kartalar, narxlar prognoz sifatida) — IG + TG
 - 2026-12-07 18:00: "Stars qayerdan olsam?" FAQ (qidiruv tizimi uslubi: qidiruv qatori + avtoto'ldirish + javob akkordeoni, oq-och kulrang) — IG + TG
 - 2026-12-08 09:00: "Tanlang. Bosing. Oling." (vending avtomat uslubi: qizil korpus, oyna ortida A1–C3 slotlar, LCD + klaviatura, barcha narxlar) — IG + TG
+- 2026-12-08 18:00: "Kechki playlist" (musiqa pleyeri/playlist uslubi: quyosh botishi gradienti, albom muqovasi, 9 trek = narxlar, pastda pleyer paneli) — IG + TG
