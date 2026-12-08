@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:linear-gradient(180deg,#C2552E 0%,#7A2E3A 26%,#2A1630 52%,#0E0C16 78%,#0A0910 100%)}
+.top{position:absolute;left:60px;right:60px;top:44px;display:flex;align-items:center;justify-content:space-between}
+.br{display:flex;align-items:center;gap:14px;font:900 26px I;letter-spacing:3px}
+.br img{width:54px;height:54px}
+.tag{font:800 20px I;letter-spacing:2px;color:#FFE2C8;background:rgba(0,0,0,.25);border-radius:30px;padding:10px 20px}
+.hero{position:absolute;left:60px;right:60px;top:140px;display:flex;gap:44px;align-items:flex-end}
+.cover{width:330px;height:330px;flex:none;border-radius:18px;position:relative;overflow:hidden;
+ background:radial-gradient(260px 220px at 70% 25%,#FFB45C 0%,#F0603A 45%,#8C2340 100%);box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.cover img.lg{position:absolute;left:34px;top:34px;width:120px;height:120px}
+.cover img.st{position:absolute;right:-38px;bottom:-30px;width:180px;height:180px;transform:rotate(-12deg);filter:drop-shadow(0 14px 20px rgba(0,0,0,.4))}
+.cover .ct{position:absolute;left:34px;bottom:34px;font:900 38px/0.95 I;letter-spacing:-1px}
+.meta{padding-bottom:6px}
+.meta small{font:800 20px I;letter-spacing:3px;color:#FFD2B0}
+.meta h1{margin:10px 0 14px;font:900 86px/0.95 I;letter-spacing:-3px}
+.meta p{margin:0;font:700 24px/1.4 I;color:#F3DCD2}
+.meta p b{color:#fff}
+.list{position:absolute;left:60px;right:60px;top:512px}
+.hd{display:flex;align-items:center;padding:0 18px 12px;font:700 18px I;letter-spacing:2px;color:#a89aa8;border-bottom:1px solid rgba(255,255,255,.14)}
+.hd .n{width:52px}.hd .x{flex:1}
+.r{display:flex;align-items:center;height:66px;padding:0 18px;border-radius:12px}
+.r .n{width:52px;font:700 24px M;color:#9d93a3}
+.r img{width:46px;height:46px;margin-right:18px}
+.r .x{flex:1;font:800 28px I;white-space:nowrap}
+.r .x span{font:600 20px I;color:#a89aa8;margin-left:10px}
+.r .p{font:700 26px M;white-space:nowrap}
+.r .p small{font:600 18px I;color:#a89aa8;margin-left:6px}
+.r.on{background:rgba(255,138,61,.16)}
+.r.on .x,.r.on .n{color:#FF9A52}
+.eq{display:flex;gap:4px;align-items:flex-end;height:24px;width:52px}
+.eq i{display:block;width:6px;background:#FF9A52;border-radius:2px}
+.player{position:absolute;left:40px;right:40px;bottom:40px;height:150px;border-radius:26px;background:#1B1722;border:1px solid rgba(255,255,255,.08);box-shadow:0 -10px 40px rgba(0,0,0,.4);padding:22px 30px}
+.pl1{display:flex;align-items:center;gap:20px}
+.pl1 img{width:62px;height:62px;border-radius:12px}
+.pl1 .t{flex:1;font:800 26px I}
+.pl1 .t small{display:block;font:600 19px I;color:#a89aa8;margin-top:2px}
+.ctr{display:flex;align-items:center;gap:26px}
+.pb{width:64px;height:64px;border-radius:50%;background:#FF8A3D;display:flex;align-items:center;justify-content:center}
+.bar{margin-top:20px;display:flex;align-items:center;gap:16px;font:700 17px M;color:#a89aa8}
+.trk{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.15);position:relative}
+.trk i{position:absolute;left:0;top:0;bottom:0;width:62%;background:#FF8A3D;border-radius:3px}
+.trk i:after{content:"";position:absolute;right:-8px;top:-5px;width:16px;height:16px;border-radius:50%;background:#fff}
+</style></head><body>
+<div id="b">
+ <div class="top"><div class="br"><img src="../../brand/logo.svg">STARSFUEL</div><div class="tag">18:00 · KECHKI EFIR</div></div>
+ <div class="hero">
+  <div class="cover"><img class="lg" src="../../brand/logo.svg"><img class="st" src="../tg_icons/ios/png/ios_093.png"><div class="ct">Stars<br>Mix</div></div>
+  <div class="meta"><small>PLAYLIST</small><h1>Kechki<br>playlist</h1><p><b>StarsFuelApp</b> · 9 trek<br>Har biri — bir bosishda</p></div>
+ </div>
+ <div class="list">
+  <div class="hd"><span class="n">#</span><span class="x">NOMI</span><span>NARX, SO'M</span></div>
+  <div class="r on"><span class="n"><span class="eq"><i style="height:14px"></i><i style="height:24px"></i><i style="height:9px"></i><i style="height:19px"></i></span></span><img src="../tg_icons/ios/png/ios_093.png"><span class="x">50 Stars</span><span class="p">11 000</span></div>
+  <div class="r"><span class="n">2</span><img src="../tg_icons/ios/png/ios_078.png"><span class="x">100 Stars</span><span class="p">22 000</span></div>
+  <div class="r"><span class="n">3</span><img src="../tg_icons/ios/png/ios_077.png"><span class="x">Premium<span>1 oy</span></span><span class="p">45 000</span></div>
+  <div class="r"><span class="n">4</span><img src="../tg_icons/ios/png/ios_077.png"><span class="x">Premium<span>3 oy</span></span><span class="p">190 000</span></div>
+  <div class="r"><span class="n">5</span><img src="../tg_icons/ios/png/ios_100.png"><span class="x">Premium<span>6 oy</span></span><span class="p">250 000</span></div>
+  <div class="r"><span class="n">6</span><img src="../tg_icons/ios/png/ios_100.png"><span class="x">Premium<span>12 oy</span></span><span class="p">400 000</span></div>
+  <div class="r"><span class="n">7</span><img src="../tg_icons/ios/png/ios_044.png"><span class="x">Telegram raqam</span><span class="p">10 000</span></div>
+  <div class="r"><span class="n">8</span><img src="../tg_icons/ios/png/ios_094.png"><span class="x">MLBB olmos</span><span class="p">9 967<small>dan</small></span></div>
+  <div class="r"><span class="n">9</span><img src="../tg_icons/ios/png/ios_070.png"><span class="x">Gift · NFT · UC · FF</span><span class="p" style="font-family:I;font-weight:800;color:#FF9A52">botda</span></div>
+ </div>
+ <div class="player">
+  <div class="pl1"><img src="../../brand/logo.svg"><div class="t">Hozir: 50 Stars — 11 000 so'm<small>@StarsFuelApp · tez, 24/7</small></div>
+   <div class="ctr">
+    <svg width="34" height="34" viewBox="0 0 24 24"><path fill="#ddd" d="M6 5h2.5v14H6zM20 5v14L9 12z"/></svg>
+    <div class="pb"><svg width="30" height="30" viewBox="0 0 24 24"><path fill="#1B1722" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></div>
+    <svg width="34" height="34" viewBox="0 0 24 24"><path fill="#ddd" d="M15.5 5H18v14h-2.5zM4 5l11 7-11 7z"/></svg>
+   </div></div>
+  <div class="bar"><span>18:00</span><div class="trk"><i></i></div><span>24/7</span></div>
+ </div>
+</div>
+<script>Promise.all([document.fonts.ready,...[...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r}))]).then(()=>window.ready=true)</script>
+</body></html>
