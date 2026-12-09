@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#E6EDF3;
+ background:radial-gradient(900px 600px at 85% -10%,#1F6FEB55,transparent 60%),radial-gradient(700px 500px at 0% 110%,#2EA04355,transparent 60%),#0B0F17}
+.head{position:absolute;left:64px;right:64px;top:56px;display:flex;align-items:center;justify-content:space-between}
+.br{display:flex;align-items:center;gap:14px;font:900 26px I;letter-spacing:3px}
+.br img{width:54px;height:54px}
+.chip{font:700 20px M;color:#7EE787;background:#2EA0431f;border:1px solid #2EA04366;border-radius:30px;padding:10px 20px}
+h1{position:absolute;left:64px;right:64px;top:150px;margin:0;font:900 92px/0.98 I;letter-spacing:-3px}
+h1 em{font-style:normal;color:#FFC94D}
+.sub{position:absolute;left:66px;top:350px;font:600 28px I;color:#9DA7B3}
+.win{position:absolute;left:52px;right:52px;top:420px;height:760px;border-radius:24px;background:#0D1117;border:1px solid #30363D;box-shadow:0 40px 80px rgba(0,0,0,.6);overflow:hidden}
+.bar{height:58px;background:#161B22;border-bottom:1px solid #30363D;display:flex;align-items:center;padding:0 22px;gap:10px}
+.dot{width:14px;height:14px;border-radius:50%}
+.tab{margin-left:22px;height:58px;display:flex;align-items:center;gap:10px;padding:0 22px;background:#0D1117;border-top:2px solid #F78166;font:700 19px M;color:#E6EDF3}
+.tab img{width:26px;height:26px}
+.tab2{height:58px;display:flex;align-items:center;padding:0 18px;font:500 19px M;color:#7D8590}
+.code{padding:22px 0 0;font:500 25px/45px M}
+.ln{display:flex;align-items:center;height:45px;white-space:pre}
+.ln .n{width:72px;text-align:right;padding-right:26px;color:#484F58}
+.ln img{width:32px;height:32px;margin:0 8px 0 2px;vertical-align:middle}
+.ln.hl{background:#1F6FEB22;box-shadow:inset 4px 0 #58A6FF}
+.k{color:#FF7B72}.v{color:#D2A8FF}.s{color:#A5D6FF}.num{color:#79C0FF}.c{color:#8B949E;font-style:italic}.p{color:#E6EDF3}.f{color:#FFA657}.kk{display:inline-block;width:345px}.ln>span:first-child+img{margin-left:30px}
+.term{position:absolute;left:0;right:0;bottom:0;height:118px;background:#010409;border-top:1px solid #30363D;padding:18px 28px;font:500 22px/38px M;color:#9DA7B3}
+.term b{color:#7EE787;font-weight:700}
+.cta{position:absolute;left:52px;right:52px;bottom:52px;height:100px;border-radius:24px;background:#238636;display:flex;align-items:center;justify-content:center;gap:18px;font:900 38px I;color:#fff;box-shadow:0 16px 40px #2EA04366}
+.cta span{font:700 26px M;opacity:.85}
+</style></head><body>
+<div id="b">
+ <div class="head"><div class="br"><img src="../../brand/logo.svg">STARSFUEL</div><div class="chip">● 09:00 · build passed</div></div>
+ <h1>Ertalabki <em>deploy:</em><br>Stars tayyor</h1>
+ <div class="sub">Narxlar kodda emas — botda. Lekin shunday ko'rinadi:</div>
+ <div class="win">
+  <div class="bar"><i class="dot" style="background:#FF5F57"></i><i class="dot" style="background:#FEBC2E"></i><i class="dot" style="background:#28C840"></i>
+   <div class="tab"><img src="../../brand/logo.svg">narxlar.js</div><div class="tab2">bot.config</div></div>
+  <div class="code">
+<div class="ln"><span class="n">1</span><span class="c">// StarsFuelApp — narxlar, so'm</span></div>
+<div class="ln"><span class="n">2</span><span class="k">const&nbsp;</span><span class="v">narx&nbsp;</span><span class="p">= {</span></div>
+<div class="ln hl"><span class="n">3</span>  <img src="../tg_icons/ios/png/ios_093.png"><span class="s kk">"50 Stars"<span class="p">:</span></span><span class="num">11_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">4</span>  <img src="../tg_icons/ios/png/ios_078.png"><span class="s kk">"100 Stars"<span class="p">:</span></span><span class="num">22_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">5</span>  <img src="../tg_icons/ios/png/ios_077.png"><span class="s kk">"Premium 1 oy"<span class="p">:</span></span><span class="num">45_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">6</span>  <img src="../tg_icons/ios/png/ios_077.png"><span class="s kk">"Premium 3 oy"<span class="p">:</span></span><span class="num">190_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">7</span>  <img src="../tg_icons/ios/png/ios_077.png"><span class="s kk">"Premium 6 oy"<span class="p">:</span></span><span class="num">250_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">8</span>  <img src="../tg_icons/ios/png/ios_100.png"><span class="s kk">"Premium 12 oy"<span class="p">:</span></span><span class="num">400_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">9</span>  <img src="../tg_icons/ios/png/ios_044.png"><span class="s kk">"Tg raqam"<span class="p">:</span></span><span class="num">10_000</span><span class="p">,</span></div>
+<div class="ln"><span class="n">10</span>  <img src="../tg_icons/ios/png/ios_094.png"><span class="s kk">"MLBB olmos"<span class="p">:</span></span><span class="num">9_967</span><span class="p">, </span><span class="c">// dan</span></div>
+<div class="ln"><span class="n">11</span>  <img src="../tg_icons/ios/png/ios_070.png"><span class="s kk">"Gift·NFT·UC·FF"<span class="p">:</span></span><span class="s">"botda"</span></div>
+<div class="ln"><span class="n">12</span><span class="p">};</span></div>
+  </div>
+  <div class="term"><b>$</b> <span class="f">start</span> @StarsFuelApp<br><b>✓</b> ulandi · bir bosishda xarid</div>
+ </div>
+ <div class="cta">Botga kirish <span>→ StarsFuelApp</span></div>
+</div>
+<script>document.fonts.ready.then(()=>{window.ready=true})</script>
+</body></html>
