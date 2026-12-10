@@ -36,3 +36,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-08 18:00: "Kechki playlist" (musiqa pleyeri/playlist uslubi: quyosh botishi gradienti, albom muqovasi, 9 trek = narxlar, pastda pleyer paneli) — IG + TG
 - 2026-12-09 09:00: "Ertalabki deploy: Stars tayyor" (kod muharriri/IDE uslubi: to'q GitHub-dark oyna, narxlar.js obyekti, terminal qatori, yashil CTA) — IG + TG
 - 2026-12-09 18:00: "Kechki eslatmalar" (probka doska uslubi: yog'och ramka, qadalgan rangli stikerlar + knopkalar, skotch, barcha narxlar, yashil CTA) — IG + TG
+- 2026-12-10 09:00: "Ertalabki reyslar jo'naydi" (aeroport uchish tablosi / split-flap uslubi: to'q fon, sariq-yashil mono harflar katakchalarda, REYS·YO'NALISH·SO'M·HOLAT, barcha narxlar, yashil CTA) — IG + TG
