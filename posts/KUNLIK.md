@@ -39,3 +39,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-10 09:00: "Ertalabki reyslar jo'naydi" (aeroport uchish tablosi / split-flap uslubi: to'q fon, sariq-yashil mono harflar katakchalarda, REYS·YO'NALISH·SO'M·HOLAT, barcha narxlar, yashil CTA) — IG + TG
 - 2026-12-10 18:00: "Bugun osmonda Stars turkumi" (yulduz xaritasi/planetariy uslubi: to'q ko'k tungi osmon, oltin yulduz nuqtalar punktir chiziqlar bilan bog'langan, glass kartalarda barcha narxlar, yashil CTA) — IG + TG
 - 2026-12-11 09:00: "Budilnik" (iOS soat ilovasi / budilnik ro'yxati uslubi: qora fon + tong quyoshi nuri, 07:00–09:00 signallar = barcha narxlar, yashil toggle, yashil CTA) — IG + TG
+- 2026-12-11 18:00: "Kechki efir: Stars" (retro CRT televizor + teletekst/teledastur uslubi: yog'och korpus, P100 sahifa, 18:00–21:00 dastur = barcha narxlar, rangli tugmalar, yashil CTA) — IG + TG
