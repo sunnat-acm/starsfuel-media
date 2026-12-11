@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:400;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:linear-gradient(180deg,#1a1206 0%,#000 30%,#000 100%)}
+.sun{position:absolute;left:50%;top:-520px;width:1100px;height:800px;transform:translateX(-50%);border-radius:50%;
+ background:radial-gradient(closest-side,rgba(255,170,60,.55),rgba(255,120,40,.18) 60%,transparent)}
+.status{position:absolute;left:56px;right:56px;top:30px;display:flex;justify-content:space-between;font:600 30px I}
+.nav{position:absolute;left:48px;right:48px;top:96px;display:flex;justify-content:space-between;align-items:center;font:400 34px I;color:#FF9F0A}
+.nav .lg{display:flex;align-items:center;gap:14px;color:#fff;font:900 28px I;letter-spacing:4px}
+.nav .lg img{width:60px;height:60px}
+h1{position:absolute;left:48px;top:170px;margin:0;font:800 92px/1 I;letter-spacing:-2px}
+.sub{position:absolute;left:52px;top:280px;font:600 30px I;color:#8e8e93}
+.sub b{color:#FF9F0A}
+.list{position:absolute;left:48px;right:48px;top:350px}
+.sec{font:600 26px I;color:#8e8e93;letter-spacing:1px;text-transform:uppercase;padding:0 4px 10px;display:flex;align-items:center;gap:12px}
+.sec img{width:34px;height:34px}
+.r{display:flex;align-items:center;height:86px;border-bottom:1.5px solid #2c2c2e}
+.t{font:400 64px/1 I;letter-spacing:-1px;width:220px}
+.t small{font-size:30px;margin-left:4px;color:#8e8e93}
+.lb{flex:1;display:flex;align-items:center;gap:14px;font:600 30px I;color:#ebebf5}
+.lb img{width:46px;height:46px}
+.lb .p{margin-left:auto;margin-right:26px;font:800 32px I;color:#fff;text-align:right}
+.lb .p i{font-style:normal;font-weight:600;font-size:22px;color:#8e8e93;display:block;margin-top:2px}
+.tg{width:92px;height:56px;border-radius:28px;background:#34C759;position:relative;flex:none}
+.tg:after{content:"";position:absolute;right:3px;top:3px;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.note{position:absolute;left:48px;right:48px;top:1106px;font:600 26px I;color:#8e8e93;display:flex;align-items:center;gap:12px}
+.note img{width:38px;height:38px}
+.cta{position:absolute;left:48px;right:48px;bottom:50px;height:116px;border-radius:24px;background:#1F9D4C;
+ display:flex;align-items:center;justify-content:center;gap:18px;font:900 42px I;box-shadow:0 18px 40px rgba(31,157,76,.35)}
+.cta span{font:600 28px I;opacity:.9}
+.cta img{width:56px;height:56px}
+</style></head><body>
+<div id="b"><div class="sun"></div>
+ <div class="status"><span>08:59</span><span>●●●● 5G</span></div>
+ <div class="nav"><span>Tahrirlash</span><div class="lg"><img src="../../brand/logo.svg">STARSFUEL</div><span style="font-size:52px;line-height:1">+</span></div>
+ <h1>Budilnik</h1>
+ <div class="sub">Uyg'onish vaqti — <b>Stars vaqti</b></div>
+ <div class="list">
+  <div class="sec"><img src="../tg_icons/ios/png/ios_086.png">Ertalabki signal · StarsFuelApp</div>
+  <div id="rows"></div>
+ </div>
+ <div class="note"><img src="../tg_icons/ios/png/ios_070.png">Gift, NFT, PUBG UC va Free Fire narxlari — botda.</div>
+ <div class="cta"><img src="../tg_icons/ios/png/ios_093.png">StarsFuelApp <span>→ uyg'oning, oling</span></div>
+</div>
+<script>
+const R=[
+ ['07:00','ios_093','50 Stars','11 000',"so'm"],
+ ['07:15','ios_078','100 Stars','22 000',"so'm"],
+ ['07:30','ios_077','Premium 1 oy','45 000',"admin orqali"],
+ ['07:45','ios_077','Premium 3 oy','190 000',"so'm"],
+ ['08:00','ios_077','Premium 6 oy','250 000',"so'm"],
+ ['08:15','ios_077','Premium 12 oy','400 000',"so'm"],
+ ['08:30','ios_044','Telegram raqam','10 000',"so'm"],
+ ['09:00','ios_094','MLBB olmos','9 967',"so'mdan"],
+];
+document.getElementById('rows').innerHTML=R.map(r=>`<div class="r"><div class="t">${r[0]}</div><div class="lb"><img src="../tg_icons/ios/png/${r[1]}.png">${r[2]}<div class="p">${r[3]}<i>${r[4]}</i></div></div><div class="tg"></div></div>`).join('');
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})))).then(()=>window.ready=true)
+</script></body></html>
