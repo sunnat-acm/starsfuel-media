@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;
+ background:radial-gradient(900px 700px at 50% 42%,#3a2414 0%,#1c110a 55%,#0d0806 100%)}
+.top{position:absolute;left:60px;right:60px;top:46px;display:flex;justify-content:space-between;align-items:center}
+.top .lg{display:flex;align-items:center;gap:14px;font:900 30px I;letter-spacing:5px}
+.top .lg img{width:64px;height:64px}
+.top .on{display:flex;align-items:center;gap:12px;font:700 26px M;color:#ff5a4e;letter-spacing:3px}
+.top .on i{width:18px;height:18px;border-radius:50%;background:#ff3b30;box-shadow:0 0 14px #ff3b30}
+h1{position:absolute;left:60px;right:60px;top:132px;margin:0;font:900 84px/1 I;letter-spacing:-2px;color:#ffe9c9}
+h1 b{color:#ffb547}
+.sub{position:absolute;left:62px;top:228px;font:600 30px I;color:#c9a98a}
+/* TV */
+.tv{position:absolute;left:50px;right:50px;top:290px;height:820px;border-radius:46px;
+ background:linear-gradient(160deg,#6b4423,#4a2c15 45%,#2e1a0c);box-shadow:0 40px 80px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,220,170,.25);padding:34px}
+.bez{position:absolute;left:34px;top:34px;right:190px;bottom:34px;border-radius:30px;background:#141414;padding:22px;box-shadow:inset 0 0 0 4px #2a2a2a}
+.scr{position:relative;width:100%;height:100%;border-radius:60px/46px;overflow:hidden;background:#000;
+ box-shadow:inset 0 0 90px rgba(0,0,0,.95)}
+.scr:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 5px);pointer-events:none}
+.scr:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 35% 20%,rgba(255,255,255,.10),transparent 55%);z-index:2;pointer-events:none}
+.tt{position:absolute;inset:26px 34px;font:700 27px/1 M;color:#fff}
+.hd{display:flex;justify-content:space-between;color:#fff;margin-bottom:14px}
+.hd span:first-child{color:#00e5ff}
+.hd span:last-child{color:#ffd400}
+.ban{background:#0033cc;color:#ffd400;padding:12px 14px;font:700 34px M;letter-spacing:2px;margin-bottom:16px;display:flex;justify-content:space-between}
+.ban em{font-style:normal;color:#fff}
+.r{display:flex;align-items:center;height:56px;border-bottom:2px dashed rgba(255,255,255,.12)}
+.r .k{width:104px;color:#00e5ff}
+.r .n{flex:1;color:#fff;display:flex;align-items:center;gap:12px}
+.r .n img{width:34px;height:34px}
+.r .p{color:#3dff6e;text-align:right}
+.r .p small{color:#ffd400;font-size:20px;margin-left:6px}
+.ft{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;font:700 20px M}
+.ft div{flex:1;padding:9px 6px;text-align:center;color:#000}
+/* side panel */
+.side{position:absolute;right:34px;top:34px;width:136px;bottom:34px;border-radius:22px;background:linear-gradient(180deg,#2a1a0e,#1a0f07);display:flex;flex-direction:column;align-items:center;padding-top:40px;gap:34px}
+.knob{width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d9c7a8,#8a7350 60%,#4b3a22);box-shadow:0 6px 12px rgba(0,0,0,.6);position:relative}
+.knob:after{content:"";position:absolute;left:43px;top:8px;width:6px;height:30px;border-radius:3px;background:#2b1d0e}
+.knob.b:after{transform:rotate(60deg);transform-origin:3px 38px}
+.grill{width:92px;flex:1;margin-bottom:30px;background:repeating-linear-gradient(0deg,#120a04 0 6px,#3a2513 6px 12px);border-radius:10px}
+.ch{font:700 22px M;color:#ffb547;letter-spacing:2px}
+.legs{position:absolute;left:170px;right:170px;top:1108px;display:flex;justify-content:space-between}
+.legs i{width:26px;height:46px;background:#2e1a0c;border-radius:0 0 8px 8px}
+.note{position:absolute;left:60px;right:60px;top:1166px;font:600 26px I;color:#c9a98a;display:flex;align-items:center;gap:12px}
+.note img{width:36px;height:36px}
+.cta{position:absolute;left:60px;right:60px;bottom:40px;height:104px;border-radius:24px;background:#1F9D4C;
+ display:flex;align-items:center;justify-content:center;gap:18px;font:900 40px I;box-shadow:0 18px 40px rgba(31,157,76,.35)}
+.cta span{font:600 27px I;opacity:.9}
+.cta img{width:52px;height:52px}
+</style></head><body>
+<div id="b">
+ <div class="top"><div class="lg"><img src="../../brand/logo.svg">STARSFUEL</div><div class="on"><i></i>JONLI EFIR</div></div>
+ <h1>Kechki efir: <b>Stars</b></h1>
+ <div class="sub">Bugungi dastur — barcha narxlar bir sahifada</div>
+ <div class="tv">
+  <div class="bez"><div class="scr"><div class="tt">
+   <div class="hd"><span>P100 STARSFUEL</span><span>JUM 11 DEK 18:00</span></div>
+   <div class="ban">TELEDASTUR <em>so'm</em></div>
+   <div id="rows"></div>
+   <div class="ft"><div style="background:#ff3b30">QIZIL</div><div style="background:#3dff6e">BOT</div><div style="background:#ffd400">NARX</div><div style="background:#00e5ff">YORDAM</div></div>
+  </div></div></div>
+  <div class="side"><div class="ch">CH 01</div><div class="knob"></div><div class="knob b"></div><div class="grill"></div></div>
+ </div>
+ <div class="legs"><i></i><i></i></div>
+ <div class="note"><img src="../tg_icons/ios/png/ios_070.png">Gift, NFT, PUBG UC va Free Fire narxlari — botda.</div>
+ <div class="cta"><img src="../../brand/logo.svg">@StarsFuelApp <span>· kanalni almashtirmang</span></div>
+</div>
+<script>
+const R=[
+ ['18:00','ios_093','50 Stars','11 000',''],
+ ['18:15','ios_078','100 Stars','22 000',''],
+ ['18:30','ios_077','Premium 1 oy','45 000','admin'],
+ ['18:45','ios_077','Premium 3 oy','190 000',''],
+ ['19:00','ios_077','Premium 6 oy','250 000',''],
+ ['19:30','ios_077','Premium 12 oy','400 000',''],
+ ['20:00','ios_044','Telegram raqam','10 000',''],
+ ['21:00','ios_094','MLBB olmos','9 967','dan'],
+];
+document.getElementById('rows').innerHTML=R.map(r=>`<div class="r"><div class="k">${r[0]}</div><div class="n"><img src="../tg_icons/ios/png/${r[1]}.png">${r[2]}</div><div class="p">${r[3]}${r[4]?'<small>'+r[4]+'</small>':''}</div></div>`).join('');
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})))).then(()=>window.ready=true)
+</script></body></html>
