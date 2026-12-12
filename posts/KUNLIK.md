@@ -41,3 +41,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), Inst
 - 2026-12-11 09:00: "Budilnik" (iOS soat ilovasi / budilnik ro'yxati uslubi: qora fon + tong quyoshi nuri, 07:00–09:00 signallar = barcha narxlar, yashil toggle, yashil CTA) — IG + TG
 - 2026-12-11 18:00: "Kechki efir: Stars" (retro CRT televizor + teletekst/teledastur uslubi: yog'och korpus, P100 sahifa, 18:00–21:00 dastur = barcha narxlar, rangli tugmalar, yashil CTA) — IG + TG
 - 2026-12-12 09:00: "Ertalabki markalar" (pochta markalari varag'i uslubi: krem qog'oz, tishli perforatsiyali 8 rangli marka = barcha narxlar, Toshkent 09:00 pochta muhri, yashil CTA) — IG + TG
+- 2026-12-12 18:00: "Kechki vitrina" (neon vitrina/peshtaxta uslubi: to'q g'isht devor, pushti-ko'k neon yozuvlar, "OCHIQ 24/7" belgisi, neon ramkada barcha narxlar, yashil CTA) — IG + TG
