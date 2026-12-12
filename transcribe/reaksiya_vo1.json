@@ -1,0 +1,1084 @@
+{
+ "task": "transcribe",
+ "language": "Uzbek",
+ "duration": 49.789374464,
+ "text": " Kanalingizda postlar baru, lekin reaksiya yok mu? Xa, bu tanish xalat. Xawadr olmen, reaksiya bot bunu bepul xal qiladi. Hazir xammasini birma bir korsataman. Birinchi qadam. Telegram qidruvige reaksiya app deb yazin va botke kirib start tugmasini basin. Ikinchi qadam. Bot sizge yardamchi botlar royxatini beradi. Ularinin xammasini kanalingizge koshin. Uchunchi qadam. Eyn muxumu, xar bir botni admin qilin va xabarlarini bashkarish ruksatini albatda yaqin. Tortunchi qadam, kanal sazlamalargi kirib reaksiyalarini yaqip koyin. Tamam, endi yangi post joylasangiz, reaksiyalar ozu chushadi. Sakkista bot, sakkista reaksiya. Eski postlargi xam koyish mumkun. Post xavalasini botke yubarsangiz kifaya. Reaksiya app, telegramda qidirin. Mutlaka bepul.",
+ "words": [
+  {
+   "word": "Kanalingizda",
+   "start": 0,
+   "end": 0.74
+  },
+  {
+   "word": "postlar",
+   "start": 0.74,
+   "end": 1.24
+  },
+  {
+   "word": "baru,",
+   "start": 1.24,
+   "end": 2.2
+  },
+  {
+   "word": "lekin",
+   "start": 2.2,
+   "end": 2.46
+  },
+  {
+   "word": "reaksiya",
+   "start": 2.46,
+   "end": 3.02
+  },
+  {
+   "word": "yok",
+   "start": 3.02,
+   "end": 3.26
+  },
+  {
+   "word": "mu?",
+   "start": 3.26,
+   "end": 3.78
+  },
+  {
+   "word": "Xa,",
+   "start": 3.9,
+   "end": 4.92
+  },
+  {
+   "word": "bu",
+   "start": 4.92,
+   "end": 5.36
+  },
+  {
+   "word": "tanish",
+   "start": 5.36,
+   "end": 5.78
+  },
+  {
+   "word": "xalat.",
+   "start": 5.78,
+   "end": 6.5
+  },
+  {
+   "word": "Xawadr",
+   "start": 6.6,
+   "end": 7.04
+  },
+  {
+   "word": "olmen,",
+   "start": 7.04,
+   "end": 7.6
+  },
+  {
+   "word": "reaksiya",
+   "start": 7.6,
+   "end": 8.14
+  },
+  {
+   "word": "bot",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "word": "bunu",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "word": "bepul",
+   "start": 8.58,
+   "end": 9.08
+  },
+  {
+   "word": "xal",
+   "start": 9.08,
+   "end": 9.3
+  },
+  {
+   "word": "qiladi.",
+   "start": 9.3,
+   "end": 9.6
+  },
+  {
+   "word": "Hazir",
+   "start": 10.02,
+   "end": 10.34
+  },
+  {
+   "word": "xammasini",
+   "start": 10.34,
+   "end": 11.02
+  },
+  {
+   "word": "birma",
+   "start": 11.02,
+   "end": 11.44
+  },
+  {
+   "word": "bir",
+   "start": 11.44,
+   "end": 11.56
+  },
+  {
+   "word": "korsataman.",
+   "start": 11.56,
+   "end": 12.12
+  },
+  {
+   "word": "Birinchi",
+   "start": 12.66,
+   "end": 13
+  },
+  {
+   "word": "qadam.",
+   "start": 13,
+   "end": 13.6
+  },
+  {
+   "word": "Telegram",
+   "start": 13.66,
+   "end": 14.08
+  },
+  {
+   "word": "qidruvige",
+   "start": 14.08,
+   "end": 14.64
+  },
+  {
+   "word": "reaksiya",
+   "start": 14.64,
+   "end": 15.4
+  },
+  {
+   "word": "app",
+   "start": 15.4,
+   "end": 15.7
+  },
+  {
+   "word": "deb",
+   "start": 15.7,
+   "end": 15.9
+  },
+  {
+   "word": "yazin",
+   "start": 15.9,
+   "end": 16.22
+  },
+  {
+   "word": "va",
+   "start": 16.22,
+   "end": 16.44
+  },
+  {
+   "word": "botke",
+   "start": 16.44,
+   "end": 16.86
+  },
+  {
+   "word": "kirib",
+   "start": 16.86,
+   "end": 17.16
+  },
+  {
+   "word": "start",
+   "start": 17.16,
+   "end": 17.6
+  },
+  {
+   "word": "tugmasini",
+   "start": 17.6,
+   "end": 18.08
+  },
+  {
+   "word": "basin.",
+   "start": 18.08,
+   "end": 18.72
+  },
+  {
+   "word": "Ikinchi",
+   "start": 18.78,
+   "end": 19.18
+  },
+  {
+   "word": "qadam.",
+   "start": 19.18,
+   "end": 19.5
+  },
+  {
+   "word": "Bot",
+   "start": 19.88,
+   "end": 20.04
+  },
+  {
+   "word": "sizge",
+   "start": 20.04,
+   "end": 20.38
+  },
+  {
+   "word": "yardamchi",
+   "start": 20.38,
+   "end": 20.94
+  },
+  {
+   "word": "botlar",
+   "start": 20.94,
+   "end": 21.32
+  },
+  {
+   "word": "royxatini",
+   "start": 21.32,
+   "end": 21.78
+  },
+  {
+   "word": "beradi.",
+   "start": 21.78,
+   "end": 22.46
+  },
+  {
+   "word": "Ularinin",
+   "start": 22.46,
+   "end": 22.78
+  },
+  {
+   "word": "xammasini",
+   "start": 22.78,
+   "end": 23.46
+  },
+  {
+   "word": "kanalingizge",
+   "start": 23.46,
+   "end": 24.14
+  },
+  {
+   "word": "koshin.",
+   "start": 24.14,
+   "end": 24.84
+  },
+  {
+   "word": "Uchunchi",
+   "start": 24.74,
+   "end": 25.2
+  },
+  {
+   "word": "qadam.",
+   "start": 25.2,
+   "end": 25.78
+  },
+  {
+   "word": "Eyn",
+   "start": 25.52,
+   "end": 25.94
+  },
+  {
+   "word": "muxumu,",
+   "start": 25.94,
+   "end": 26.7
+  },
+  {
+   "word": "xar",
+   "start": 26.7,
+   "end": 26.96
+  },
+  {
+   "word": "bir",
+   "start": 26.96,
+   "end": 27.06
+  },
+  {
+   "word": "botni",
+   "start": 27.06,
+   "end": 27.36
+  },
+  {
+   "word": "admin",
+   "start": 27.36,
+   "end": 27.74
+  },
+  {
+   "word": "qilin",
+   "start": 27.74,
+   "end": 28.06
+  },
+  {
+   "word": "va",
+   "start": 28.02,
+   "end": 28.32
+  },
+  {
+   "word": "xabarlarini",
+   "start": 28.32,
+   "end": 29.06
+  },
+  {
+   "word": "bashkarish",
+   "start": 29.06,
+   "end": 29.6
+  },
+  {
+   "word": "ruksatini",
+   "start": 29.6,
+   "end": 30.14
+  },
+  {
+   "word": "albatda",
+   "start": 30.14,
+   "end": 30.76
+  },
+  {
+   "word": "yaqin.",
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "word": "Tortunchi",
+   "start": 31.4,
+   "end": 31.82
+  },
+  {
+   "word": "qadam,",
+   "start": 31.82,
+   "end": 32.42
+  },
+  {
+   "word": "kanal",
+   "start": 32.42,
+   "end": 32.7
+  },
+  {
+   "word": "sazlamalargi",
+   "start": 32.7,
+   "end": 33.34
+  },
+  {
+   "word": "kirib",
+   "start": 33.34,
+   "end": 33.7
+  },
+  {
+   "word": "reaksiyalarini",
+   "start": 33.7,
+   "end": 34.5
+  },
+  {
+   "word": "yaqip",
+   "start": 34.5,
+   "end": 34.86
+  },
+  {
+   "word": "koyin.",
+   "start": 34.86,
+   "end": 35.12
+  },
+  {
+   "word": "Tamam,",
+   "start": 35.44,
+   "end": 36.14
+  },
+  {
+   "word": "endi",
+   "start": 36.14,
+   "end": 36.42
+  },
+  {
+   "word": "yangi",
+   "start": 36.42,
+   "end": 36.76
+  },
+  {
+   "word": "post",
+   "start": 36.76,
+   "end": 37.02
+  },
+  {
+   "word": "joylasangiz,",
+   "start": 37.02,
+   "end": 37.78
+  },
+  {
+   "word": "reaksiyalar",
+   "start": 37.78,
+   "end": 38.34
+  },
+  {
+   "word": "ozu",
+   "start": 38.34,
+   "end": 38.72
+  },
+  {
+   "word": "chushadi.",
+   "start": 38.72,
+   "end": 39.58
+  },
+  {
+   "word": "Sakkista",
+   "start": 39.5,
+   "end": 39.94
+  },
+  {
+   "word": "bot,",
+   "start": 39.94,
+   "end": 40.46
+  },
+  {
+   "word": "sakkista",
+   "start": 40.46,
+   "end": 40.9
+  },
+  {
+   "word": "reaksiya.",
+   "start": 40.9,
+   "end": 41.42
+  },
+  {
+   "word": "Eski",
+   "start": 41.8,
+   "end": 42.06
+  },
+  {
+   "word": "postlargi",
+   "start": 42.06,
+   "end": 42.52
+  },
+  {
+   "word": "xam",
+   "start": 42.52,
+   "end": 42.7
+  },
+  {
+   "word": "koyish",
+   "start": 42.7,
+   "end": 42.98
+  },
+  {
+   "word": "mumkun.",
+   "start": 42.98,
+   "end": 43.62
+  },
+  {
+   "word": "Post",
+   "start": 43.64,
+   "end": 43.82
+  },
+  {
+   "word": "xavalasini",
+   "start": 43.82,
+   "end": 44.42
+  },
+  {
+   "word": "botke",
+   "start": 44.42,
+   "end": 44.74
+  },
+  {
+   "word": "yubarsangiz",
+   "start": 44.74,
+   "end": 45.36
+  },
+  {
+   "word": "kifaya.",
+   "start": 45.36,
+   "end": 46.22
+  },
+  {
+   "word": "Reaksiya",
+   "start": 46.2,
+   "end": 46.72
+  },
+  {
+   "word": "app,",
+   "start": 46.72,
+   "end": 47.24
+  },
+  {
+   "word": "telegramda",
+   "start": 47.24,
+   "end": 47.78
+  },
+  {
+   "word": "qidirin.",
+   "start": 47.78,
+   "end": 48.16
+  },
+  {
+   "word": "Mutlaka",
+   "start": 48.46,
+   "end": 48.96
+  },
+  {
+   "word": "bepul.",
+   "start": 48.96,
+   "end": 49.98
+  }
+ ],
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0,
+   "end": 3.3999999,
+   "text": " Kanalingizda postlar baru, lekin reaksiya yok mu?",
+   "tokens": [
+    50365,
+    11120,
+    4270,
+    590,
+    2675,
+    2183,
+    2200,
+    2159,
+    84,
+    11,
+    476,
+    5843,
+    319,
+    5461,
+    23622,
+    9229,
+    2992,
+    30,
+    50535
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.86,
+   "end": 6.22,
+   "text": " Xa, bu tanish xalat.",
+   "tokens": [
+    50558,
+    1783,
+    64,
+    11,
+    758,
+    7603,
+    742,
+    2031,
+    304,
+    267,
+    13,
+    50676
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 6.56,
+   "end": 9.62,
+   "text": " Xawadr olmen, reaksiya bot bunu bepul xal qiladi.",
+   "tokens": [
+    50693,
+    1783,
+    1607,
+    345,
+    81,
+    2545,
+    2558,
+    11,
+    319,
+    5461,
+    23622,
+    10592,
+    18155,
+    312,
+    79,
+    425,
+    2031,
+    304,
+    9505,
+    388,
+    5688,
+    13,
+    50846
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.96,
+   "end": 12.12,
+   "text": " Hazir xammasini birma bir korsataman.",
+   "tokens": [
+    50863,
+    15852,
+    347,
+    2031,
+    335,
+    3799,
+    3812,
+    1904,
+    1696,
+    1904,
+    350,
+    830,
+    267,
+    6147,
+    13,
+    50971
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 12.599999,
+   "end": 13.32,
+   "text": " Birinchi qadam.",
+   "tokens": [
+    50995,
+    7145,
+    259,
+    8036,
+    9505,
+    345,
+    335,
+    13,
+    51031
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 13.639999,
+   "end": 18.4,
+   "text": " Telegram qidruvige reaksiya app deb yazin va botke kirib start tugmasini basin.",
+   "tokens": [
+    51047,
+    14889,
+    1342,
+    9505,
+    327,
+    894,
+    85,
+    3969,
+    319,
+    5461,
+    23622,
+    724,
+    3001,
+    20819,
+    259,
+    2773,
+    10592,
+    330,
+    33497,
+    897,
+    722,
+    33543,
+    3799,
+    3812,
+    987,
+    259,
+    13,
+    51285
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 18.76,
+   "end": 19.52,
+   "text": " Ikinchi qadam.",
+   "tokens": [
+    51303,
+    286,
+    5843,
+    8036,
+    9505,
+    345,
+    335,
+    13,
+    51341
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 19.859999,
+   "end": 22.14,
+   "text": " Bot sizge yardamchi botlar royxatini beradi.",
+   "tokens": [
+    51358,
+    25486,
+    13723,
+    432,
+    11682,
+    335,
+    8036,
+    10592,
+    2200,
+    36364,
+    87,
+    267,
+    3812,
+    5948,
+    5688,
+    13,
+    51472
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 22.439999,
+   "end": 24.48,
+   "text": " Ularinin xammasini kanalingizge koshin.",
+   "tokens": [
+    51487,
+    624,
+    2200,
+    15916,
+    2031,
+    335,
+    3799,
+    3812,
+    4608,
+    4270,
+    590,
+    432,
+    350,
+    3019,
+    259,
+    13,
+    51589
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 24.8,
+   "end": 25.519999,
+   "text": " Uchunchi qadam.",
+   "tokens": [
+    51605,
+    624,
+    339,
+    1680,
+    72,
+    9505,
+    345,
+    335,
+    13,
+    51641
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.30021468,
+   "compression_ratio": 1.6200874,
+   "no_speech_prob": 0.14343262
+  },
+  {
+   "id": 10,
+   "seek": 2552,
+   "start": 25.519999,
+   "end": 28.079998,
+   "text": " Eyn muxumu, xar bir botni admin qilin",
+   "tokens": [
+    50365,
+    462,
+    2534,
+    2992,
+    87,
+    30034,
+    11,
+    2031,
+    289,
+    1904,
+    10592,
+    3722,
+    24236,
+    9505,
+    388,
+    259,
+    50493
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 11,
+   "seek": 2552,
+   "start": 28.079998,
+   "end": 31.079998,
+   "text": " va xabarlarini bashkarish ruksatini albatda yaqin.",
+   "tokens": [
+    50493,
+    2773,
+    2031,
+    455,
+    289,
+    2200,
+    3812,
+    46183,
+    12303,
+    742,
+    5420,
+    1694,
+    267,
+    3812,
+    419,
+    11980,
+    2675,
+    2478,
+    80,
+    259,
+    13,
+    50643
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 12,
+   "seek": 2552,
+   "start": 31.38,
+   "end": 35.16,
+   "text": " Tortunchi qadam, kanal sazlamalargi kirib reaksiyalarini yaqip koyin.",
+   "tokens": [
+    50658,
+    48415,
+    409,
+    8036,
+    9505,
+    345,
+    335,
+    11,
+    4608,
+    304,
+    601,
+    89,
+    4326,
+    12031,
+    7834,
+    33497,
+    897,
+    319,
+    5461,
+    4727,
+    12031,
+    3812,
+    2478,
+    80,
+    647,
+    22674,
+    259,
+    13,
+    50847
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 13,
+   "seek": 2552,
+   "start": 35.399998,
+   "end": 39.1,
+   "text": " Tamam, endi yangi post joylasangiz, reaksiyalar ozu chushadi.",
+   "tokens": [
+    50859,
+    18224,
+    11,
+    917,
+    72,
+    288,
+    43481,
+    2183,
+    6258,
+    7743,
+    656,
+    590,
+    11,
+    319,
+    5461,
+    4727,
+    12031,
+    277,
+    11728,
+    417,
+    1498,
+    5688,
+    13,
+    51044
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 14,
+   "seek": 2552,
+   "start": 39.48,
+   "end": 41.42,
+   "text": " Sakkista bot, sakkista reaksiya.",
+   "tokens": [
+    51063,
+    18025,
+    74,
+    5236,
+    10592,
+    11,
+    23366,
+    74,
+    5236,
+    319,
+    5461,
+    23622,
+    13,
+    51160
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 15,
+   "seek": 2552,
+   "start": 41.739998,
+   "end": 43.359997,
+   "text": " Eski postlargi xam koyish mumkun.",
+   "tokens": [
+    51176,
+    2313,
+    2984,
+    2183,
+    2200,
+    7834,
+    2031,
+    335,
+    22674,
+    742,
+    14697,
+    22531,
+    13,
+    51257
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 16,
+   "seek": 2552,
+   "start": 43.62,
+   "end": 45.739998,
+   "text": " Post xavalasini botke yubarsangiz kifaya.",
+   "tokens": [
+    51270,
+    10223,
+    2031,
+    46868,
+    296,
+    3812,
+    10592,
+    330,
+    288,
+    836,
+    685,
+    656,
+    590,
+    350,
+    351,
+    4427,
+    13,
+    51376
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 17,
+   "seek": 2552,
+   "start": 46.12,
+   "end": 48.16,
+   "text": " Reaksiya app, telegramda qidirin.",
+   "tokens": [
+    51395,
+    1300,
+    5461,
+    23622,
+    724,
+    11,
+    4304,
+    1342,
+    2675,
+    9505,
+    327,
+    347,
+    259,
+    13,
+    51497
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  },
+  {
+   "id": 18,
+   "seek": 2552,
+   "start": 48.42,
+   "end": 49.499996,
+   "text": " Mutlaka bepul.",
+   "tokens": [
+    51510,
+    18517,
+    75,
+    7849,
+    312,
+    79,
+    425,
+    13,
+    51564
+   ],
+   "temperature": 0,
+   "avg_logprob": -0.27198392,
+   "compression_ratio": 1.5857741,
+   "no_speech_prob": 0.029083252
+  }
+ ]
+}
