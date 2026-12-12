@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(../slides/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../slides/inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(../slides/inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(../slides/inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I;color:#0B0B14;background:#F3F4FA}
+#bg{position:absolute;inset:-200px}
+canvas{position:absolute;left:0;top:0}
+.L{position:absolute;inset:0;display:none}
+.a{position:absolute}
+.grad{background:linear-gradient(100deg,#6E5BFF 0%,#A65CFF 35%,#E85BC8 70%,#FF9F5A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.h{position:absolute;left:60px;right:60px;text-align:center;font:800 96px I;letter-spacing:-4px;line-height:1.02}
+.sub{position:absolute;left:80px;right:80px;text-align:center;font:600 40px/1.3 I;color:#6B6F80;letter-spacing:-.5px}
+.card{position:absolute;left:110px;right:110px;border-radius:44px;background:#fff;box-shadow:0 40px 90px -30px rgba(60,40,140,.28),0 2px 6px rgba(0,0,0,.04)}
+.ic{position:absolute;border-radius:24%;filter:drop-shadow(0 22px 30px rgba(60,40,140,.25))}
+.row{display:flex;align-items:center;gap:26px;padding:30px 36px;border-bottom:1.5px solid #EEF0F6;font:700 40px I;letter-spacing:-.8px}
+.row:last-child{border-bottom:0}
+.row img{width:84px;border-radius:24%}
+.row .p{margin-left:auto;font:800 42px I;letter-spacing:-1px;white-space:nowrap}
+.row small{display:block;font:600 24px I;color:#8A8FA3;letter-spacing:0;margin-top:4px}
+.tag{display:inline-flex;align-items:center;height:42px;padding:0 16px;border-radius:21px;background:linear-gradient(100deg,#6E5BFF,#E85BC8);color:#fff;font:800 20px I;letter-spacing:1px;margin-left:12px;vertical-align:middle}
+.bar{height:22px;border-radius:11px;background:#EDEFF6;overflow:hidden}.bar i{display:block;height:100%;width:0;border-radius:11px;background:linear-gradient(90deg,#6E5BFF,#E85BC8)}
+.duck{position:absolute;filter:drop-shadow(0 18px 24px rgba(0,0,0,.18))}
+.pill{position:absolute;left:50%;display:flex;align-items:center;gap:20px;height:140px;padding:0 56px 0 22px;border-radius:70px;background:linear-gradient(100deg,#6E5BFF,#A65CFF 45%,#E85BC8);color:#fff;font:800 62px I;letter-spacing:-2px;white-space:nowrap;box-shadow:0 30px 60px -20px rgba(110,91,255,.6)}
+.pill img{width:100px;border-radius:50%}
+.x{position:absolute;inset:0}
+.pb{position:absolute;width:260px;height:240px;border-radius:40px;background:#fff;box-shadow:0 30px 70px -30px rgba(60,40,140,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:800 34px I}
+.pb img{width:110px;border-radius:24%}
+#cap{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font:800 56px/1.2 I;letter-spacing:-1.5px}
+#cap span{display:inline-block;margin:0 7px}
+#fade{position:absolute;inset:0;background:#fff;opacity:0}
+.av{position:absolute;border-radius:50%;background:linear-gradient(160deg,#C7775A,#9C5244);display:flex;align-items:center;justify-content:center}.av img{width:64%}
+</style></head><body>
+<div id="v"><div id="bg"></div><canvas id="cv" width="1080" height="1920"></canvas>
+ <!-- S0 intro -->
+ <div class="L" id="S0">
+  <img class="a" id="star0" src="../tg_icons/ios/png/ios_077.png" style="left:340px;top:360px;width:400px;border-radius:24%">
+  <div class="h" id="t0" style="top:860px;font-size:130px;letter-spacing:-6px">Telegram<br><span class="grad">Premium</span></div>
+  <img class="duck" id="dk0" src="../tg_icons/duck/png/duck_070.png" style="left:770px;top:250px;width:200px">
+ </div>
+ <!-- S1 4GB + speed -->
+ <div class="L" id="S1">
+  <div class="h" id="t1" style="top:230px">4 GB gacha <span class="grad">fayllar</span></div>
+  <div class="card" id="c1a" style="top:470px;padding:36px">
+   <div style="display:flex;align-items:center;gap:26px"><img src="../tg_icons/ios/png/ios_011.png" style="width:110px;border-radius:24%"><div style="flex:1"><div style="font:800 40px I">kino_4K.mp4</div><div style="font:600 28px I;color:#8A8FA3;margin-top:6px"><span id="sz">0.0</span> GB / 4.0 GB</div></div><img src="../tg_icons/ios/png/ios_033.png" style="width:80px;border-radius:24%"></div>
+   <div class="bar" style="margin-top:28px"><i id="b1"></i></div></div>
+  <div class="card" id="c1b" style="top:860px;padding:36px">
+   <div style="display:flex;align-items:center;justify-content:space-between;font:800 40px I"><span>Yuklab olish tezligi</span><span class="grad" id="spd" style="display:none">1×</span></div>
+   <div style="margin-top:26px;font:700 28px I;color:#8A8FA3">Oddiy</div><div class="bar" style="margin-top:10px"><i id="sb0" style="background:#B9BDCB"></i></div>
+   <div style="margin-top:22px;font:800 28px I" class="grad">Premium</div><div class="bar" style="margin-top:10px"><i id="sb1"></i></div></div>
+ </div>
+ <!-- S2 voice to text + no ads -->
+ <div class="L" id="S2">
+  <div class="h" id="t2" style="top:230px">Ovoz → <span class="grad">matn</span></div>
+  <div class="card" id="c2a" style="top:440px;padding:34px">
+   <div style="display:flex;align-items:center;gap:22px"><img src="../tg_icons/ios/png/ios_012.png" style="width:90px;border-radius:24%"><svg id="wave" width="420" height="80"></svg><div id="abtn" style="margin-left:auto;width:84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#6E5BFF,#E85BC8);color:#fff;display:flex;align-items:center;justify-content:center;font:900 40px I">A</div></div>
+   <div id="tx2" style="font:600 36px/1.4 I;color:#2a2c38;margin-top:24px;min-height:100px"></div></div>
+  <div class="card" id="c2b" style="top:860px;padding:30px 36px">
+   <div style="display:flex;align-items:center;gap:22px"><img src="../tg_icons/ios/png/ios_001.png" style="width:84px;border-radius:24%"><div><div style="font:800 34px I">Homiylik xabari</div><div style="font:600 26px I;color:#8A8FA3">reklama · sponsored</div></div></div>
+   <img class="a" id="no2" src="../tg_icons/ios/png/ios_052.png" style="right:30px;top:20px;width:120px;border-radius:24%"></div>
+  <div class="h" id="t2b" style="top:1130px;font-size:84px">Reklamasiz <span class="grad">Telegram</span></div>
+ </div>
+ <!-- S3 profile -->
+ <div class="L" id="S3">
+  <div class="card" id="c3" style="top:240px;height:1050px;padding:60px 40px;text-align:center">
+   <div id="av3" style="width:260px;height:260px;border-radius:50%;margin:0 auto;background:conic-gradient(from 0deg,#6E5BFF,#E85BC8,#FF9F5A,#6E5BFF);padding:10px"><div style="width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#8EC5FF,#3A7BEA);display:flex;align-items:center;justify-content:center;font:900 110px I;color:#fff">S</div></div>
+   <div style="margin-top:34px;font:800 64px I;letter-spacing:-2px;display:flex;align-items:center;justify-content:center;gap:16px">Sardor<img id="bd3" src="../tg_icons/ios/png/ios_077.png" style="width:72px;border-radius:24%"><img id="es3" src="../tg_icons/ios/png/ios_100.png" style="width:72px;border-radius:24%"></div>
+   <div style="font:600 30px I;color:#8A8FA3;margin-top:8px">online</div>
+   <div style="display:flex;justify-content:center;gap:18px;margin-top:70px" id="rx3"></div>
+   <div style="font:700 30px I;color:#8A8FA3;margin-top:30px" id="rl3">maxsus reaksiyalar</div></div>
+ </div>
+ <!-- S4 problem -->
+ <div class="L" id="S4">
+  <div class="h" id="t4" style="top:230px">Sotib olish <span style="color:#FF5470">qiyinmi?</span></div>
+  <div class="pb" id="p0" style="left:70px;top:520px"><div style="width:150px;height:100px;border-radius:14px;background:linear-gradient(135deg,#1A1F71,#3A49C9);color:#fff;font:900 italic 38px I;display:flex;align-items:center;justify-content:center">VISA</div>Visa karta</div>
+  <div class="pb" id="p1" style="left:410px;top:520px"><img src="../tg_icons/ios/png/ios_092.png">Dollar</div>
+  <div class="pb" id="p2" style="left:750px;top:520px"><img src="../tg_icons/ios/png/ios_043.png">Bosh og'riq</div>
+  <svg class="x" id="x4" viewBox="0 0 1080 1920"><path id="xl" d="M90 650 L990 650" stroke="#FF5470" stroke-width="18" stroke-linecap="round" fill="none" stroke-dasharray="900" stroke-dashoffset="900"/></svg>
+  <img class="duck" id="dk4" src="../tg_icons/duck/png/duck_016.png" style="left:420px;top:880px;width:240px">
+  <div class="h" id="t4b" style="top:1180px;font-size:104px"><span class="grad">Endi hojat yo'q!</span></div>
+ </div>
+ <!-- S5 solution -->
+ <div class="L" id="S5">
+  <div class="av" id="lg5" style="left:400px;top:240px;width:280px;height:280px;box-shadow:0 30px 60px -20px rgba(176,103,80,.5)"><img src="../../brand/logo_white.png"></div>
+  <div class="h" id="t5" style="top:580px">Stars Fuel orqali —<br><span class="grad">so'mda</span></div>
+  <div class="card" id="c5" style="top:880px;padding:10px 0">
+   <div class="row" id="r50"><img src="../tg_icons/ios/png/ios_042.png">So'mda to'lov</div>
+   <div class="row" id="r51"><img src="../tg_icons/ios/png/ios_042.png">Istalgan karta</div>
+   <div class="row" id="r52"><img src="../tg_icons/ios/png/ios_042.png">Visa va dollarsiz</div></div>
+ </div>
+ <!-- S6 prices -->
+ <div class="L" id="S6">
+  <div class="h" id="t6" style="top:190px;font-size:88px">Telegram <span class="grad">Premium</span></div>
+  <div class="card" id="c6" style="top:360px;left:70px;right:70px;padding:8px 0">
+   <div class="row" id="q0"><img src="../tg_icons/ios/png/ios_077.png"><div>1 oy<span class="tag" id="ad6">ADMIN ORQALI</span><small id="ad6s">akkauntingizda ishonchli faollashtiriladi</small></div><span class="p">45 000</span></div>
+   <div class="row" id="q1"><img src="../tg_icons/ios/png/ios_077.png"><div>3 oy</div><span class="p">190 000</span></div>
+   <div class="row" id="q2"><img src="../tg_icons/ios/png/ios_077.png"><div>6 oy</div><span class="p">250 000</span></div>
+   <div class="row" id="q3"><img src="../tg_icons/ios/png/ios_077.png"><div>12 oy</div><span class="p">400 000</span></div>
+   <div style="text-align:right;padding:0 36px 22px;font:700 26px I;color:#8A8FA3">narxlar so'mda</div></div>
+ </div>
+ <!-- S7 end -->
+ <div class="L" id="S7">
+  <div class="av" id="lg7" style="left:370px;top:330px;width:340px;height:340px;box-shadow:0 30px 70px -20px rgba(176,103,80,.55)"><img src="../../brand/logo_white.png"></div>
+  <img class="ic" id="st7" src="../tg_icons/ios/png/ios_077.png" style="left:640px;top:300px;width:150px">
+  <div class="h" id="t7" style="top:770px;font-size:100px">Premium <span class="grad">bo'ling!</span></div>
+  <div class="pill" id="pl7" style="top:1000px"><span class="av" style="position:relative;width:100px;height:100px"><img src="../../brand/logo_white.png" style="width:64px;border-radius:0"></span>@StarsFuelApp</div>
+  <img class="duck" id="dk7" src="../tg_icons/duck/png/duck_002.png" style="left:80px;top:1180px;width:210px">
+  <img class="duck" id="dk7b" src="../tg_icons/duck/png/duck_017.png" style="left:790px;top:1180px;width:210px">
+ </div>
+ <div id="cap"></div><div id="fade"></div>
+</div>
+<script>
+let W=[];const D=42.8;
+const SC=[0,4.28,8.46,12.48,17.32,23.88,27.88,38.22];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3),bk=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},ss=x=>x*x*x*(x*(6*x-15)+10);
+const el=x=>x<=0?0:x>=1?1:Math.pow(2,-10*x)*Math.sin((x*10-.75)*2*Math.PI/3)+1;
+const $=id=>document.getElementById(id),S=(e,o,tr)=>{e.style.opacity=o;if(tr!==undefined)e.style.transform=tr};
+const pop=(e,t,t0,x='')=>{const k=P(t,t0,t0+.45);S(e,t<t0?0:1,`${x} scale(${t<t0?0:bk(k)})`)};
+const rise=(e,t,t0,x='')=>{const k=eo(P(t,t0,t0+.55));S(e,t<t0?0:k,`${x} translateY(${(1-k)*50}px)`)};
+const E=c=>`../reaksiya_reel/emoji/${c}.png`;
+$('rx3').innerHTML=['2764','1f525','1f929','1f389','1f31f'].map((c,i)=>`<div id="r3${i}" style="width:120px;height:120px;border-radius:60px;background:#F1EEFF;display:flex;align-items:center;justify-content:center"><img src="${E(c)}" style="width:80px"></div>`).join('');
+// wave bars
+$('wave').innerHTML=[...Array(26)].map((_,i)=>`<rect id="wv${i}" x="${i*16}" y="20" width="9" height="40" rx="4.5" fill="#A65CFF"/>`).join('');
+const TX="Salom! Bugun soat yettida uchrashamizmi?";
+// particles
+const cv=$('cv').getContext('2d');let R=3;const rnd=()=>(R=(R*16807)%2147483647)/2147483647;
+const PT=[...Array(46)].map(()=>({x:rnd()*1080,y:rnd()*1920,s:4+rnd()*10,sp:20+rnd()*50,ph:rnd()*6,c:['#6E5BFF','#A65CFF','#E85BC8','#FF9F5A'][Math.floor(rnd()*4)]}));
+const star=(x,y,r)=>{cv.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,rr=i%2?r*.38:r;cv.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}cv.closePath();cv.fill()};
+let G=[],lastG=-1;
+window.seek=t=>{
+ let sc=0;while(sc<SC.length-1&&t>=SC[sc+1])sc++;
+ for(let i=0;i<8;i++)$('S'+i).style.display=i==sc?'block':'none';
+ $('bg').style.background=`radial-gradient(900px 800px at ${760+Math.sin(t*.4)*160}px ${380+Math.cos(t*.3)*120}px,rgba(166,92,255,.22),transparent 70%),radial-gradient(900px 900px at ${260-Math.sin(t*.35)*160}px ${1500+Math.cos(t*.4)*120}px,rgba(255,159,90,.18),transparent 70%),radial-gradient(700px 700px at 900px 1300px,rgba(232,91,200,.14),transparent 70%),#F5F5FB`;
+ cv.clearRect(0,0,1080,1920);PT.forEach(p=>{const y=(p.y-t*p.sp+1920*4)%1920,a=.25+.25*Math.sin(t*2+p.ph);cv.globalAlpha=a;cv.fillStyle=p.c;star(p.x+Math.sin(t*.7+p.ph)*20,y,p.s)});cv.globalAlpha=1;
+ // scene card entrance
+ const lt=t-SC[sc];
+ document.querySelectorAll('#S'+sc+' .card').forEach((e,i)=>{const k=ss(P(lt,.05+i*.12,.65+i*.12));e.style.opacity=k;e.style.transform=`translateY(${(1-k)*160}px) scale(${.96+.04*k})`});
+ if(sc==0){const k=P(t,0,.9);S($('star0'),1,`scale(${el(k)}) rotate(${(1-e3(k))*-180+Math.sin(t*2)*4}deg)`);rise($('t0'),t,.5);pop($('dk0'),t,1.4,`rotate(${-8+Math.sin(t*3)*6}deg)`);}
+ if(sc==1){rise($('t1'),t,4.3);const k=P(t,5.5,7.0);$('b1').style.width=(100*e3(k))+'%';$('sz').textContent=(4*e3(k)).toFixed(1);
+  const k2=P(t,7.16,8.1);$('sb0').style.width=(22*e3(k2))+'%';$('sb1').style.width=(96*e3(k2))+'%';$('spd').textContent=(1+4*e3(k2)).toFixed(0)+'×';}
+ if(sc==2){rise($('t2'),t,8.5);for(let i=0;i<26;i++){const h=t<9.6?14+26*Math.abs(Math.sin(t*9+i*.7)):14+10*Math.abs(Math.sin(i*1.3));const r=$('wv'+i);r.setAttribute('height',h);r.setAttribute('y',40-h/2)}
+  $('abtn').style.transform=`scale(${t>=9.2&&t<9.45?.86:1})`;const n=Math.floor(TX.length*P(t,9.45,10.4));$('tx2').textContent=TX.slice(0,n);
+  pop($('no2'),t,10.98,'rotate(-8deg)');const k=P(t,11.2,11.6);$('c2b').style.filter=`grayscale(${k}) opacity(${1-.45*k})`;rise($('t2b'),t,10.98);}
+ if(sc==3){const k=P(t,12.6,13.4);$('av3').style.transform=`rotate(${t*40}deg)`;$('av3').firstElementChild.style.transform=`rotate(${-t*40}deg)`;
+  pop($('bd3'),t,13.18);pop($('es3'),t,14.5,`rotate(${Math.sin(t*3)*10}deg)`);for(let i=0;i<5;i++)pop($('r3'+i),t,15.84+i*.12);rise($('rl3'),t,16.3);}
+ if(sc==4){rise($('t4'),t,17.32);[19.0,20.3,20.82].forEach((t0,i)=>pop($('p'+i),t,t0,`rotate(${[-4,3,-3][i]}deg)`));
+  const kx=P(t,21.4,21.9);$('xl').style.strokeDashoffset=900*(1-e3(kx));[0,1,2].forEach(i=>$('p'+i).style.filter=t>21.6?'grayscale(1) opacity(.55)':'none');
+  pop($('dk4'),t,19.4,`rotate(${Math.sin(t*4)*6}deg)`);$('dk4').style.opacity=t<22.1?(t<19.4?0:1):1-P(t,22.1,22.4);
+  const k4=P(t,22.18,22.42);S($('t4b'),t<22.18?0:1,`scale(${t<22.18?2:2-e3(k4)})`);}
+ if(sc==5){const k=P(t,23.88,24.6);S($('lg5'),1,`scale(${el(k)})`);rise($('t5'),t,24.22);[25.5,26.1,26.72].forEach((t0,i)=>rise($('r5'+i),t,t0));}
+ if(sc==6){rise($('t6'),t,27.88);[28.32,32.96,34.4,36.36].forEach((t0,i)=>rise($('q'+i),t,t0));pop($('ad6'),t,29.68);rise($('ad6s'),t,30.6);
+  [0,1,2,3].forEach(i=>{const t0=[28.76,33.5,35.24,37.1][i];$('q'+i).style.background=t>=t0&&t<t0+.7?`rgba(166,92,255,${.10*(1-P(t,t0,t0+.7))})`:'transparent'});}
+ if(sc==7){const k=P(t,38.22,38.9);S($('lg7'),1,`scale(${el(k)})`);pop($('st7'),t,38.58,`rotate(${12+Math.sin(t*3)*8}deg)`);rise($('t7'),t,40.62);pop($('pl7'),t,38.9,'translateX(-50%)');
+  pop($('dk7'),t,39.48,`rotate(${Math.sin(t*3)*6}deg)`);pop($('dk7b'),t,40.2,`rotate(${Math.sin(t*3+1)*6}deg)`);}
+ // captions
+ let gi=-1;G.forEach((g,i)=>{if(t>=W[g[0]][1]-.05)gi=i});
+ if(gi>=0&&t<W[W.length-1][2]+.5){const g=G[gi];if(gi!=lastG){$('cap').innerHTML=W.slice(g[0],g[1]).map((w,j)=>`<span id="w${g[0]+j}">${w[0]}</span>`).join(' ');lastG=gi}
+  for(let j=g[0];j<g[1];j++){const w=W[j],e=$('w'+j),k=P(t,w[1],w[1]+.15),on=t>=w[1]&&(j==g[1]-1?t<w[2]+.3:t<W[j+1][1]);e.style.opacity=t<w[1]-.02?0:1;e.style.color=on?'#A65CFF':'#0B0B14';e.style.transform=`translateY(${(1-eo(k))*24}px)`}
+  $('cap').style.opacity=1}else $('cap').style.opacity=0;
+ $('fade').style.opacity=P(t,D-.6,D);
+};
+fetch('premium_words.json').then(r=>r.json()).then(w=>{W=w;let s=0;for(let i=0;i<W.length;i++){const end=/[.!?…,]$/.test(W[i][0])&&i-s>=2||/[.!?…]$/.test(W[i][0])||i-s>=5;if(end||i==W.length-1){G.push([s,i+1]);s=i+1}}})
+.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});
+</script></body></html>
