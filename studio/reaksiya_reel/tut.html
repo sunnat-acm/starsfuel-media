@@ -1,0 +1,204 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(../slides/inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../slides/inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(../slides/inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(../slides/inter-latin-900-normal.woff2)}
+html,body{margin:0;background:#000}*{box-sizing:border-box}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I;color:#2A0A1C;background:#FFF3F5}
+#bg{position:absolute;inset:-100px}
+.a{position:absolute}
+.L{position:absolute;inset:0;display:none}
+/* top progress */
+#prog{left:60px;right:60px;top:70px;display:flex;gap:14px}
+#prog div{flex:1;height:12px;border-radius:6px;background:rgba(180,70,96,.15);overflow:hidden}
+#prog i{display:block;height:100%;width:0;background:#E8677A;border-radius:6px}
+.step{left:60px;top:120px;display:flex;align-items:center;gap:16px}
+.step b{display:inline-flex;align-items:center;height:64px;padding:0 26px;border-radius:32px;background:#2A0A1C;color:#fff;font:900 28px I;letter-spacing:2px}
+.ttl{left:60px;right:60px;top:210px;font:900 84px I;letter-spacing:-3px;line-height:1.02}
+.ttl em{font-style:normal;color:#D2506A}
+/* phone-ish telegram card */
+.tg{position:absolute;left:90px;width:900px;top:470px;height:960px;border-radius:56px;background:#0E1621;color:#E9EEF3;overflow:hidden;box-shadow:0 50px 100px -30px rgba(120,30,60,.45),0 0 0 10px #fff}
+.tgh{display:flex;align-items:center;gap:20px;height:120px;padding:0 30px;background:#17212B;border-bottom:1px solid #0b1118;font:800 34px I}
+.tgh img{width:76px;height:76px;border-radius:50%}
+.tgh small{display:block;font:600 22px I;color:#6D7F8F;margin-top:2px}
+.row{display:flex;align-items:center;gap:22px;padding:22px 30px;border-bottom:1px solid #1c2733;font:700 32px I}
+.row img{width:70px;height:70px;border-radius:50%}
+.row small{display:block;font:600 22px I;color:#6D7F8F}
+.tgl{margin-left:auto;width:84px;height:48px;border-radius:24px;background:#3a4452;position:relative;flex:none}.tgl i{position:absolute;top:4px;left:4px;width:40px;height:40px;border-radius:50%;background:#fff;display:block}
+.rad{margin-left:auto;width:44px;height:44px;border-radius:50%;border:4px solid #55606e;flex:none}
+.bub{position:absolute;border-radius:28px;padding:20px 26px;font:600 30px/1.3 I}
+.in{left:26px;background:#182533}.out{right:26px;background:#2B5278}
+.post{position:absolute;left:30px;right:30px;border-radius:30px;background:#182533;overflow:hidden}
+.post .im{height:300px;background:linear-gradient(135deg,#FFD36E,#FF7A9A 55%,#8C6BFF)}
+.post .tx{padding:20px 26px 8px;font:600 28px I;color:#cfd8e0}
+.post .rx{display:flex;flex-wrap:wrap;gap:12px;padding:14px 26px 26px;min-height:96px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;height:58px;padding:0 18px 0 12px;border-radius:29px;background:#2B5278;font:800 26px I;color:#fff}
+.chip img{width:38px;height:38px}
+.btn{position:absolute;left:30px;right:30px;height:100px;border-radius:24px;background:#2AABEE;display:flex;align-items:center;justify-content:center;font:900 36px I;letter-spacing:3px;color:#fff;overflow:hidden}
+.search{margin:24px 26px;height:90px;border-radius:45px;background:#242F3D;display:flex;align-items:center;gap:18px;padding:0 30px;font:600 34px I;color:#fff}
+.hand{position:absolute;left:-55px;top:-55px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.35);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.4);pointer-events:none}
+.badge{position:absolute;display:inline-flex;align-items:center;height:70px;padding:0 30px;border-radius:35px;background:#FFD43B;color:#2A0A1C;font:900 30px I;letter-spacing:2px;box-shadow:0 14px 30px rgba(120,60,0,.3)}
+#cap{position:absolute;left:60px;right:60px;top:1520px;text-align:center;font:800 58px/1.2 I;letter-spacing:-1.5px;color:#2A0A1C}
+#cap span{display:inline-block;margin:0 7px}
+.ov{position:absolute;left:90px;right:90px;display:flex;align-items:center;gap:26px;height:150px;padding:0 34px;border-radius:40px;background:#fff;box-shadow:0 20px 50px -20px rgba(120,30,60,.35);font:800 44px I}
+.ov b{width:84px;height:84px;border-radius:50%;background:#E8677A;color:#fff;display:flex;align-items:center;justify-content:center;font:900 40px I;flex:none}
+#fade{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body>
+<div id="v"><div id="bg"></div>
+ <div class="a" id="prog"><div><i id="p0"></i></div><div><i id="p1"></i></div><div><i id="p2"></i></div><div><i id="p3"></i></div></div>
+
+ <!-- S0 hook -->
+ <div class="L" id="S0">
+  <div class="a ttl" id="h0" style="top:170px">Postlar bor,<br><em>reaksiya yo'q?</em></div>
+  <div class="tg" id="t0" style="top:520px;height:860px"><div class="tgh"><div style="width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,#7FD3FF,#3A7BEA);display:flex;align-items:center;justify-content:center;font:900 34px I">K</div><div>Kanalingiz<small>1 248 obunachi</small></div></div>
+   <div class="post" style="top:150px"><div class="im"></div><div class="tx">Yangi post — fikringizni bildiring!</div><div class="rx"><span style="font:700 26px I;color:#6D7F8F">1.2K ko'rish · Reaksiyalar: 0</span></div></div></div>
+ </div>
+ <!-- S1 intro -->
+ <div class="L" id="S1">
+  <img class="a" id="lg1" src="../../reaksiya/brand/avatar_main.svg" style="left:390px;top:180px;width:300px">
+  <div class="a ttl" id="h1" style="top:520px;text-align:center">Reaksiya bot — <em>bepul</em></div>
+  <div class="ov" id="o0" style="top:700px"><b>1</b>Botni oching</div>
+  <div class="ov" id="o1" style="top:880px"><b>2</b>Botlarni qo'shing</div>
+  <div class="ov" id="o2" style="top:1060px"><b>3</b>Admin qiling</div>
+  <div class="ov" id="o3" style="top:1240px"><b>4</b>Reaksiyani yoqing</div>
+ </div>
+ <!-- S2 step1 -->
+ <div class="L" id="S2">
+  <div class="a step"><b>1-QADAM</b></div>
+  <div class="a ttl">Botni toping va<br><em>Start</em> bosing</div>
+  <div class="tg" id="t2">
+   <div id="s2a"><div class="search"><svg width="40" height="40" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" stroke="#8a97a6" stroke-width="2.6" fill="none"/><path d="M16 16l5 5" stroke="#8a97a6" stroke-width="2.6" stroke-linecap="round"/></svg><span id="ty"></span><i id="cu" style="width:4px;height:48px;background:#2AABEE;display:block"></i></div>
+    <div class="row" id="res"><img src="../../reaksiya/brand/avatar_main.svg"><div>Reaksiya bot<small>@ReaksiyaApp · bot</small></div></div></div>
+   <div id="s2b" style="position:absolute;inset:0;display:none"><div class="tgh"><img src="../../reaksiya/brand/avatar_main.svg"><div>Reaksiya bot<small>bot</small></div></div>
+    <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="../../reaksiya/brand/avatar_main.svg" style="width:200px"><div style="font:800 40px I;margin-top:20px">Reaksiya bot</div><div style="font:600 26px I;color:#6D7F8F;margin-top:8px">Kanalingizga bepul reaksiyalar</div></div>
+    <div class="btn" id="st" style="bottom:30px">START<i id="rp" style="position:absolute;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.5);display:block"></i></div></div>
+   <div class="hand" id="hd2"></div>
+  </div>
+ </div>
+ <!-- S3 step2 -->
+ <div class="L" id="S3">
+  <div class="a step"><b>2-QADAM</b></div>
+  <div class="a ttl">Botlarni kanalga<br><em>qo'shing</em></div>
+  <div class="tg" id="t3"><div class="tgh"><img src="../../reaksiya/brand/avatar_main.svg"><div>Reaksiya bot<small>bot</small></div></div>
+   <div style="font:700 26px I;color:#6D7F8F;padding:24px 30px 6px" id="l3">Yordamchi botlar ro'yxati:</div>
+   <div id="g3" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:10px 26px"></div>
+   <div id="k3" style="position:absolute;left:26px;right:26px;bottom:30px;border-radius:28px;background:#17212B;padding:22px 26px">
+    <div style="display:flex;align-items:center;gap:18px;font:800 32px I"><div style="width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,#7FD3FF,#3A7BEA);display:flex;align-items:center;justify-content:center;font:900 30px I">K</div><div>Kanalingiz<small style="display:block;font:600 22px I;color:#6D7F8F">Adminlar: <span id="cnt">0</span> / 8 bot</small></div></div>
+    <div id="dots3" style="display:flex;gap:10px;margin-top:18px"></div></div>
+  </div>
+ </div>
+ <!-- S4 step3 -->
+ <div class="L" id="S4">
+  <div class="a step"><b>3-QADAM</b><span class="badge" id="bd4" style="position:relative">ENG MUHIMI!</span></div>
+  <div class="a ttl">Har bir botni<br><em>admin</em> qiling</div>
+  <div class="tg" id="t4"><div class="tgh"><img src="../../reaksiya/brand/avatar_main.svg"><div>Admin huquqlari<small>Reaksiya bot</small></div></div>
+   <div class="row" style="color:#7f8c99">Kanal ma'lumotini o'zgartirish<span class="tgl"><i></i></span></div>
+   <div class="row" style="color:#7f8c99">Xabar joylash<span class="tgl"><i></i></span></div>
+   <div class="row" id="hl4" style="font-weight:900">Xabarlarni boshqarish<span class="tgl" id="tg4"><i id="tk4"></i></span></div>
+   <div class="row" style="color:#7f8c99">Yangi adminlar qo'shish<span class="tgl"><i></i></span></div>
+   <div class="btn" id="sv4" style="bottom:30px">SAQLASH</div>
+   <div class="hand" id="hd4"></div>
+  </div>
+ </div>
+ <!-- S5 step4 -->
+ <div class="L" id="S5">
+  <div class="a step"><b>4-QADAM</b></div>
+  <div class="a ttl">Kanalda reaksiyalarni<br><em>yoqing</em></div>
+  <div class="tg" id="t5"><div class="tgh"><div style="font:800 34px I">← Reaksiyalar</div></div>
+   <div class="row" id="r50">Barcha reaksiyalar<span class="rad" id="rd0"></span></div>
+   <div class="row">Ba'zi reaksiyalar<span class="rad"></span></div>
+   <div class="row">O'chirilgan<span class="rad"></span></div>
+   <div id="em5" style="display:flex;flex-wrap:wrap;gap:22px;padding:34px 30px"></div>
+   <div class="hand" id="hd5"></div>
+  </div>
+ </div>
+ <!-- S6 result -->
+ <div class="L" id="S6">
+  <div class="a step"><b>TAYYOR!</b></div>
+  <div class="a ttl">Reaksiyalar<br><em>o'zi tushadi</em></div>
+  <div class="tg" id="t6"><div class="tgh"><div style="width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,#7FD3FF,#3A7BEA);display:flex;align-items:center;justify-content:center;font:900 34px I">K</div><div>Kanalingiz<small>yangi post</small></div></div>
+   <div class="post" style="top:150px"><div class="im"></div><div class="tx">Yangi post — fikringizni bildiring!</div><div class="rx" id="rx6"></div></div>
+   <div class="badge" id="bd6" style="left:50%;bottom:50px">8 BOT = 8 REAKSIYA</div></div>
+ </div>
+ <!-- S7 bonus -->
+ <div class="L" id="S7">
+  <div class="a step"><b>BONUS</b></div>
+  <div class="a ttl">Eski postlarga ham —<br><em>havolani yuboring</em></div>
+  <div class="tg" id="t7"><div class="tgh"><img src="../../reaksiya/brand/avatar_main.svg"><div>Reaksiya bot<small>bot</small></div></div>
+   <div class="bub out" id="b7" style="top:170px;font:700 32px I;color:#cfe6ff">t.me/kanalingiz/125</div>
+   <div class="post" id="op7" style="top:330px"><div class="im" style="height:220px;filter:saturate(.7)"></div><div class="tx">Eski post</div><div class="rx" id="rx7"></div></div></div>
+ </div>
+ <!-- S8 cta -->
+ <div class="L" id="S8">
+  <img class="a" id="lg8" src="../../reaksiya/brand/avatar_main.svg" style="left:340px;top:360px;width:400px">
+  <div class="a ttl" style="top:820px;text-align:center;font-size:100px">Telegram'da<br><em>qidiring</em></div>
+  <div class="a" id="pl8" style="left:50%;top:1110px;display:flex;align-items:center;gap:20px;height:140px;padding:0 54px 0 20px;border-radius:70px;background:#2A0A1C;color:#fff;font:900 62px I;letter-spacing:-1.5px;white-space:nowrap"><img src="../../reaksiya/brand/avatar_main.svg" style="width:100px">@ReaksiyaApp</div>
+  <div class="badge" id="bd8" style="left:50%;top:1290px;font-size:40px;height:90px;padding:0 44px">MUTLAQO BEPUL</div>
+ </div>
+ <div id="cap"></div><div id="fade"></div>
+</div>
+<script>
+let W=[];const D=50.2;
+const SC=[0,5.78,12.66,18.78,24.74,31.4,35.44,41.8,45.36];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>x>=1?1:1-Math.pow(2,-10*x),e3=x=>1-Math.pow(1-x,3),bk=x=>{const c=1.8;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ss=x=>x*x*x*(x*(6*x-15)+10);
+const $=id=>document.getElementById(id),S=(e,o,tr)=>{e.style.opacity=o;if(tr!==undefined)e.style.transform=tr};
+const pop=(e,t,t0,x='')=>{const k=P(t,t0,t0+.4);S(e,t<t0?0:1,`${x} scale(${t<t0?0:bk(k)})`)};
+const rise=(e,t,t0,x='')=>{const k=eo(P(t,t0,t0+.5));S(e,t<t0?0:k,`${x} translateY(${(1-k)*50}px)`)};
+const E=c=>`emoji/${c}.png`,AH='../../reaksiya/brand/avatar_helper.svg',AV='../../reaksiya/brand/avatar_main.svg';
+const RX=[['2764',31],['1f525',24],['1f44d',19],['1f60d',15],['1f389',12],['1f4af',9],['1f44f',7],['1f929',5]];
+// build
+$('g3').innerHTML=[...Array(8)].map((_,i)=>`<div id="b3${i}" style="text-align:center;font:700 20px I;color:#cfd8e0"><img src="${i?AH:AV}" style="width:120px;height:120px;display:block;margin:0 auto 8px">REAKE0${i+1}</div>`).join('');
+$('dots3').innerHTML=[...Array(8)].map((_,i)=>`<img id="d3${i}" src="${i?AH:AV}" style="width:72px;height:72px;opacity:.15">`).join('');
+$('em5').innerHTML=['2764','1f44d','1f525','1f60d','1f389','1f44f','1f929','1f4af'].map(c=>`<img src="${E(c)}" style="width:84px">`).join('');
+$('rx6').innerHTML=RX.map((r,i)=>`<span class="chip" id="c6${i}"><img src="${E(r[0])}"><span id="n6${i}">1</span></span>`).join('');
+$('rx7').innerHTML=RX.slice(0,5).map((r,i)=>`<span class="chip" id="c7${i}"><img src="${E(r[0])}">${r[1]}</span>`).join('');
+let G=[];
+const hand=(el,t,pts)=>{ // pts:[[t,x,y,press]]
+ let p=pts[0];for(const q of pts)if(t>=q[0])p=q;const i=pts.indexOf(p),n=pts[i+1];
+ let x=p[1],y=p[2];if(n){const k=ss(P(t,n[0]-.45,n[0]));x=p[1]+(n[1]-p[1])*k;y=p[2]+(n[2]-p[2])*k}
+ const pr=pts.some(q=>q[3]&&t>=q[0]&&t<q[0]+.25);el.style.opacity=t<pts[0][0]?0:1;el.style.transform=`translate(${x}px,${y}px) scale(${pr?.82:1})`};
+let lastG=-1;
+window.seek=t=>{
+ let sc=0;while(sc<SC.length-1&&t>=SC[sc+1])sc++;
+ for(let i=0;i<9;i++)$('S'+i).style.display=i==sc?'block':'none';
+ $('bg').style.background=`radial-gradient(800px 700px at ${700+Math.sin(t*.5)*150}px ${300+Math.cos(t*.4)*100}px,#FFD0DA,transparent 70%),radial-gradient(900px 800px at ${300-Math.sin(t*.3)*150}px 1700px,#FFE3C8,transparent 70%),#FFF3F5`;
+ // progress
+ [12.66,18.78,24.74,31.4].forEach((a,i)=>{const b=[18.78,24.74,31.4,35.44][i];$('p'+i).style.width=(100*P(t,a,b))+'%'});
+ $('prog').style.opacity=t>=12.3&&t<41.8?1:0;
+ // scene enter transition (card slide)
+ const lt=t-SC[sc];
+ document.querySelectorAll('#S'+sc+' .tg').forEach(e=>{const k=ss(P(lt,0,.6));e.style.transform=`translateY(${(1-k)*240}px)`;e.style.opacity=k});
+ document.querySelectorAll('#S'+sc+' .ttl,#S'+sc+' .step').forEach(e=>{if(e.id)return;const k=eo(P(lt,.05,.55));e.style.opacity=k;e.style.transform=`translateY(${(1-k)*40}px)`});
+ if(sc==0){rise($('h0'),t,0);$('t0').style.filter=`grayscale(${P(t,2.4,3.2)})`;}
+ if(sc==1){const k=P(t,5.8,6.4);S($('lg1'),1,`scale(${bk(k)}) rotate(${Math.sin(t*2)*4}deg)`);rise($('h1'),t,7.04);[0,1,2,3].forEach(i=>rise($('o'+i),t,10.0+i*.45));}
+ if(sc==2){const typed='ReaksiyaApp',n=Math.floor(typed.length*P(t,13.66,15.3));$('ty').textContent=typed.slice(0,n);$('cu').style.opacity=Math.floor(t*3)%2;
+  const k=P(t,15.4,15.7);S($('res'),k,`translateY(${(1-k)*20}px)`);$('res').style.background=t>16.2&&t<16.5?'#2B5278':'transparent';
+  $('s2a').style.display=t<16.5?'block':'none';$('s2b').style.display=t>=16.5?'block':'none';
+  const tp=17.3,kr=P(t,tp,tp+.6);$('rp').style.transform=`scale(${t<tp?0:18*e3(kr)})`;$('rp').style.opacity=t<tp?0:1-kr;$('st').style.transform=`scale(${t>=tp&&t<tp+.25?.96:1})`;
+  hand($('hd2'),t,[[15.6,600,520],[16.2,400,250,1],[16.9,600,700],[17.3,395,830,1],[18.2,395,830]]);}
+ if(sc==3){rise($('l3'),t,19.88);for(let i=0;i<8;i++){const t0=20.38+i*.12;pop($('b3'+i),t,t0)}
+  let c=0;for(let i=0;i<8;i++){const t0=22.46+i*.2;const on=t>=t0;if(on)c++;$('d3'+i).style.opacity=on?1:.15;$('d3'+i).style.transform=`scale(${on?bk(P(t,t0,t0+.3)):1})`;}
+  $('cnt').textContent=c;}
+ if(sc==4){pop($('bd4'),t,25.2,`rotate(-3deg)`);const k=P(t,28.4,28.7);$('tk4').style.transform=`translateX(${36*e3(k)}px)`;$('tg4').style.background=k>0?`rgb(${58-6*k},${68+131*k},${82+7*k})`:'#3a4452';
+  $('hl4').style.background=`rgba(42,171,238,${.22*cl((t-27)*2)*(t<31?1:0)})`;
+  hand($('hd4'),t,[[26.5,650,750],[28.3,812,352,1],[29.4,812,352],[30.2,395,840,1],[31.3,395,840]]);}
+ if(sc==5){const k=P(t,33.75,34.0);$('rd0').style.borderColor=k>0?'#2AABEE':'#55606e';$('rd0').style.boxShadow=k>0?`inset 0 0 0 ${10*e3(k)}px #2AABEE`:'none';
+  [...$('em5').children].forEach((e,i)=>{const t0=34.1+i*.08;e.style.transform=`scale(${t<t0?0:bk(P(t,t0,t0+.3))})`});
+  hand($('hd5'),t,[[32.3,600,700],[33.7,848,164,1],[35.3,848,164]]);}
+ if(sc==6){RX.forEach((r,i)=>{const t0=37.78+i*.36,c=$('c6'+i);c.style.display=t<t0?'none':'inline-flex';c.style.transform=`scale(${bk(P(t,t0,t0+.3))})`;$('n6'+i).textContent=Math.max(1,Math.round(r[1]*e3(P(t,t0,41.5))))});
+  pop($('bd6'),t,39.5,'translateX(-50%)');}
+ if(sc==7){rise($('b7'),t,43.64);RX.slice(0,5).forEach((r,i)=>pop($('c7'+i),t,44.5+i*.15));}
+ if(sc==8){const k=P(t,45.36,46);S($('lg8'),1,`scale(${bk(k)*(1+.03*Math.sin(t*4))}) rotate(${Math.sin(t*2)*4}deg)`);pop($('pl8'),t,46.2,'translateX(-50%)');pop($('bd8'),t,48.0,'translateX(-50%) rotate(-3deg)');}
+ // captions
+ let gi=-1;G.forEach((g,i)=>{if(t>=W[g[0]][1]-.05)gi=i});
+ if(gi>=0&&t<W[W.length-1][2]+.5){const g=G[gi];if(gi!=lastG){$('cap').innerHTML=W.slice(g[0],g[1]).map((w,j)=>`<span id="w${g[0]+j}">${w[0]}</span>`).join(' ');lastG=gi}
+  for(let j=g[0];j<g[1];j++){const w=W[j],e=$('w'+j),k=P(t,w[1],w[1]+.15),on=t>=w[1]&&(j==g[1]-1?t<w[2]+.3:t<W[j+1][1]);e.style.opacity=t<w[1]-.02?0:1;e.style.color=on?'#D2506A':'#2A0A1C';e.style.transform=`translateY(${(1-eo(k))*24}px)`}
+  $('cap').style.opacity=1}else $('cap').style.opacity=0;
+ $('fade').style.opacity=P(t,D-.6,D);
+};
+fetch('tut_words.json').then(r=>r.json()).then(w=>{W=w;let s=0;for(let i=0;i<W.length;i++){const end=/[.!?:…]$/.test(W[i][0].replace(/"$/,''))||i-s>=5;if(end||i==W.length-1){G.push([s,i+1]);s=i+1}}})
+.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>document.fonts.ready).then(()=>{seek(0);window.ready=true});
+</script></body></html>
