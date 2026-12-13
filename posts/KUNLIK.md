@@ -41,3 +41,4 @@ Har bir post: 1 ta yangi g'oya, 1080×1350 rasm (yoki 2–5 slayd karusel), FAQA
 - 2026-12-12 09:00: "Ertalabki markalar" (pochta markalari varag'i uslubi: krem qog'oz, tishli perforatsiyali 8 rangli marka = barcha narxlar, Toshkent 09:00 pochta muhri, yashil CTA) — IG + TG
 - 2026-12-12 18:00: "Kechki vitrina" (neon vitrina/peshtaxta uslubi: to'q g'isht devor, pushti-ko'k neon yozuvlar, "OCHIQ 24/7" belgisi, neon ramkada barcha narxlar, yashil CTA) — IG + TG
 - 2026-12-13 09:00: "Ertalabki halqalar" (smart soat faollik halqalari uslubi: qora fon, qizil-laym-moviy halqalar = Stars/Premium/Raqam, mashq kartalarida barcha narxlar, yashil CTA) — IG
+- 2026-12-13 18:00: "Kechki kitob javoni" (kitob javoni uslubi: to'q yog'och javon, iliq chiroq nuri, rangli kitob muqovalari = Stars/Premium/Raqam/MLBB, krem yorliqlarda barcha narxlar, yotqizilgan kitoblar = Gift/NFT/UC/FF botda, yashil CTA) — IG
