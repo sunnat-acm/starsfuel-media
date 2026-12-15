@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#111}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#2a241d;
+ background:radial-gradient(700px 520px at 88% 4%,rgba(255,214,150,.75),transparent 70%),linear-gradient(170deg,#f3e6d0,#e6d3b4 60%,#d9c29e)}
+#b:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.10) 0 2px,transparent 2px 9px);opacity:.6}
+.hd{position:absolute;left:60px;top:50px;display:flex;align-items:center;gap:16px;font:900 28px I;letter-spacing:6px;color:#2a241d}
+.hd img{width:64px;height:64px}
+.day{position:absolute;right:60px;top:72px;font:700 22px M;color:#8a6f4c;letter-spacing:2px}
+h1{position:absolute;left:60px;top:142px;margin:0;font:900 86px/1 I;letter-spacing:-3px;color:#2a241d}
+h1 em{font-style:normal;color:#e2632b}
+.sub{position:absolute;left:62px;top:244px;font:600 29px I;color:#7a6449}
+.kb{position:absolute;left:50px;top:312px;width:980px;height:850px;border-radius:34px;padding:26px 34px 34px;
+ background:linear-gradient(180deg,#fbf6ee,#ece2d2);
+ box-shadow:0 46px 70px rgba(90,60,25,.35),0 10px 0 #cbbca5,inset 0 2px 0 #fff}
+.top{display:flex;align-items:center;justify-content:space-between;height:44px;margin-bottom:18px;font:700 19px M;color:#9c8b74;letter-spacing:2px}
+.leds{display:flex;gap:26px}
+.leds span{display:flex;align-items:center;gap:10px}
+.leds i{width:14px;height:14px;border-radius:50%;background:#cfc3b1;box-shadow:inset 0 1px 2px rgba(0,0,0,.3)}
+.leds .on i{background:#3fd27a;box-shadow:0 0 12px #3fd27a}
+.plate{background:#2a241d;color:#f3e6d0;border-radius:8px;padding:6px 14px}
+.rows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.k{position:relative;height:226px;border-radius:20px;background:var(--e,#c9bca8);padding:0 0 12px}
+.k .c{height:100%;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;
+ background:linear-gradient(180deg,var(--t1,#fffaf2),var(--t2,#f1e8da));box-shadow:inset 0 2px 0 rgba(255,255,255,.9),inset 0 -6px 10px rgba(0,0,0,.05)}
+.k img{width:54px;height:54px}
+.k .r{display:flex;justify-content:space-between;align-items:flex-start}
+.k .r small{font:700 17px M;color:var(--m,#a08a6b);letter-spacing:1px}
+.k span{font:700 21px I;color:var(--l,#7a6449);white-space:nowrap}
+.k b{display:block;font:900 40px/1.05 I;letter-spacing:-1.5px;color:var(--p,#2a241d);white-space:nowrap}
+.k b u{display:block;text-decoration:none;font:700 19px I;letter-spacing:0;margin-top:4px;color:var(--s,#b06a3a)}
+.or{--e:#b8481a;--t1:#f6874f;--t2:#e8652b;--l:#ffe5d4;--p:#fff;--s:#ffe0c8;--m:#ffd2b5}
+.sp{grid-column:span 3}
+.sp .c{flex-direction:row;align-items:center;justify-content:flex-start;gap:20px}
+.sp .c div{font:800 28px/1.25 I;color:#2a241d}
+.sp .c div span{display:block;font:600 21px I;color:#8a6f4c}
+.en{--e:#1f8a48;--t1:#4fdc86;--t2:#2fbf63}
+.en .c{align-items:flex-start}
+.en .c div{font:900 30px/1.1 I;color:#fff}
+.en .c div span{display:block;font:700 18px M;color:#e2ffe9;letter-spacing:1px;margin-top:4px}
+.en .r small{color:#e2ffe9}
+.ft{position:absolute;left:60px;right:60px;top:1212px;display:flex;align-items:center;justify-content:space-between}
+.ft .t{font:800 32px/1.2 I;color:#2a241d}
+.ft .t span{display:block;font:600 23px I;color:#7a6449}
+.cta{height:84px;border-radius:42px;background:#2a241d;display:flex;align-items:center;gap:14px;padding:0 34px 0 18px;font:900 30px I;color:#fff;white-space:nowrap}
+.cta img{width:52px;height:52px}.cta span{font-weight:700;color:#4fdc86}
+</style></head><body>
+<div id="b">
+ <div class="hd"><img src="../../brand/logo.svg">STARSFUEL</div>
+ <div class="day">SESHANBA · 09:00</div>
+ <h1>Bir bosish — <em>tayyor</em></h1>
+ <div class="sub">Ertalabki klaviatura: kerakli tugmani bosing.</div>
+ <div class="kb">
+  <div class="top"><div class="leds"><span class="on"><i></i>STARS</span><span class="on"><i></i>PREMIUM</span><span><i></i>CAPS</span></div><div class="plate">SF · 09:00 EDITION</div></div>
+  <div class="rows" id="g"></div>
+ </div>
+ <div class="ft"><div class="t">Tez, qulay, o'zbekcha.<span>Buyurtma — Telegram botda</span></div>
+  <div class="cta"><img src="../tg_icons/ios/png/ios_093.png">StarsFuelApp <span>→ bio</span></div></div>
+</div>
+<script>
+const S='../tg_icons/ios/png/';
+const D=[
+ ['ios_093','50 Stars','11 000',"so'm",'F1','or'],
+ ['ios_093','100 Stars','22 000',"so'm",'F2',''],
+ ['ios_044','Telegram raqam','10 000',"so'm",'F3',''],
+ ['ios_094','MLBB olmos','9 967',"so'mdan",'F4',''],
+ ['ios_077','Premium · 1 oy','45 000','admin orqali',"P1",''],
+ ['ios_077','Premium · 3 oy','190 000',"so'm",'P3',''],
+ ['ios_077','Premium · 6 oy','250 000',"so'm",'P6',''],
+ ['ios_077','Premium · 12 oy','400 000',"so'm",'P12',''],
+];
+let h=D.map(d=>`<div class="k ${d[5]}"><div class="c"><div class="r"><img src="${S}${d[0]}.png"><small>${d[4]}</small></div><div><span>${d[1]}</span><b>${d[2]}<u>${d[3]}</u></b></div></div></div>`).join('');
+h+=`<div class="k sp"><div class="c"><img src="${S}ios_070.png"><div>Gift · NFT · PUBG UC · Free Fire<span>Narxi — botda, bitta joyda</span></div></div></div>`;
+h+=`<div class="k en"><div class="c"><div class="r" style="width:100%"><img src="${S}ios_093.png"><small>↵</small></div><div>ENTER<span>BUYURTMA</span></div></div></div>`;
+document.getElementById('g').innerHTML=h;
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
