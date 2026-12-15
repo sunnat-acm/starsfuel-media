@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#111}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff6ea;
+ background:radial-gradient(760px 560px at 50% 52%,rgba(255,170,90,.28),transparent 70%),linear-gradient(180deg,#5a1420,#7a1c26 45%,#4a0f19)}
+/* suzani-like tablecloth pattern */
+#b:before{content:"";position:absolute;inset:0;opacity:.16;
+ background:
+  radial-gradient(circle at 50% 50%,transparent 20px,#f2b35a 21px 24px,transparent 25px 34px,#f2b35a 35px 37px,transparent 38px) 0 0/120px 120px,
+  radial-gradient(circle at 50% 50%,#f2b35a 6px,transparent 7px) 60px 60px/120px 120px}
+/* tablecloth edge borders */
+.edge{position:absolute;left:0;right:0;height:22px;background:repeating-linear-gradient(90deg,#f2b35a 0 18px,#1d5fb0 18px 36px,#fff6ea 36px 42px,#1d5fb0 42px 60px);opacity:.9}
+.edge.t{top:0}.edge.bt{bottom:0}
+.hd{position:absolute;left:60px;top:58px;display:flex;align-items:center;gap:16px;font:900 28px I;letter-spacing:6px}
+.hd img{width:64px;height:64px}
+.tm{position:absolute;right:60px;top:78px;font:700 22px M;color:#f2b35a;letter-spacing:2px}
+h1{position:absolute;left:60px;top:150px;margin:0;font:900 88px/1 I;letter-spacing:-3px}
+h1 em{font-style:normal;color:#f2b35a}
+.sub{position:absolute;left:62px;top:254px;font:600 30px I;color:#f6d6c0}
+.grid{position:absolute;left:40px;top:326px;width:1000px;display:grid;grid-template-columns:repeat(4,1fr);row-gap:34px;justify-items:center}
+.pl{position:relative;width:244px;height:244px;border-radius:50%;
+ background:
+  radial-gradient(circle,#fffaf1 0 88px,transparent 89px),
+  radial-gradient(circle,transparent 89px,#1d5fb0 90px 93px,transparent 94px),
+  repeating-conic-gradient(from 0deg,#2aa7b8 0 6deg,#fffaf1 6deg 15deg),
+  #fffaf1;
+ box-shadow:0 22px 34px rgba(30,0,5,.55),inset 0 0 0 10px #1d4e96,inset 0 0 0 14px #fffaf1,inset 0 0 0 17px #2aa7b8}
+.pl:after{content:"";position:absolute;inset:34px;border-radius:50%;box-shadow:inset 0 0 0 3px #f2b35a}
+.in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#1c2b4a;z-index:2}
+.in img{width:44px;height:44px;margin-bottom:2px}
+.in small{font:800 16px I;color:#1d4e96;letter-spacing:.5px;white-space:nowrap}
+.in b{font:900 34px/1.05 I;letter-spacing:-1px;white-space:nowrap}
+.in u{text-decoration:none;font:700 13px M;color:#7a5a2a;letter-spacing:1px}
+.lab{margin-top:10px;font:800 21px I;color:#ffe9cf;text-align:center;white-space:nowrap}
+.cell{display:flex;flex-direction:column;align-items:center}
+.strip{position:absolute;left:60px;right:60px;top:1000px;height:92px;border-radius:46px;background:rgba(255,246,234,.1);border:2px dashed rgba(242,179,90,.6);
+ display:flex;align-items:center;justify-content:center;gap:18px;font:800 27px I;color:#fff6ea}
+.strip img{width:50px;height:50px}
+.strip span{color:#f2b35a}
+.cta{position:absolute;left:60px;right:60px;top:1122px;height:150px;border-radius:30px;background:#fff6ea;color:#2a1015;
+ display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 38px;box-shadow:0 26px 40px rgba(20,0,5,.5)}
+.cta div{font:900 38px/1.1 I;letter-spacing:-1px}
+.cta div span{display:block;font:700 22px I;color:#8a4a3a;letter-spacing:0;margin-top:6px}
+.btn{background:#2fbf63;color:#fff;font:900 30px I;padding:28px 34px;border-radius:22px;box-shadow:0 8px 0 #1f8a48;white-space:nowrap}
+</style></head><body>
+<div id="b">
+ <div class="edge t"></div><div class="edge bt"></div>
+ <div class="hd"><img src="../../brand/logo.svg">STARSFUEL</div>
+ <div class="tm">18:00 · CHOY VAQTI</div>
+ <h1>Kechki <em>dasturxon</em></h1>
+ <div class="sub">Choy damlanguncha — Stars hisobingizda.</div>
+ <div class="grid">
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_093.png"><small>50 STARS</small><b>11 000</b><u>SO'M</u></div></div><div class="lab">Bir piyola</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_093.png"><small>100 STARS</small><b>22 000</b><u>SO'M</u></div></div><div class="lab">Bir choynak</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_044.png"><small>RAQAM</small><b>10 000</b><u>SO'M</u></div></div><div class="lab">Telegram raqam</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_094.png"><small>MLBB OLMOS</small><b>9 967</b><u>SO'MDAN</u></div></div><div class="lab">O'yinchilarga</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_077.png"><small>PREMIUM 1 OY</small><b>45 000</b><u>ADMIN ORQALI</u></div></div><div class="lab">Premium · 1 oy</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_077.png"><small>PREMIUM 3 OY</small><b>190 000</b><u>SO'M</u></div></div><div class="lab">Premium · 3 oy</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_077.png"><small>PREMIUM 6 OY</small><b>250 000</b><u>SO'M</u></div></div><div class="lab">Premium · 6 oy</div></div>
+  <div class="cell"><div class="pl"><div class="in"><img src="../tg_icons/ios/png/ios_077.png"><small>PREMIUM 12 OY</small><b>400 000</b><u>SO'M</u></div></div><div class="lab">Premium · 12 oy</div></div>
+ </div>
+ <div class="strip"><img src="../tg_icons/ios/png/ios_070.png">Gift · NFT · PUBG UC · Free Fire — <span>narxi botda</span></div>
+ <div class="cta"><div>StarsFuelApp<span>Telegram bot — havola bio'da</span></div><div class="btn">Buyurtma →</div></div>
+</div>
+<script>
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script>
+</body></html>
