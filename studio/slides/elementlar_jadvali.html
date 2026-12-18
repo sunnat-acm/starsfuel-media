@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#f3f7ec;background:#0d2f2c}
+.hd{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:14px;font:800 30px I}
+.hd img{width:54px;height:54px}
+.tag{position:absolute;right:64px;top:62px;font:700 24px I;color:#a9c9bd}
+h1{position:absolute;left:60px;top:136px;margin:0;font:900 98px/1 I;letter-spacing:-4px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:252px;font:600 30px/1.35 I;color:#b9d3c8}
+.g{position:absolute;left:64px;top:330px;width:952px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:186px;gap:10px}
+.e{position:relative;border-radius:6px;padding:12px;color:#10211f}
+.e i{position:absolute;right:12px;top:12px;font:700 20px I}
+.e img{position:absolute;right:12px;top:12px;width:42px;height:42px}
+.e .n{font:700 20px/1 I}
+.e .s{font:900 64px/1 I;letter-spacing:-3px;margin-top:12px}
+.e .t{font:700 20px/1 I;margin-top:8px;white-space:nowrap}
+.e .p{font:900 28px/1 I;letter-spacing:-1px;margin-top:10px;white-space:nowrap}
+.e .p small{font:700 15px I;letter-spacing:-.3px;margin-left:3px}
+.st{background:#ffc93c}.pr{background:#c9a2ff}.rq{background:#6fd0ff}.ol{background:#5fe3c0}.bt{background:#ff9b7a}
+.key{grid-column:2/5;grid-row:1;display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:16px 20px;padding:0 24px;font:700 25px I}
+.key div{display:flex;align-items:center;gap:12px;white-space:nowrap}.key b{width:28px;height:28px;border-radius:5px;flex:none}
+.rx{grid-column:1/5;grid-row:4;border:3px solid #3c6a61;border-radius:6px;display:flex;flex-direction:column;justify-content:center;padding:0 26px}
+.rx p{margin:0;font:600 25px I;color:#b9d3c8}
+.rx div{margin-top:14px;font:900 44px/1 I;letter-spacing:-1.5px;white-space:nowrap}.rx em{font-style:normal;color:#ffc93c;margin:0 10px}
+.cta{position:absolute;left:64px;top:1142px;width:952px;height:146px;border-radius:6px;background:#f3f7ec;color:#10211f;display:flex;align-items:center;justify-content:space-between;padding:0 30px}
+.ct{font:900 38px/1.15 I;letter-spacing:-1px}.ct span{display:block;font:600 25px I;color:#49635c;margin-top:8px;letter-spacing:0}
+.btn{background:#1fae5b;color:#fff;font:900 30px I;padding:26px 32px;border-radius:6px}
+</style></head><body><div id="b">
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Juma, 09:00</div>
+<h1>Stars elementlari.</h1><div class="sub">Telegram uchun kerakli hamma narsa bitta jadvalda.</div>
+<div class="g" id="g">
+<div class="key"><div><b class="st"></b>Stars</div><div><b class="pr"></b>Premium</div><div><b class="rq"></b>Telegram raqam</div><div><b class="ol"></b>MLBB olmos</div><div style="grid-column:1/3"><b class="bt"></b>Narxi botda</div></div>
+<div class="rx"><p>Reaksiya formulasi</p><div>Bot<em>+</em>xizmat<em>+</em>to'lov<em>=</em>tayyor</div></div>
+</div>
+<div class="cta"><div class="ct">Elementingizni tanlang<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div>
+</div><script>
+const S='ios_093',P='ios_077';
+[[1,1,'st','St','50 Stars','11 000','',S],[2,1,'st','St','100 Stars','22 000','',S],
+[2,3,'rq','Rq','Telegram raqam','10 000','','ios_044'],[2,4,'ol','Ol','MLBB olmos','9 967',"so'mdan",'ios_094'],
+[3,1,'pr','Pr','1 oy (admin)','45 000','',P],[3,2,'pr','Pr','3 oy','190 000','',P],[3,3,'pr','Pr','6 oy','250 000','',P],[3,4,'pr','Pr','12 oy','400 000','',P],
+[1,5,'bt','Gf','Gift','botda','','ios_070'],[2,5,'bt','Nf','NFT','botda','',''],[3,5,'bt','Uc','PUBG UC','botda','',''],[4,5,'bt','Ff','Free Fire','botda','','']]
+.forEach(([r,c,k,s,t,p,u,ic],i)=>g.insertAdjacentHTML('beforeend',`<div class="e ${k}" style="grid-row:${r};grid-column:${c}"><div class="n">${i+1}</div>${ic?`<img src="../tg_icons/ios/png/${ic}.png">`:''}<div class="s">${s}</div><div class="t">${t}</div><div class="p">${p}${k=='bt'?'':`<small>${u||"so'm"}</small>`}</div></div>`));
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
