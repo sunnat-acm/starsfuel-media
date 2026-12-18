@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#3a1216}
+canvas{position:absolute;left:0;top:0}
+.p{position:absolute;background:#fbf1e1;border-radius:10px;box-shadow:0 5px 10px #3d060cb0,0 1px 2px #3d060c}
+.p:before{content:"";position:absolute;inset:7px;border:3px dashed #c9323c;border-radius:6px;pointer-events:none}
+.r{display:flex;align-items:center}
+.n{font:700 27px/1.1 I;white-space:nowrap}.v{font:900 60px/1 I;letter-spacing:-2px;white-space:nowrap;margin-top:8px}.v small{font:700 25px I;letter-spacing:0;margin-left:8px}
+.pr{padding:22px 0 0 23px}.pr img{width:44px;height:44px;display:block;margin-bottom:10px}.pr .v{font-size:42px;margin-top:6px}.pr .n{font-size:25px}
+.pr .o{font:600 21px/1 I;color:#8a5a55;margin-top:6px}
+.btn{background:#16813f;color:#fff;font:900 31px I;padding:27px 34px;border-radius:8px;white-space:nowrap}
+.s .v{font-size:54px;margin-top:5px}.s .n{font-size:25px}.s img{width:76px;height:76px}</style></head><body><div id="b"><canvas id="c" width="1080" height="1350"></canvas>
+<div class="p r" style="left:56px;top:30px;height:82px;padding:0 28px 0 22px;gap:14px;font:800 31px I"><img src="../../brand/logo_terracotta.svg" width="50" height="50">StarsFuel</div>
+<div class="p r" style="right:56px;top:30px;height:82px;padding:0 28px;font:700 27px I">Juma, 18:00</div>
+<div class="p r" style="left:56px;top:424px;width:968px;height:84px;justify-content:center;font:800 35px I;letter-spacing:-.5px">Qishki kechaga iliq sovg'a — o'zingizga ham</div>
+<div id="g"></div>
+<div class="p r" style="left:56px;top:1036px;width:968px;height:78px;justify-content:center;font:700 28px I">Gift, NFT, PUBG UC, Free Fire: narxi botda</div>
+<div class="p r" style="left:56px;top:1136px;width:968px;height:150px;justify-content:space-between;padding:0 32px 0 36px"><div><div style="font:900 42px/1 I;letter-spacing:-1.5px">O'lchamingizni tanlang</div><div style="font:600 27px/1 I;margin-top:14px;color:#7a4540">StarsFuelApp — havola bio'da</div></div><div class="btn">Botga o'tish</div></div>
+</div><script>
+const ic=n=>`<img src="../tg_icons/ios/png/ios_${n}.png" width="84" height="84">`;
+const add=(x,y,w,h,c,t)=>g.insertAdjacentHTML('beforeend',`<div class="p ${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${c=='r'?'padding:0 28px;gap:22px':''}">${t}</div>`);
+const big=(x,y,h,i,n,v,u="so'm")=>add(x,y,476,h,'r',ic(i)+`<div><div class="n">${n}</div><div class="v">${v}<small>${u}</small></div></div>`);
+big(56,530,148,'093','50 Stars','11 000');big(548,530,148,'093','100 Stars','22 000');
+[['1 oy','45 000',"so'm, admin orqali"],['3 oy','190 000',"so'm"],['6 oy','250 000',"so'm"],['12 oy','400 000',"so'm"]].forEach(([n,v,o],i)=>add(56+i*245.33,696,232,176,'pr',`<div class="r" style="gap:12px;margin-bottom:12px"><img style="margin:0" src="../tg_icons/ios/png/ios_077.png"><div><div style="font:700 19px/1 I;color:#8a5a55">Premium</div><div class="n" style="margin-top:4px">${n}</div></div></div><div class="v">${v}</div><div class="o">${o}</div>`));
+big(56,890,128,'044','Telegram raqam','10 000');big(548,890,128,'094','MLBB olmos','9 967',"so'mdan");[...document.querySelectorAll('#g .r.p')].slice(-2).forEach(e=>e.classList.add('s'));
+// to'qima: har katak bitta ilmoq
+const x=c.getContext('2d'),W=15,H=14,C=72,R=97,m=[...Array(R)].map(()=>Array(C).fill(0));
+const F={S:['01111','10000','10000','01110','00001','00001','11110'],T:['11111','00100','00100','00100','00100','00100','00100'],A:['01110','10001','10001','11111','10001','10001','10001'],R:['11110','10001','10001','11110','10100','10010','10001']};
+[...'STARS'].forEach((l,i)=>F[l].forEach((s,r)=>[...s].forEach((b,k)=>{if(b=='1')for(const a of[0,1])for(const d of[0,1])m[13+r*2+a][7+i*12+k*2+d]=1})));
+const band=(r,rows,per)=>rows.forEach((s,i)=>{for(let k=0;k<C;k++){const v=+s[k%per];if(v)m[r+i][k]=v}});
+band(9,['222222','100011','110110','011100'].slice(0,2),6);band(28,['110011','222222'],6);
+[37,49,63,73,80].forEach(r=>band(r,['1200'],4));
+// chetlar va pastki naqsh
+for(let r=30;r<R;r++){if(r%4==0){m[r][1]=m[r][70]=1}if(r%4==2){m[r][1]=m[r][70]=2}}
+band(93,['100100','222222','011011','110110'],6);
+const col=[['#b51f2b','#cf3541','#7f0f1a'],['#f6e9d4','#fffaf0','#bda58a'],['#e9a93a','#f9c866','#a36c14']];
+x.fillStyle='#5f0a13';x.fillRect(0,0,1080,1350);
+for(let r=0;r<R;r++)for(let k=0;k<C;k++){const q=col[m[r][k]],X=k*W+W/2,Y=r*H+H/2;
+ for(const s of[-1,1]){x.save();x.translate(X+s*W*.25,Y);x.rotate(s*-.5+ (s>0?1:-1)*1.0);x.beginPath();x.ellipse(0,0,W*.27,H*.72,0,0,7);
+ const gr=x.createLinearGradient(-5,0,5,0);gr.addColorStop(0,q[2]);gr.addColorStop(.45,q[1]);gr.addColorStop(1,q[0]);x.fillStyle=gr;x.fill();x.restore()}}
+const v=x.createLinearGradient(0,0,0,1350);v.addColorStop(0,'#0000');v.addColorStop(1,'#2d000540');x.fillStyle=v;x.fillRect(0,0,1080,1350);
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
