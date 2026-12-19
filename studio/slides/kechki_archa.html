@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#3a1426;background:#f4c6bd}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:48px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:60px;font:700 25px I}
+h1{position:absolute;left:60px;top:120px;margin:0;font:900 108px/1 I;letter-spacing:-5px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:246px;width:350px;font:700 29px/1.35 I}
+.top{position:absolute;left:478px;top:262px;width:124px;filter:drop-shadow(0 6px 5px #3a142655)}
+.p{position:absolute;width:178px;height:178px;margin:-89px;border-radius:50%;text-align:center;padding-top:17px;box-shadow:0 9px 12px #03201c80}
+.p:before{content:"";position:absolute;left:74px;top:-15px;width:30px;height:20px;background:#f2b544;border-radius:5px 5px 0 0}
+.p img{width:40px;height:40px;display:block;margin:0 auto 5px}
+.n{font:700 21px/1.1 I;white-space:nowrap}.c{font:900 37px/1 I;letter-spacing:-1.5px;margin-top:5px}.u{font:700 19px/1 I;margin-top:5px}
+.bt{position:absolute;left:0;top:1165px;width:1080px;height:185px;background:#3a1426;color:#fff3ec;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 25px/1.4 I;color:#f4c6bd;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"><defs><filter id="f" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#2a0f1c" flood-opacity=".38"/></filter></defs></svg>
+<div class="hd"><img src="../../brand/logo_terracotta.svg">StarsFuel</div><div class="tag">Shanba, 18:00</div>
+<h1>Archani bezang</h1><div class="sub">Bitta o'yinchoq tanlang, qolgani botda</div>
+<div class="bt"><div class="ct">Qaysi birini osamiz?<span>Gift, NFT, PUBG UC, Free Fire narxi botda<br>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s');let h='';
+// qog'oz tepaliklar, qor, archa qavatlari (pastdan tepaga)
+h+='<circle cx="880" cy="440" r="105" fill="#fbe3d3"/>';
+h+='<g filter="url(#f)"><path d="M0 800Q190 660 420 830T1080 730V1350H0Z" fill="#eba79f"/></g><g filter="url(#f)"><path d="M0 985Q240 870 560 985T1080 930V1350H0Z" fill="#dd857f"/></g>';
+h+='<rect x="490" y="1080" width="100" height="90" fill="#7b3b2b"/>';
+const tier=(a,y,w,c)=>{const n=Math.round(w/52),st=2*w/n;let d=`M540 ${a}Q${540+w*.42} ${a+(y-a)*.62} ${540+w} ${y}`;for(let i=0;i<n;i++)d+=`q${-st/2} 38 ${-st} 0`;d+=`Q${540-w*.42} ${a+(y-a)*.62} 540 ${a}Z`;return `<path d="${d}" fill="${c}" filter="url(#f)"/>`};
+h+=tier(620,1105,478,'#0c4a41')+tier(500,925,405,'#10594d')+tier(400,745,325,'#156a5b')+tier(315,575,235,'#1b7c69');
+h+='<g filter="url(#f)"><path d="M0 1140Q270 1085 540 1130T1080 1115V1350H0Z" fill="#fff3ec"/></g>';
+for(const [x,y,r] of [[90,470,9],[200,560,6],[310,470,7],[70,650,6],[160,740,8],[760,330,7],[1000,330,8],[1020,580,6],[900,640,9],[1000,790,7],[60,880,7],[720,420,5],[420,390,6]])h+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff8f3"/>`;
+h+='<circle cx="540" cy="324" r="38" fill="#ffe9b0"/>';
+s.innerHTML+=h;
+const K='#3a1426',Q=[[540,490,'Premium 12 oy','400 000',"so'm",'ios_077','#f2b544',K],[425,668,'Premium 3 oy','190 000',"so'm",'ios_077','#f7d9d0',K],[655,668,'Premium 6 oy','250 000',"so'm",'ios_077','#c9302c','#fff'],
+[400,858,'50 Stars','11 000',"so'm",'ios_093','#c9302c','#fff'],[680,858,'100 Stars','22 000',"so'm",'ios_093','#fff3ec',K],
+[260,1035,'TG raqam','10 000',"so'm",'ios_044','#fff3ec',K],[540,1035,'Premium 1 oy','45 000',"admin orqali",'ios_077','#f2b544',K],[820,1035,'MLBB olmos','9 967',"so'mdan",'ios_094','#f7d9d0',K]];
+Q.forEach(([x,y,n,p,u,i,c,t])=>b.insertAdjacentHTML('beforeend',`<div class="p" style="left:${x}px;top:${y}px;background:${c};color:${t}"><img src="../tg_icons/ios/png/${i}.png"><div class="n">${n}</div><div class="c">${p}</div><div class="u">${u}</div></div>`));
+b.insertAdjacentHTML('beforeend','<img class="top" src="../../brand/logo_terracotta.svg">');
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
