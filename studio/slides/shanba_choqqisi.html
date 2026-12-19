@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+html,body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#14301f;background:#cfe0b4}
+canvas,svg{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:48px;display:flex;align-items:center;gap:14px;font:800 30px I}
+.hd img{width:54px;height:54px}
+.tag{position:absolute;right:64px;top:60px;font:700 25px I}
+h1{position:absolute;left:60px;top:124px;margin:0;font:900 106px/1 I;letter-spacing:-5px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:244px;font:700 30px/1.35 I}
+.p{position:absolute;width:360px;margin-left:-180px;margin-top:-41px;text-align:center}
+.p .m{width:82px;height:82px;margin:0 auto;border-radius:50%;background:#fff;border:5px solid #d6372b;display:flex;align-items:center;justify-content:center}
+.p .m img{width:50px;height:50px}
+.p .n,.p .c{-webkit-text-stroke:9px #f7f6e4;paint-order:stroke fill;white-space:nowrap}
+.p .n{font:700 25px/1 I;margin-top:8px}
+.p .c{font:900 41px/1 I;letter-spacing:-1.5px;margin-top:6px}.p .c small{font:700 23px I;letter-spacing:0;margin-left:7px}
+.bt{position:absolute;left:0;top:1135px;width:1080px;height:215px;background:#14301f;color:#f7f6e4;padding:24px 64px 0}
+.bt p{margin:0;font:700 26px/1 I;color:#c5dba4}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:22px}
+.ct{font:900 40px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px I;color:#dbe6c6;margin-top:8px;letter-spacing:0}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b">
+<canvas id="c" width="1080" height="1135"></canvas>
+<svg width="1080" height="1135" fill="none"><path id="t0" stroke="#f7f6e4" stroke-width="15" stroke-linecap="round"/><path id="t" stroke="#d6372b" stroke-width="7" stroke-dasharray="20 14" stroke-linecap="round"/></svg>
+<div class="hd"><img src="../../brand/logo_terracotta.svg">StarsFuel</div><div class="tag">Shanba, 09:00</div>
+<h1>Shanba cho'qqisi</h1><div class="sub">Balandlik — so'mda. Qaysi cho'qqigacha chiqasiz?</div>
+<div class="bt"><p>Gift, NFT, PUBG UC va Free Fire narxi botda</p><div class="row"><div class="ct">Yo'lga chiqdik<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+</div><script>
+const P=[[200,1000,'MLBB olmos','9 967',"so'mdan",'ios_094',.30],[560,985,'Telegram raqam','10 000',"so'm",'ios_044',.34],[885,920,'50 Stars','11 000',"so'm",'ios_093',.40],
+[610,800,'100 Stars','22 000',"so'm",'ios_093',.48],[225,790,'Premium 1 oy (admin)','45 000',"so'm",'ios_077',.56],[225,560,'Premium 3 oy','190 000',"so'm",'ios_077',.72],
+[545,600,'Premium 6 oy','250 000',"so'm",'ios_077',.8],[850,430,'Premium 12 oy','400 000',"so'm",'ios_077',1.12]];
+const b=document.getElementById('b');
+P.forEach(([x,y,n,p,u,i])=>b.insertAdjacentHTML('beforeend',`<div class="p" style="left:${x}px;top:${y}px"><div class="m"><img src="../tg_icons/ios/png/${i}.png"></div><div class="n">${n}</div><div class="c">${p}<small>${u}</small></div></div>`));
+const d="M200 1000C300 930 430 940 560 985C650 1012 740 915 885 920C925 790 760 750 610 800S350 850 225 790C30 775 -5 560 225 560C350 470 450 520 545 600C700 655 600 425 850 430";
+t.setAttribute('d',d);t0.setAttribute('d',d);
+// relyef: cho'qqilar yig'indisi -> rang pog'onalari + gorizontal chiziqlar
+const W=1080,H=1135,g=c.getContext('2d'),im=g.createImageData(W,H),Z=new Float32Array(W*H);
+const f=(x,y)=>{x+=22*Math.sin(y/61)+14*Math.sin(x/47+y/90);y+=20*Math.sin(x/73)+12*Math.cos(y/39+x/110);let z=.05+.03*Math.sin(x/120)*Math.cos(y/95);
+ for(const q of P){const a=(x-q[0])/165,e=(y-q[1])/120;z+=q[6]*.8*Math.exp(-(a*a+e*e))}
+ return z-.16*Math.exp(-(((x-1010)/150)**2+((y-700)/80)**2))};
+const C=[[138,200,222],[196,221,164],[212,228,172],[228,234,180],[240,232,176],[243,220,156],[238,203,136],[229,184,118],[217,165,104],[204,148,95]];
+for(let y=0;y<H;y++)for(let x=0;x<W;x++)Z[y*W+x]=f(x,y);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x,z=Z[k],r=x<W-1?Z[k+1]:z,w=y<H-1?Z[k+W]:z;
+ const col=C[z<0?0:Math.min(9,1+Math.floor(z/.11))];
+ const s=.0275,l=Math.floor(z/s),gr=Math.hypot(r-z,w-z)+1e-6;let dd=Math.abs(z/s-Math.round(z/s))*s/gr,maj=Math.round(z/s)%4==0;
+ let a=Math.max(0,Math.min(1,(maj?1.5:.9)-dd))*(maj?.5:.28);if(gr<2e-5)a=0;
+ const sh=1+Math.max(-.1,Math.min(.1,((r-z)+(w-z))*9));
+ for(let j=0;j<3;j++)im.data[k*4+j]=Math.min(255,col[j]*sh)*(1-a)+[120,78,40][j]*a;im.data[k*4+3]=255}
+g.putImageData(im,0,0);
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
