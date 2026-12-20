@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;background:#06364a}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:56px;font:700 25px I}
+h1{position:absolute;left:60px;top:112px;margin:0;font:900 98px/1 I;letter-spacing:-4px;word-spacing:8px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:222px;font:700 29px/1.3 I;color:#c5f1ee}
+.t{position:absolute;width:280px;height:150px;margin:-75px -140px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0a2c3b}
+.n{font:700 24px/1 I;white-space:nowrap;display:flex;align-items:center;gap:8px}.n img{width:28px;height:28px}
+.c{font:900 50px/1 I;letter-spacing:-2px;margin-top:6px;white-space:nowrap}.u{font:700 21px/1 I;margin-top:5px}
+.sg{position:absolute;left:215px;top:1068px;width:650px;height:92px;background:#7a4526;border:5px solid #532c16;border-radius:14px;text-align:center;font:800 31px/1.15 I;padding-top:9px;color:#ffeccb}.sg span{font:700 23px I;color:#ffd08a}
+.bt{position:absolute;left:0;top:1194px;width:1080px;height:156px;background:#072230;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px/1.4 I;color:#a9d9dc;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Yakshanba, 18:00</div>
+<h1>Kechki akvarium</h1><div class="sub">Bugun qaysi birini tutasiz?</div>
+<div class="sg">Gift, NFT, PUBG UC, Free Fire<br><span>narxi botda</span></div>
+<div class="bt"><div class="ct">Tanlang va oling<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s');
+// x,y, yo'nalish (1 = o'ngga), rang, yo'l-yo'l rang
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ffc93c','#f39a1f',300,372,1],['100 Stars','22 000',"so'm",'ios_093','#ff9466','#e8603a',788,400,-1],
+['Telegram raqam','10 000',"so'm",'ios_044','#a9e86f','#5fb53c',272,560,-1],['Premium 1 oy','45 000','admin orqali','ios_077','#ffb1d0','#ec6ea3',800,588,1],
+['Premium 3 oy','190 000',"so'm",'ios_077','#f7efd9','#e2b873',300,748,1],['Premium 6 oy','250 000',"so'm",'ios_077','#ffd75e','#f08a2c',782,776,-1],
+['Premium 12 oy','400 000',"so'm",'ios_077','#ffa07a','#dd4f45',278,936,-1],['MLBB olmos','9 967',"so'mdan",'ios_094','#9eeaf2','#3fb2d4',800,964,1]];
+let h=`<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#14a3a8"/><stop offset=".5" stop-color="#0b6c85"/><stop offset="1" stop-color="#084561"/></linearGradient><linearGradient id="r" x2="0" y2="1"><stop stop-color="#d8fff5" stop-opacity=".26"/><stop offset="1" stop-color="#d8fff5" stop-opacity="0"/></linearGradient><clipPath id="bd"><path d="M-178 6C-140 -62 -60 -86 20 -84C110 -82 170 -40 184 4C170 50 106 86 16 86C-60 86 -140 66 -178 6Z"/></clipPath></defs><rect width="1080" height="1350" fill="url(#w)"/>`;
+h+=[[120,90,-120,180],[380,110,230,200],[720,90,760,190],[930,80,1080,170]].map(([x,w,X,W])=>`<path d="M${x} 0h${w}L${X+W} 1000H${X}Z" fill="url(#r)"/>`).join('');
+// suv o'tlari
+const weed=(x,H,c,w)=>{let d=`M${x} 1200`;for(let y=1200,k=1;y>1200-H;y-=60,k=-k)d+=`q${k*26} -30 0 -60`;return `<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`};
+h+=weed(40,480,'#0d7f6b',22)+weed(86,300,'#17a37c',18)+weed(1042,540,'#0d7f6b',22)+weed(1000,300,'#17a37c',18)+weed(540,240,'#0d7f6b',18);
+h+=`<path d="M0 1112C160 1070 330 1120 540 1108S900 1066 1080 1110V1200H0Z" fill="#e6c487"/><path d="M0 1150C200 1120 380 1166 600 1148S940 1126 1080 1152V1200H0Z" fill="#d3a864"/>`;
+h+=[[120,1140,34,'#6b8794'],[170,1156,24,'#8fa9b3'],[948,1146,36,'#6b8794'],[905,1160,20,'#8fa9b3']].map(([x,y,r,c])=>`<ellipse cx="${x}" cy="${y}" rx="${r*1.3}" ry="${r*.8}" fill="${c}"/>`).join('');
+Q.forEach(([,,,,c,d,x,y,k])=>{h+=`<g transform="translate(${x} ${y}) scale(${k} .93)"><path d="M-160 4C-196 -20 -216 -62 -232 -66C-246 -40 -232 -14 -222 4C-232 24 -246 54 -230 76C-212 68 -194 30 -160 4Z" fill="${d}"/><path d="M-70 -70C-40 -112 50 -116 88 -70Z" fill="${d}"/><path d="M-40 78C-30 104 20 108 44 80Z" fill="${d}"/><g clip-path="url(#bd)"><rect x="-190" y="-100" width="390" height="200" fill="${c}"/><path d="M-160 -90q34 90 0 180h-60v-180Z" fill="${d}"/><path d="M-120 60Q20 110 190 20V100H-120Z" fill="#fff" opacity=".22"/></g><circle cx="150" cy="-14" r="15" fill="#fff"/><circle cx="154" cy="-13" r="8" fill="#0a2c3b"/><path d="M180 16q-14 10 -26 6" stroke="#0a2c3b" stroke-width="4" fill="none" stroke-linecap="round"/></g>`});
+h+=[[520,330,11],[540,290,7],[528,480,9],[545,650,12],[530,612,7],[540,850,10],[556,815,6],[1030,330,10],[1046,296,6],[36,480,9],[50,650,11],[1040,690,9],[540,1000,8]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-opacity=".7" stroke-width="2.5"/>`).join('');
+s.innerHTML=h;
+Q.forEach(([n,p,u,ic,,,x,y,k])=>b.insertAdjacentHTML('beforeend',`<div class="t" style="left:${x-k*2}px;top:${y+1}px"><div class="n"><img src="../tg_icons/ios/png/${ic}.png">${n}</div><div class="c">${p}</div><div class="u">${u}</div></div>`));
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
