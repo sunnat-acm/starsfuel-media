@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;background:#2448c8}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:56px;font:700 25px I}
+h1{position:absolute;left:60px;top:108px;margin:0;font:900 100px/1 I;letter-spacing:-5px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:218px;font:700 29px/1.3 I;color:#d5defc}
+.t{position:absolute;width:230px;height:200px;margin:-100px -115px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.t img{width:50px;height:50px;margin-bottom:6px}
+.n{font:700 25px/1.1 I;white-space:nowrap}.c{font:900 48px/1 I;letter-spacing:-2px;margin-top:6px;white-space:nowrap}.u{font:700 22px/1 I;margin-top:6px}
+.bt{position:absolute;left:0;top:1184px;width:1080px;height:166px;background:#10205f;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px/1.4 I;color:#c3cffa;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Yakshanba, 09:00</div>
+<h1>Yakshanba pazli</h1><div class="sub">Sizga qaysi bo'lak yetishmayapti?</div>
+<div class="bt"><div class="ct">Bo'lagingizni toping<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s'),W=318,H=280,X=63,Y=284,K='#17215a';
+// o'simta: uzunlik L bo'ylab, d=+1 chapga (tashqariga) / -1 ichkariga / 0 tekis
+const R=36;
+function edge(x,y,ux,uy,L,d){const nx=uy,ny=-ux,P=(a,o)=>`${x+ux*a+nx*o*d} ${y+uy*a+ny*o*d}`;
+ if(!d)return `L${P(L,0)}`;const m=L/2;
+ return `L${P(m-34,0)}C${P(m-12,0)} ${P(m-16,8)} ${P(m-22,16)}C${P(m-40,33)} ${P(m-20,R+4)} ${P(m,R+4)}C${P(m+20,R+4)} ${P(m+40,33)} ${P(m+22,16)}C${P(m+16,8)} ${P(m+12,0)} ${P(m+34,0)}L${P(L,0)}`}
+const V=[[1,-1],[-1,1],[1,-1]],G=[[1,-1,1],[-1,1,-1]]; // o'ngdagi va pastdagi o'simtalar
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ffc93c',K],['100 Stars','22 000',"so'm",'ios_093','#ff7a45',K],['Telegram raqam','10 000',"so'm",'ios_044','#f6f1e4',K],
+['Premium 1 oy','45 000','admin orqali','ios_077','#f6f1e4',K],['Premium 3 oy','190 000',"so'm",'ios_077','#ffb3cf',K],['Premium 6 oy','250 000',"so'm",'ios_077','#ffc93c',K],
+['Premium 12 oy','400 000',"so'm",'ios_077','#ff7a45',K],['MLBB olmos','9 967',"so'mdan",'ios_094','#8fe3d2',K],['Gift, NFT','PUBG UC','Free Fire','','#ffb3cf',K]];
+const path=(c,r)=>{const x=X+c*W,y=Y+r*H;return `M${x} ${y}`+edge(x,y,1,0,W,r?-G[r-1][c]:0)+edge(x+W,y,0,1,H,c<2?V[r][c]:0)+edge(x+W,y+H,-1,0,W,r<2?G[r][c]:0)+edge(x,y+H,0,-1,H,c?-V[r][c-1]:0)+'Z'};
+let h='<defs><filter id="f" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#0a1547" flood-opacity=".45"/></filter></defs>';
+// bo'sh joy
+h+=`<path d="${path(2,2)}" fill="#1a36a0"/>`;
+const T='translate(22 24) rotate(5 857 984)';
+Q.forEach((q,i)=>{const c=i%3,r=i/3|0,d=path(c,r);
+ h+=`<g ${i==8?`transform="${T}"`:''} ${i==8?'filter="url(#f)"':''}><clipPath id="k${i}"><path d="${d}"/></clipPath><path d="${d}" fill="${q[4]}" ${i<8?'stroke="#17215a" stroke-width="3" stroke-opacity=".55"':''}/><g clip-path="url(#k${i})" fill="none" stroke-width="7"><path d="${d}" stroke="#fff" stroke-opacity=".55" transform="translate(2 3)"/><path d="${d}" stroke="#17215a" stroke-opacity=".22" transform="translate(-2 -3)"/></g></g>`});
+s.innerHTML=h;
+Q.forEach(([n,p,u,ic,bg,t],i)=>{const c=i%3,r=i/3|0,l=i==8;
+ b.insertAdjacentHTML('beforeend',`<div class="t" style="left:${X+c*W+W/2+(l?22:0)}px;top:${Y+r*H+H/2+(l?24:i==1?-14:0)}px;color:${t};${l?'transform:rotate(5deg)':''}">`+(l?`<div style="font:800 31px/1.3 I">Gift va NFT<br>PUBG UC<br>Free Fire</div><div class="u" style="margin-top:12px">narxi botda</div>`:`<img src="../tg_icons/ios/png/${ic}.png"><div class="n">${n}</div><div class="c">${p}</div><div class="u">${u}</div>`)+'</div>')});
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
