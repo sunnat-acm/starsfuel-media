@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#1d2340;background:#cfe6ff}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:56px;font:700 25px I}
+h1{position:absolute;left:60px;top:112px;margin:0;font:900 96px/1 I;letter-spacing:-4px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:220px;font:700 29px/1.3 I;color:#3d4d7a}
+.t{position:absolute;width:420px;height:136px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.n{font:700 24px/1 I;white-space:nowrap;display:flex;align-items:center;gap:8px}.n img{width:28px;height:28px}
+.c{font:900 50px/1 I;letter-spacing:-2px;margin-top:6px;white-space:nowrap}.u{font:700 21px/1 I;margin-top:5px;opacity:.8}
+.sg{position:absolute;left:190px;top:1046px;width:700px;height:96px;text-align:center;font:800 31px/1.15 I;padding-top:12px;color:#fff}.sg span{font:700 23px I;color:#dfe6f3}
+.bt{position:absolute;left:0;top:1194px;width:1080px;height:156px;background:#1d2340;color:#fff;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px/1.4 I;color:#b5c3e8;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Dushanba, 09:00</div>
+<h1>Haftani quring</h1><div class="sub">Har g'isht — bitta xizmat. Qaysi biridan boshlaysiz?</div>
+<div class="sg">Gift, NFT, PUBG UC, Free Fire<br><span>narxi botda</span></div>
+<div class="bt"><div class="ct">Tanlang va oling<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s');
+const W=420,H=136,X=[100,560],Y=[316,474,632,790];
+const Q=[['Premium 12 oy','400 000',"so'm",'ios_077','#e8423b','#b52a26','#fff'],['Premium 6 oy','250 000',"so'm",'ios_077','#2f6fe0','#1f4fae','#fff'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#2bb673','#1d8a54','#fff'],['Premium 1 oy','45 000','admin orqali','ios_077','#ffcf2e','#d9a512','#1d2340'],
+['Telegram raqam','10 000',"so'm",'ios_044','#ff8a2a','#d1661a','#1d2340'],['MLBB olmos','9 967',"so'mdan",'ios_094','#9a5ce6','#7240b8','#fff'],
+['50 Stars','11 000',"so'm",'ios_093','#ffffff','#c9d3e6','#1d2340'],['100 Stars','22 000',"so'm",'ios_093','#ff6fa8','#d64a85','#fff']];
+const sh=(c,d)=>`<linearGradient id="${c.slice(1)}"><stop stop-color="${c}"/></linearGradient>`;
+let h=`<circle cx="930" cy="200" r="70" fill="#ffd95a"/><circle cx="930" cy="200" r="100" fill="#ffd95a" opacity=".25"/>`;
+const brick=(x,y,w,hh,c,d,n)=>{let g=`<rect x="${x+6}" y="${y+10}" width="${w}" height="${hh}" rx="10" fill="#1d2340" opacity=".18"/>`;
+ const sw=w/n;for(let i=0;i<n;i++){const cx=x+sw*(i+.5);g+=`<rect x="${cx-30}" y="${y-22}" width="60" height="26" rx="6" fill="${d}"/><ellipse cx="${cx}" cy="${y-22}" rx="30" ry="9" fill="${c}"/><ellipse cx="${cx-8}" cy="${y-23}" rx="12" ry="3" fill="#fff" opacity=".45"/>`}
+ g+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="10" fill="${c}"/><rect x="${x}" y="${y+hh-18}" width="${w}" height="18" rx="9" fill="${d}"/>`;return g};
+// asos plitasi
+h+=`<rect x="40" y="944" width="1000" height="34" rx="8" fill="#1d8a54"/>`;for(let i=0;i<16;i++){const cx=72+i*62.5;h+=`<rect x="${cx-20}" y="930" width="40" height="16" rx="4" fill="#1d8a54"/><ellipse cx="${cx}" cy="930" rx="20" ry="6" fill="#2bb673"/>`}
+h+=brick(190,1046,700,96,'#5b6785','#434d68',6);
+const cells=[];Q.forEach((q,i)=>{const x=X[i%2],y=Y[Math.floor(i/2)];cells.push([x,y,q]);h+=brick(x,y,W,H,q[4],q[5],4)});
+s.innerHTML=h;
+cells.forEach(([x,y,[n,p,u,ic,,,t]])=>b.insertAdjacentHTML('beforeend',`<div class="t" style="left:${x}px;top:${y-4}px;color:${t}"><div class="n"><img src="../tg_icons/ios/png/${ic}.png">${n}</div><div class="c">${p}</div><div class="u">${u}</div></div>`));
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
