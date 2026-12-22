@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#3b2418;background:#f6dcc4}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:56px;font:700 25px I;color:#7a4a32}
+h1{position:absolute;left:60px;top:114px;margin:0;font:900 92px/1 I;letter-spacing:-4px;white-space:nowrap}
+.sub{position:absolute;left:64px;top:218px;font:700 29px/1.3 I;color:#8a5a40}
+.t{position:absolute;width:200px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.n{font:800 20px/1 I;white-space:nowrap;display:flex;align-items:center;gap:6px}.n img{width:24px;height:24px}
+.c{font:900 40px/1 I;letter-spacing:-1.5px;margin-top:8px;white-space:nowrap}.u{font:700 18px/1 I;margin-top:6px;opacity:.85}
+.sg{position:absolute;left:400px;top:1062px;width:520px;text-align:left;font:800 29px/1.2 I;color:#3b2418}.sg span{font:700 23px I;color:#8a5a40}
+.bt{position:absolute;left:0;top:1194px;width:1080px;height:156px;background:#2f4a2c;color:#fff;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px/1.4 I;color:#c3d8b4;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Seshanba, 09:00</div>
+<h1>Tongi gultuvaklar</h1><div class="sub">Har biri — bitta xizmat. Bugun qaysi birini sug'oramiz?</div>
+<div class="sg">Gift, NFT, PUBG UC, Free Fire<br><span>narxi botda</span></div>
+<div class="bt"><div class="ct">Tanlang va oling<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s');
+const XC=[165,415,665,915],ROW=[{top:440,shelf:624},{top:800,shelf:990}];
+// [nom, narx, birlik, ikon, tuvak rangi, soya, matn rangi, o'simlik turi, gul rangi]
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#d9774a','#b45a32','#fff','tulip','#ffd23f'],
+['100 Stars','22 000',"so'm",'ios_093','#f3ead8','#d8c8a8','#3b2418','tulip','#ff6f91'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#8fb39a','#6d937a','#1f3324','monstera',''],
+['Premium 3 oy','190 000',"so'm",'ios_077','#5c86c9','#43689f','#fff','cactus','#ff6f91'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#f2b8c6','#d68fa1','#3b2418','succ',''],
+['Premium 12 oy','400 000',"so'm",'ios_077','#e9b935','#c4951b','#3b2418','monstera',''],
+['Telegram raqam','10 000',"so'm",'ios_044','#ffffff','#d9cfc2','#3b2418','cactus','#ffd23f'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#9a6bcf','#7a4fae','#fff','tulip','#ffffff']];
+let h='';
+// deraza
+h+=`<rect x="140" y="300" width="800" height="660" rx="18" fill="#fff6ea"/><rect x="164" y="324" width="752" height="620" rx="8" fill="#bfe2f5"/>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d8f2"/><stop offset="1" stop-color="#ffe2b8"/></linearGradient>
+<rect x="164" y="324" width="752" height="620" rx="8" fill="url(#sky)"/>
+<circle cx="760" cy="420" r="56" fill="#ffd36b"/><circle cx="760" cy="420" r="92" fill="#ffd36b" opacity=".25"/>
+<ellipse cx="330" cy="400" rx="80" ry="22" fill="#fff" opacity=".8"/><ellipse cx="380" cy="384" rx="50" ry="22" fill="#fff" opacity=".8"/>
+<rect x="528" y="324" width="24" height="620" fill="#fff6ea"/><rect x="164" y="620" width="752" height="20" fill="#fff6ea"/>`;
+const pot=(cx,top,c,d)=>{const H=170,wt=220,wb=168;return `<ellipse cx="${cx+8}" cy="${top+H+6}" rx="${wb/2+12}" ry="10" fill="#3b2418" opacity=".18"/>
+<polygon points="${cx-wt/2+8},${top+34} ${cx+wt/2-8},${top+34} ${cx+wb/2},${top+H} ${cx-wb/2},${top+H}" fill="${c}"/>
+<polygon points="${cx+wt/2-38},${top+34} ${cx+wt/2-8},${top+34} ${cx+wb/2},${top+H} ${cx+wb/2-24},${top+H}" fill="${d}" opacity=".55"/>
+<rect x="${cx-wt/2}" y="${top}" width="${wt}" height="36" rx="8" fill="${d}"/><rect x="${cx-wt/2}" y="${top}" width="${wt}" height="14" rx="7" fill="${c}"/>`};
+const leaf=(x,y,rx,ry,a,c)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" transform="rotate(${a} ${x} ${y})"/>`;
+const plant=(cx,top,k,fc)=>{let g='';const y=top+4;
+ if(k==='tulip'){[[-40,-20],[0,0],[40,20]].forEach(([dx,a],i)=>{const fx=cx+dx,fy=y-110-(i===1?20:0);
+   g+=`<path d="M${cx+dx*0.3},${y} Q${fx},${y-50} ${fx},${fy}" stroke="#3f8a4a" stroke-width="7" fill="none"/>`;
+   g+=leaf(cx+dx*0.5-12,y-30,10,34,-25+a,'#4f9e57');
+   g+=`<path d="M${fx-20},${fy} Q${fx-22},${fy-36} ${fx-10},${fy-40} L${fx},${fy-24} L${fx+10},${fy-40} Q${fx+22},${fy-36} ${fx+20},${fy} Q${fx},${fy+14} ${fx-20},${fy}Z" fill="${fc}"/>`});}
+ if(k==='monstera'){[[-55,-40],[-20,-12],[25,14],[58,40],[0,0]].forEach(([dx,a],i)=>{const lx=cx+dx,ly=y-70-(i===4?50:Math.abs(dx)*0.4);
+   g+=`<path d="M${cx},${y} Q${cx+dx*0.4},${y-40} ${lx},${ly}" stroke="#2f6e3a" stroke-width="5" fill="none"/>`;
+   g+=leaf(lx,ly,30,44,a,i%2?'#2f7d44':'#3c9452')+`<path d="M${lx},${ly-40} L${lx},${ly+40}" stroke="#256236" stroke-width="3" transform="rotate(${a} ${lx} ${ly})"/>`});}
+ if(k==='cactus'){g+=`<rect x="${cx-26}" y="${y-150}" width="52" height="154" rx="26" fill="#4f9e57"/>
+   <path d="M${cx-26},${y-60} h-26 a14 14 0 0 1 -14 -14 v-36 a12 12 0 0 1 24 0 v26 h16" fill="#4f9e57"/>
+   <path d="M${cx+26},${y-80} h26 a14 14 0 0 0 14 -14 v-30 a12 12 0 0 0 -24 0 v20 h-16" fill="#4f9e57"/>
+   <path d="M${cx},${y-140} v130 M${cx-12},${y-130} v116 M${cx+12},${y-130} v116" stroke="#3f8a4a" stroke-width="3"/>
+   <circle cx="${cx}" cy="${y-154}" r="13" fill="${fc}"/><circle cx="${cx}" cy="${y-154}" r="5" fill="#fff" opacity=".7"/>`;}
+ if(k==='succ'){for(let r=0;r<3;r++){const n=7-r,R=64-r*18;for(let i=0;i<n;i++){const a=-90+(i-(n-1)/2)*(150/(n-1||1));const rad=a*Math.PI/180;
+   g+=leaf(cx+Math.cos(rad)*R*0.6,y-10+Math.sin(rad)*R*0.6,13,R*0.45,a+90,['#7fb98a','#93c99c','#a9d6b0'][r])}}}
+ return g};
+const cells=[];Q.forEach((q,i)=>{const r=ROW[Math.floor(i/4)],cx=XC[i%4],top=r.shelf-176;cells.push([cx,top,q]);h+=plant(cx,top,q[7],q[8])+pot(cx,top,q[4],q[5])});
+// tokchalar
+ROW.forEach(r=>{h+=`<rect x="36" y="${r.shelf}" width="1008" height="26" rx="6" fill="#a8683f"/><rect x="36" y="${r.shelf+20}" width="1008" height="12" rx="4" fill="#7e4a2b"/>
+<rect x="110" y="${r.shelf+30}" width="18" height="36" fill="#7e4a2b"/><rect x="952" y="${r.shelf+30}" width="18" height="36" fill="#7e4a2b"/>`});
+// lейка (sug'orgich)
+const lx=190,ly=1100;h+=`<path d="M${lx+60},${ly-20} L${lx+120},${ly-62} L${lx+128},${ly-52} L${lx+72},${ly+6}Z" fill="#43a06a"/>
+<rect x="${lx-70}" y="${ly-40}" width="140" height="100" rx="18" fill="#22b35e"/><path d="M${lx-70},${ly-10} q-50,0 -50,36 q0,30 50,30" stroke="#22b35e" stroke-width="14" fill="none"/>
+<rect x="${lx-70}" y="${ly-48}" width="140" height="18" rx="9" fill="#1b9150"/><ellipse cx="${lx+130}" cy="${ly-58}" rx="10" ry="16" fill="#1b9150" transform="rotate(-40 ${lx+130} ${ly-58})"/>
+<circle cx="${lx+150}" cy="${ly-36}" r="4" fill="#6fb6e6"/><circle cx="${lx+164}" cy="${ly-22}" r="4" fill="#6fb6e6"/><circle cx="${lx+148}" cy="${ly-14}" r="4" fill="#6fb6e6"/>`;
+s.innerHTML=h;
+cells.forEach(([cx,top,[n,p,u,ic,,,t]])=>b.insertAdjacentHTML('beforeend',`<div class="t" style="left:${cx-100}px;top:${top+50}px;color:${t}"><div class="n"><img src="../tg_icons/ios/png/${ic}.png">${n}</div><div class="c">${p}</div><div class="u">${u}</div></div>`));
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
