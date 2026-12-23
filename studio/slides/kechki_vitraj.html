@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I;background:#15131c}
+#b{position:relative;width:1080px;height:1350px;background:radial-gradient(ellipse at 50% 52%,#3b3247 0%,#231e2c 50%,#121017 100%)}
+svg{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:64px;top:66px;padding:10px 22px;border-radius:30px;background:rgba(255,200,110,.15);color:#ffd28a;font:700 26px M}
+h1{position:absolute;left:0;right:0;top:150px;text-align:center;color:#fff;font-weight:900;font-size:90px;letter-spacing:-2px;line-height:1}
+h1 span{color:#ffc65c}
+.sub{position:absolute;left:0;right:0;top:254px;text-align:center;color:#cbc2d8;font-weight:600;font-size:30px}
+.pn{position:absolute;display:flex;align-items:center;gap:18px;padding-left:30px;color:#fff}
+.pn img{width:60px;height:60px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.pn .n{font-weight:700;font-size:24px;line-height:1.1;text-shadow:0 2px 4px rgba(0,0,0,.45)}
+.pn .v{font-weight:900;font-size:40px;letter-spacing:-.5px;line-height:1.05;white-space:nowrap;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+.pn .v small{font-weight:700;font-size:18px;margin-left:6px;opacity:.9}
+.logo{position:absolute;left:480px;top:378px;width:120px;height:120px;border-radius:30px;box-shadow:0 0 40px rgba(255,210,120,.55)}
+.note{position:absolute;left:130px;right:130px;top:1130px;height:62px;border-radius:31px;background:rgba(255,198,92,.12);border:2px solid rgba(255,198,92,.45);display:flex;align-items:center;justify-content:center;gap:12px;color:#ffe0a3;font-weight:700;font-size:26px}
+.note img{width:36px;height:36px}
+.cta{position:absolute;left:64px;right:64px;top:1218px;height:92px;border-radius:24px;background:#f6efe2;display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 34px}
+.cta .t{font-weight:800;font-size:33px;color:#231e2c}
+.cta .bt{height:66px;padding:0 30px;border-radius:18px;background:#2fbf5b;color:#fff;font-weight:800;font-size:28px;display:flex;align-items:center}
+</style></head><body><div id="b">
+<svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Chorshanba · 18:00</div>
+<h1>Kechki <span>vitraj</span></h1>
+<div class="sub">Har bir oyna — bitta xizmat. Narxlar so'mda.</div>
+<img class="logo" src="../../brand/logo.svg">
+<div class="note"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><div class="t">StarsFuelApp — havola bio'da</div><div class="bt">Botni ochish</div></div>
+</div>
+<script>
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#f2a23a','#b85a17'],
+['100 Stars','22 000',"so'm",'ios_093','#e8c33a','#a87a10'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#8b6cf0','#4a2fb0'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#c25ad8','#7a2296'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#e0507a','#981d45'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#3f8fe0','#1a4f9e'],
+['Telegram raqam','10 000',"so'm",'ios_044','#2fb88a','#126e52'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#e2563f','#952414']];
+const b=document.getElementById('b'),s=document.getElementById('s');
+// window: x 140..940, arch top 330, panes 560..1080
+const L=140,R=940,W=800,T0=330,PY=560,PH=130,LW=10;
+let h=`<defs><filter id="gl"><feGaussianBlur stdDeviation="30"/></filter>
+<pattern id="tx" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="3" fill="#fff" opacity=".07"/><circle cx="16" cy="15" r="4" fill="#000" opacity=".06"/></pattern></defs>`;
+// glow behind window
+h+=`<path d="M${L} ${PY} L${L} 520 Q${L} ${T0} 540 ${T0-10} Q${R} ${T0} ${R} 520 L${R} 1090 L${L} 1090Z" fill="#ffb84d" opacity=".22" filter="url(#gl)"/>`;
+// stone frame
+h+=`<path d="M${L-34} 1112 L${L-34} 520 Q${L-34} ${T0-36} 540 ${T0-46} Q${R+34} ${T0-36} ${R+34} 520 L${R+34} 1112Z" fill="#4a4152" stroke="#2a2430" stroke-width="4"/>`;
+for(let y=560;y<1110;y+=62){h+=`<line x1="${L-34}" y1="${y}" x2="${L-2}" y2="${y}" stroke="#2f2936" stroke-width="3"/><line x1="${R+2}" y1="${y}" x2="${R+34}" y2="${y}" stroke="#2f2936" stroke-width="3"/>`}
+// arch glass (top): rays around logo
+const cx=540,cy=438;
+const arch=`M${L} ${PY} L${L} 520 Q${L} ${T0} 540 ${T0-10} Q${R} ${T0} ${R} 520 L${R} ${PY}Z`;
+h+=`<clipPath id="ac"><path d="${arch}"/></clipPath><g clip-path="url(#ac)">`;
+const rc=['#1f3f8a','#2a5bb8','#173070','#2f6ad0'];
+for(let i=0;i<16;i++){const a1=Math.PI*(i/16)*2,a2=Math.PI*((i+1)/16)*2;
+h+=`<path d="M${cx} ${cy} L${cx+700*Math.cos(a1)} ${cy+700*Math.sin(a1)} L${cx+700*Math.cos(a2)} ${cy+700*Math.sin(a2)}Z" fill="${rc[i%4]}" stroke="#141118" stroke-width="${LW}"/>`}
+h+=`<circle cx="${cx}" cy="${cy}" r="92" fill="#f4c04e" stroke="#141118" stroke-width="${LW}"/><circle cx="${cx}" cy="${cy}" r="92" fill="url(#tx)"/>`;
+h+=`<rect x="0" y="0" width="1080" height="1350" fill="url(#tx)"/></g>`;
+h+=`<path d="${arch}" fill="none" stroke="#141118" stroke-width="${LW+4}"/>`;
+// panes
+Q.forEach(([n,p,u,ic,c1,c2],i)=>{const col=i%2,row=i>>1,x=L+col*W/2,y=PY+row*PH;
+h+=`<defs><radialGradient id="g${i}" cx="35%" cy="30%" r="85%"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></radialGradient></defs>`;
+h+=`<rect x="${x}" y="${y}" width="${W/2}" height="${PH}" fill="url(#g${i})"/><rect x="${x}" y="${y}" width="${W/2}" height="${PH}" fill="url(#tx)"/>`;
+h+=`<path d="M${x} ${y+PH} L${x+60} ${y} M${x+W/2-50} ${y+PH} L${x+W/2} ${y+PH-50}" stroke="#141118" stroke-width="4" opacity=".55"/>`;
+h+=`<path d="M${x+16} ${y+14} L${x+150} ${y+14}" stroke="#fff" stroke-width="5" opacity=".22" stroke-linecap="round"/>`;
+h+=`<rect x="${x}" y="${y}" width="${W/2}" height="${PH}" fill="none" stroke="#141118" stroke-width="${LW}"/>`;
+b.insertAdjacentHTML('beforeend',`<div class="pn" style="left:${x+(col?8:12)}px;top:${y}px;width:${W/2-20}px;height:${PH}px"><img src="../tg_icons/ios/png/${ic}.png"><div><div class="n">${n}</div><div class="v">${p}<small>${u}</small></div></div></div>`)});
+h+=`<rect x="${L}" y="${PY}" width="${W}" height="${4*PH}" fill="none" stroke="#141118" stroke-width="${LW+4}"/>`;
+// sill
+h+=`<rect x="${L-60}" y="1090" width="${W+120}" height="22" rx="4" fill="#5a5062" stroke="#2a2430" stroke-width="3"/>`;
+s.innerHTML=h;
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
