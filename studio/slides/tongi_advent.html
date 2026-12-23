@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;font-weight:600;src:url(inter-latin-600-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(inter-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(inter-latin-800-normal.woff2)}
+@font-face{font-family:I;font-weight:900;src:url(inter-latin-900-normal.woff2)}
+body{margin:0}*{box-sizing:border-box}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:I;color:#fff;background:linear-gradient(180deg,#0f2a4a 0%,#173d63 55%,#1d4a72 100%)}
+#s{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;font:800 30px I}.hd img{width:54px}
+.tag{position:absolute;right:64px;top:56px;font:700 25px I;color:#b9d3ee}
+h1{position:absolute;left:60px;top:118px;margin:0;font:900 86px/1 I;letter-spacing:-3.5px;white-space:nowrap}
+h1 span{color:#ffcf5a}
+.sub{position:absolute;left:64px;top:218px;font:700 29px/1.3 I;color:#b9d3ee}
+.box{position:absolute;left:48px;top:288px;width:984px;height:878px;border-radius:26px;background:#b8322f;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 10px #a02826}
+.cell{position:absolute;width:290px;height:262px;perspective:2400px}
+.in{position:absolute;inset:0;border-radius:16px;background:#fff6e6;box-shadow:inset 0 6px 14px rgba(80,30,10,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3a1f14;padding-left:60px;padding-right:6px}
+.n{font:800 21px/1 I;white-space:nowrap;display:flex;align-items:center;gap:8px}.n img{width:30px;height:30px}
+.c{font:900 44px/1 I;letter-spacing:-1.5px;margin-top:12px;white-space:nowrap}.u{font:700 20px/1 I;margin-top:8px;color:#8a5a40}
+.door{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:16px;transform-origin:left center;transform:rotateY(-79deg);box-shadow:4px 0 10px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;font:900 110px/1 I;letter-spacing:-4px}
+.lst .in{background:#173d63;color:#fff}.lst .u{color:#ffcf5a}
+.bt{position:absolute;left:0;top:1194px;width:1080px;height:156px;background:#0b1f38;color:#fff;padding:0 64px;display:flex;align-items:center;justify-content:space-between}
+.ct{font:900 38px/1.1 I;letter-spacing:-1px}.ct span{display:block;font:600 26px/1.4 I;color:#9fbede;letter-spacing:0;margin-top:6px}
+.btn{background:#22b35e;color:#fff;font:900 31px I;padding:27px 36px;border-radius:12px}
+</style></head><body><div id="b"><svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Chorshanba, 09:00</div>
+<h1>Yangi yilgacha <span>9 kun</span></h1><div class="sub">Har kuni bitta eshikcha. Ichida — tayyor narx.</div>
+<div class="box" id="box"></div>
+<div class="bt"><div class="ct">Eshikni oching — botda<span>StarsFuelApp — havola bio'da</span></div><div class="btn">Botga o'tish</div></div></div>
+<script>
+const b=document.getElementById('b'),s=document.getElementById('s'),box=document.getElementById('box');
+// [kun, nom, narx, birlik, ikon, eshik rangi, raqam rangi]
+const Q=[[23,'50 Stars','11 000',"so'm",'ios_093','#2f7d4a','#fff6e6'],
+[24,'100 Stars','22 000',"so'm",'ios_093','#e9b935','#7a1f1c'],
+[25,'Premium 1 oy','45 000','admin orqali','ios_077','#fff6e6','#b8322f'],
+[26,'Premium 3 oy','190 000',"so'm",'ios_077','#1f5a8a','#ffcf5a'],
+[27,'Premium 6 oy','250 000',"so'm",'ios_077','#2f7d4a','#ffcf5a'],
+[28,'Premium 12 oy','400 000',"so'm",'ios_077','#e9b935','#1f5a8a'],
+[29,'Telegram raqam','10 000',"so'm",'ios_044','#fff6e6','#2f7d4a'],
+[30,'MLBB olmos','9 967',"so'mdan",'ios_094','#1f5a8a','#fff6e6'],
+[31,'Gift · NFT · UC · FF','botda','narxi botda','ios_093','#2f7d4a','#ffcf5a']];
+// qor parchalari
+let h='';const R=(a)=>{let x=Math.sin(a*99.7)*43758.5;return x-Math.floor(x)};
+for(let i=0;i<70;i++){const x=i<40?R(i)*1080:900+R(i)*170,y=i<40?R(i+300)*34:96+R(i+300)*170,r=1.5+R(i+600)*3.5;h+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${.25+R(i+900)*.5}"/>`}
+s.innerHTML=h;
+const X0=40,Y0=36,GX=16,GY=22;
+Q.forEach(([d,n,p,u,ic,dc,nc],i)=>{const col=i%3,row=Math.floor(i/3);const x=X0+col*(290+GX),y=Y0+row*(262+GY);
+ const last=i===8;
+ const inner=last?`<div class="n" style="font-size:20px">${n}</div><div class="c" style="font-size:48px;color:#ffcf5a">botda</div><div class="u">narxini ko'ring</div>`
+  :`<div class="n"><img src="../tg_icons/ios/png/${ic}.png">${n}</div><div class="c">${p}</div><div class="u">${u}</div>`;
+ box.insertAdjacentHTML('beforeend',`<div class="cell${last?' lst':''}" style="left:${x}px;top:${y}px"><div class="in">${inner}</div><div class="door" style="background:${dc};color:${nc}">${d}</div></div>`)});
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
