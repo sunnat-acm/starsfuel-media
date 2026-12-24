@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;background:#1f4a44}
+svg{position:absolute;left:0;top:0}
+.hd{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:64px;top:62px;padding:10px 22px;border-radius:30px;background:#f6e7cf;color:#7a3e1c;font:700 26px M}
+h1{position:absolute;left:0;right:0;top:146px;text-align:center;color:#fff3df;font-weight:900;font-size:92px;letter-spacing:-2px;line-height:1}
+h1 span{color:#f2a65a}
+.sub{position:absolute;left:0;right:0;top:252px;text-align:center;color:#bfe0d6;font-weight:600;font-size:30px}
+.ck{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff}
+.ck img{width:50px;height:50px;margin-bottom:4px;filter:drop-shadow(0 2px 3px rgba(60,20,0,.4))}
+.ck .n{font-weight:800;font-size:20px;line-height:1.1;text-shadow:0 2px 3px rgba(70,25,0,.55)}
+.ck .v{font-weight:900;font-size:34px;letter-spacing:-.5px;line-height:1.05;white-space:nowrap;text-shadow:0 2px 4px rgba(70,25,0,.6)}
+.ck .u{font-weight:700;font-size:18px;color:#fff1dc;text-shadow:0 1px 3px rgba(70,25,0,.6)}
+.note{position:absolute;left:130px;right:130px;top:1124px;height:62px;border-radius:31px;background:#f6e7cf;display:flex;align-items:center;justify-content:center;gap:12px;color:#7a3e1c;font-weight:700;font-size:26px}
+.note img{width:36px;height:36px}
+.cta{position:absolute;left:64px;right:64px;top:1214px;height:92px;border-radius:24px;background:#3a1f12;display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 34px}
+.cta .t{font-weight:800;font-size:33px;color:#fff3df}
+.cta .bt{height:66px;padding:0 30px;border-radius:18px;background:#2fbf5b;color:#fff;font-weight:800;font-size:28px;display:flex;align-items:center}
+</style></head><body><div id="b">
+<svg id="s" width="1080" height="1350"></svg>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Payshanba · 18:00</div>
+<h1>Kechki <span>pishiriq</span></h1>
+<div class="sub">Har bir pechenye — bitta xizmat. Narxlar so'mda.</div>
+<div class="note"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><div class="t">StarsFuelApp — havola bio'da</div><div class="bt">Botni ochish</div></div>
+</div>
+<script>
+const Q=[['50 Stars','11 000',"so'm",'ios_093'],['100 Stars','22 000',"so'm",'ios_093'],
+['Premium 1 oy','45 000','admin orqali','ios_077'],['Premium 3 oy','190 000',"so'm",'ios_077'],
+['Premium 6 oy','250 000',"so'm",'ios_077'],['Premium 12 oy','400 000',"so'm",'ios_077'],
+['Telegram raqam','10 000',"so'm",'ios_044'],['MLBB olmos','9 967',"so'mdan",'ios_094']];
+const glaze=['#e8506a','#f2b53a','#7b62e0','#3fa7e0','#e8506a','#2fb88a','#f2b53a','#7b62e0'];
+const b=document.getElementById('b'),s=document.getElementById('s');
+let h=`<defs>
+<radialGradient id="cg" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#d9955a"/><stop offset=".7" stop-color="#b96a35"/><stop offset="1" stop-color="#94501f"/></radialGradient>
+<pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.6" fill="#7a3e1c" opacity=".28"/><circle cx="13" cy="13" r="1.2" fill="#fff" opacity=".12"/></pattern>
+<pattern id="pp" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#f3e6cf"/><path d="M0 40L40 0" stroke="#e6d3b3" stroke-width="2"/></pattern>
+<filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2a1206" flood-opacity=".4"/></filter></defs>`;
+// background small twinkles
+for(let i=0;i<40;i++){const x=(i*137)%1080,y=(i*89)%320+10;h+=`<circle cx="${x}" cy="${y}" r="${1+i%3}" fill="#fff" opacity=".18"/>`}
+// tray
+h+=`<rect x="34" y="318" width="1012" height="776" rx="34" fill="#5b6670" stroke="#39414a" stroke-width="6" filter="url(#sh)"/>`;
+h+=`<rect x="54" y="338" width="972" height="736" rx="22" fill="#77838d"/>`;
+h+=`<rect x="74" y="356" width="932" height="700" rx="8" fill="url(#pp)" transform="rotate(-.6 540 706)"/>`;
+// cookies: scalloped / plain circle
+const C=[165,395,625,855],RY=[520,768],R=110;
+function scallop(cx,cy,r,k){let d='';for(let i=0;i<=k*8;i++){const a=i/(k*8)*Math.PI*2,rr=r+(i%8<4?0:0)+6*Math.cos(a*k);d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(1)+' '+(cy+rr*Math.sin(a)).toFixed(1)}return d+'Z'}
+Q.forEach(([n,p,u,ic],i)=>{const cx=C[i%4],cy=RY[i>>2],sc=(i+(i>>2))%2==0;
+const sh=sc?`<path d="${scallop(cx,cy,R,10)}"`:`<circle cx="${cx}" cy="${cy}" r="${R+2}"`;
+h+=`<g filter="url(#sh)">${sh} fill="url(#cg)"/></g>${sh} fill="url(#dot)"/>`;
+h+=sc?`<path d="${scallop(cx,cy,R-16,10)}" fill="none" stroke="#fff6ea" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>`
+:`<circle cx="${cx}" cy="${cy}" r="${R-14}" fill="none" stroke="#fff6ea" stroke-width="6"/>`;
+// glaze drops
+for(let k=0;k<6;k++){const a=[60,95,125,235,270,305][k]*Math.PI/180;h+=`<circle cx="${cx+(R-14)*Math.cos(a)}" cy="${cy+(R-14)*Math.sin(a)}" r="7" fill="${glaze[i]}" stroke="#fff6ea" stroke-width="2"/>`}
+b.insertAdjacentHTML('beforeend',`<div class="ck" style="left:${cx-88}px;top:${cy-88}px;width:176px;height:176px"><img src="../tg_icons/ios/png/${ic}.png"><div class="n">${n}</div><div class="v">${p}</div><div class="u">${u}</div></div>`)});
+// small star cookies row
+function star(cx,cy,r){let d='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.48:r;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(1)+' '+(cy+rr*Math.sin(a)).toFixed(1)}return d+'Z'}
+[[150,975,52,-8],[330,990,44,12],[750,990,44,-14],[930,975,52,6]].forEach(([x,y,r,rot])=>{
+h+=`<g transform="rotate(${rot} ${x} ${y})"><g filter="url(#sh)"><path d="${star(x,y,r)}" fill="url(#cg)" stroke-linejoin="round" stroke="#b96a35" stroke-width="10"/></g><path d="${star(x,y,r*.62)}" fill="none" stroke="#fff6ea" stroke-width="4" stroke-linejoin="round"/><circle cx="${x}" cy="${y}" r="6" fill="#f2b53a"/></g>`});
+// center logo cookie
+h+=`<g filter="url(#sh)"><circle cx="540" cy="985" r="66" fill="url(#cg)"/></g><circle cx="540" cy="985" r="56" fill="none" stroke="#fff6ea" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"/>`;
+s.innerHTML=h;
+b.insertAdjacentHTML('beforeend',`<img src="../../brand/logo.svg" style="position:absolute;left:500px;top:945px;width:80px;height:80px;border-radius:20px">`);
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)))).then(()=>window.ready=true);
+</script></body></html>
