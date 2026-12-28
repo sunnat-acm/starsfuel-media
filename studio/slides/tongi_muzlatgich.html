@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:#f6e7cf;
+ background-image:linear-gradient(#e9d6b6 2px,transparent 2px),linear-gradient(90deg,#e9d6b6 2px,transparent 2px);background-size:90px 90px}
+.sun{position:absolute;left:-160px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(rgba(255,214,140,.75),rgba(255,214,140,0) 70%)}
+.fr{position:absolute;left:44px;right:44px;top:30px;bottom:0;border-radius:56px 56px 0 0;background:linear-gradient(90deg,#9fd8cb,#b7e6da 45%,#a5dccf);box-shadow:inset -14px 0 0 rgba(0,0,0,.05),0 20px 50px rgba(90,60,20,.25)}
+.seam{position:absolute;left:44px;right:44px;top:1080px;height:8px;background:#7fbfb1}
+.hdl{position:absolute;right:76px;width:26px;border-radius:13px;background:linear-gradient(90deg,#c9ced3,#fff 45%,#a9b0b7);box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.hd{position:absolute;left:96px;top:78px;display:flex;align-items:center;gap:16px;color:#163a36;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:130px;top:88px;padding:10px 22px;border-radius:30px;background:#fff;color:#163a36;font:700 26px M;box-shadow:0 4px 0 #7fbfb1}
+.ttl{position:absolute;left:96px;top:178px;display:flex;gap:6px}
+.L{width:84px;height:104px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:100px;line-height:1;text-shadow:0 5px 0 rgba(0,0,0,.18),0 9px 10px rgba(0,0,0,.15)}
+.sub{position:absolute;left:96px;top:300px;color:#21524b;font-weight:700;font-size:30px}
+.nt{position:absolute;width:212px;height:224px;background:#fffdf6;border-radius:6px;padding:40px 18px 0;box-shadow:0 10px 18px rgba(30,70,60,.25)}
+.nt:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--k);border-radius:6px 6px 0 0;opacity:.9}
+.mg{position:absolute;left:50%;top:-24px;width:52px;height:52px;margin-left:-26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9 0 18%,transparent 19%),var(--k);box-shadow:0 6px 8px rgba(0,0,0,.28)}
+.nt img{width:40px;height:40px;display:block}
+.nt .n{margin-top:8px;font-weight:700;font-size:20px;color:#4b5a57;white-space:nowrap}
+.nt .v{margin-top:6px;font-weight:900;font-size:40px;color:#14302c;letter-spacing:-1.2px;white-space:nowrap;line-height:1}
+.nt .u{margin-top:7px;font-weight:700;font-size:17px;color:#8b9693}
+.note{position:absolute;left:96px;right:150px;top:938px;height:92px;background:#fffdf6;border-radius:6px;display:flex;align-items:center;gap:16px;padding:0 26px;color:#14302c;font-weight:800;font-size:27px;transform:rotate(-1deg);box-shadow:0 10px 18px rgba(30,70,60,.25);background-image:repeating-linear-gradient(#fffdf6 0 44px,#d8ecf0 44px 46px)}
+.note img{width:44px;height:44px}
+.note .mg{left:auto;right:30px;margin:0;--k:#ff6a55}
+.cta{position:absolute;left:96px;right:136px;top:1160px;height:110px;border-radius:26px;background:#163a36;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 34px}
+.cta b{font-weight:800;font-size:31px;color:#fff}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:28px;padding:20px 30px;border-radius:18px}
+</style></head><body><div id="b">
+<div class="sun"></div>
+<div class="fr"></div><div class="seam"></div>
+<div class="hdl" style="top:150px;height:240px"></div><div class="hdl" style="top:1130px;height:170px"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Dushanba · 09:00</div>
+<div class="ttl" id="ttl"></div>
+<div class="sub">Muzlatgichga yopishtirildi: bugungi narxlar</div>
+<div id="nts"></div>
+<div class="note"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda<div class="mg" style="top:22px"></div></div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+const T='ESLATMA',C=['#ff5a4e','#ffb020','#2f7de1','#2fbf71','#a35bf0','#ff6fae','#ff8a1f'];
+document.getElementById('ttl').innerHTML=[...T].map((c,i)=>`<div class="L" style="color:${C[i]};transform:rotate(${[-6,4,-3,5,-5,3,-4][i]}deg) translateY(${[0,6,-2,4,0,7,2][i]}px)">${c}</div>`).join('');
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ffb020'],
+['100 Stars','22 000',"so'm",'ios_093','#ff8a1f'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#a35bf0'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#ff6fae'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#ff5a4e'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#2f7de1'],
+['Telegram raqam','10 000',"so'm",'ios_044','#2fbf71'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#14a3a3']];
+const R=[-3,2,-2,3,2,-3,3,-2];
+document.getElementById('nts').innerHTML=Q.map((q,i)=>{const col=i%4,row=i>>2;
+ return `<div class="nt" style="left:${96+col*222}px;top:${392+row*276}px;--k:${q[4]};transform:rotate(${R[i]}deg)"><div class="mg"></div><img src="../tg_icons/ios/png/${q[3]}.png"><div class="n">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div></div>`}).join('');
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
