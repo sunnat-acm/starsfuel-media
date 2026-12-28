@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:#123a2e;
+ background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 36px,transparent 36px 72px)}
+.glow{position:absolute;left:190px;top:640px;width:700px;height:700px;border-radius:50%;background:radial-gradient(rgba(255,150,60,.42),rgba(255,150,60,0) 68%)}
+.hd{position:absolute;left:60px;top:50px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:36px}
+.hd img{width:60px;height:60px}
+.tag{position:absolute;right:60px;top:60px;padding:10px 22px;border-radius:30px;background:#f2b544;color:#3a1f16;font:700 26px M}
+.ttl{position:absolute;left:60px;top:140px;color:#fff8ea;font-weight:900;font-size:86px;letter-spacing:-2.5px;line-height:1}
+.ttl span{color:#ffb347}
+.sub{position:absolute;left:62px;top:240px;color:#cfe3d9;font-weight:700;font-size:29px}
+/* mantel */
+.mant{position:absolute;left:30px;right:30px;top:318px;height:46px;border-radius:8px;background:linear-gradient(#a8693d,#7b4524);box-shadow:0 14px 22px rgba(0,0,0,.35)}
+.mant:after{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:8px 8px 0 0;background:#c4844f}
+.lights{position:absolute;left:40px;right:40px;top:300px;height:30px}
+.lt{position:absolute;top:4px;width:14px;height:20px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;box-shadow:0 0 14px 4px var(--c);background:var(--c)}
+.wire{position:absolute;left:40px;right:40px;top:296px;height:20px;border-bottom:3px solid #0b241c;border-radius:0 0 50% 50%/0 0 100% 100%}
+/* stockings */
+.st{position:absolute;top:350px;width:230px;height:340px}
+.st svg{position:absolute;left:0;top:0}
+.hook{position:absolute;left:96px;top:-6px;width:22px;height:30px;border:5px solid #f2b544;border-bottom:none;border-radius:12px 12px 0 0}
+.cf{position:absolute;left:12px;top:26px;width:186px;height:118px;border-radius:14px;background:#fff8ea;box-shadow:0 5px 0 rgba(0,0,0,.12);padding:12px 14px 0}
+.cf .r{display:flex;align-items:center;gap:7px;font-weight:700;font-size:18px;color:#5b4a40;white-space:nowrap}
+.cf img{width:28px;height:28px}
+.cf .v{margin-top:6px;font-weight:900;font-size:38px;color:#2a1a12;letter-spacing:-1.3px;line-height:1;white-space:nowrap}
+.cf .u{margin-top:4px;font-weight:700;font-size:16px;color:#9a8a80}
+/* fireplace */
+.fp{position:absolute;left:60px;right:60px;top:364px;height:776px;border-radius:14px 14px 0 0;background:#9b4431;
+ background-image:linear-gradient(#7d3424 3px,transparent 3px),linear-gradient(90deg,#7d3424 3px,transparent 3px);background-size:80px 40px;box-shadow:inset 0 10px 0 rgba(0,0,0,.12)}
+.box{position:absolute;left:375px;top:810px;width:330px;height:330px;border-radius:165px 165px 0 0;background:radial-gradient(circle at 50% 100%,#5a2412,#1b0c07 75%);overflow:hidden;border:10px solid #c9b8a4;border-bottom:none}
+.fl{position:absolute;bottom:40px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%}
+.log{position:absolute;bottom:14px;height:34px;border-radius:17px;background:#5c3420;box-shadow:inset 0 -6px 0 #3c2010}
+.pl{position:absolute;width:250px;height:136px;border-radius:14px;background:linear-gradient(135deg,#f7d27a,#d9a441 55%,#f2c766);box-shadow:0 6px 0 #8a6320,0 12px 18px rgba(0,0,0,.35);padding:14px 18px 0;color:#3a2410}
+.pl:before,.pl:after{content:"";position:absolute;top:12px;width:10px;height:10px;border-radius:50%;background:#8a6320}
+.pl:before{left:10px}.pl:after{right:10px}
+.pl .r{display:flex;align-items:center;gap:8px;font-weight:800;font-size:21px;white-space:nowrap;padding-left:6px}
+.pl img{width:30px;height:30px}
+.pl .v{margin-top:6px;font-weight:900;font-size:44px;letter-spacing:-1.3px;line-height:1;padding-left:6px;white-space:nowrap}
+.pl .u{margin-top:3px;font-weight:700;font-size:16px;color:#6b4a1c;padding-left:6px}
+.hearth{position:absolute;left:30px;right:30px;top:1140px;height:30px;border-radius:6px;background:#c9b8a4;box-shadow:0 8px 14px rgba(0,0,0,.35)}
+.bot{position:absolute;left:60px;right:60px;top:1186px;height:56px;border-radius:14px;border:3px dashed #f2b544;display:flex;align-items:center;justify-content:center;gap:12px;color:#fff8ea;font-weight:800;font-size:25px}
+.bot img{width:34px;height:34px}
+.cta{position:absolute;left:60px;right:60px;top:1258px;height:76px;border-radius:22px;background:#fff8ea;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 30px}
+.cta b{font-weight:800;font-size:29px;color:#123a2e}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:26px;padding:14px 28px;border-radius:16px}
+</style></head><body><div id="b">
+<div class="glow"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Dushanba · 18:00</div>
+<div class="ttl">Kechki kamin <span>yondi</span></div>
+<div class="sub">Paypoqlar osildi — har birida bugungi narx</div>
+<div class="fp"></div>
+<div class="box" id="box"></div>
+<div id="pls"></div>
+<div class="hearth"></div>
+<div class="wire"></div><div class="lights" id="lights"></div>
+<div class="mant"></div>
+<div id="sts"></div>
+<div class="bot"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+const P='M22 0H192V214Q192 226 204 232L214 238Q234 252 228 284Q220 330 176 330H82Q22 330 22 270Z';
+const S=[['50 Stars','11 000',"so'm",'ios_093','#d8382f','#b32620'],
+['100 Stars','22 000',"so'm",'ios_093','#e8a020','#c47f10'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#7b4fd6','#5e36b4'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#2f7de1','#1f5fb4']];
+document.getElementById('sts').innerHTML=S.map((q,i)=>`<div class="st" style="left:${70+i*240}px;transform:rotate(${[-2,1.5,-1.5,2][i]}deg)">
+<svg width="240" height="340" viewBox="0 0 240 340"><defs><pattern id="p${i}" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="${q[4]}"/><rect y="0" width="30" height="8" fill="${q[5]}"/></pattern></defs>
+<path d="${P}" fill="url(#p${i})"/><path d="M150 262Q150 300 186 322Q222 318 228 284Q234 252 214 238L204 232Q180 240 160 250Z" fill="#fff8ea" opacity=".9"/></svg>
+<div class="hook"></div>
+<div class="cf"><div class="r"><img src="../tg_icons/ios/png/${q[3]}.png">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div></div></div>`).join('');
+const L=[['Premium 6 oy','250 000',"so'm",'ios_077'],['Premium 12 oy','400 000',"so'm",'ios_077'],['Telegram raqam','10 000',"so'm",'ios_044'],['MLBB olmos','9 967',"so'mdan",'ios_094']];
+document.getElementById('pls').innerHTML=L.map((q,i)=>`<div class="pl" style="left:${i<2?92:738}px;top:${i%2?990:820}px"><div class="r"><img src="../tg_icons/ios/png/${q[3]}.png">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div></div>`).join('');
+const LC=['#ff5a4e','#ffd24a','#5ad1ff','#7dff8a','#ff8be0'];
+document.getElementById('lights').innerHTML=Array.from({length:25},(_,i)=>`<div class="lt" style="left:${i*41}px;--c:${LC[i%5]};top:${4+Math.round(10*Math.sin(Math.PI*i/24))}px"></div>`).join('');
+document.getElementById('box').innerHTML=
+ `<div class="fl" style="left:60px;width:110px;height:170px;background:#ff7a1a"></div>
+ <div class="fl" style="left:135px;width:120px;height:220px;background:#ff9a1f"></div>
+ <div class="fl" style="left:200px;width:90px;height:150px;background:#ff7a1a"></div>
+ <div class="fl" style="left:110px;width:80px;height:120px;background:#ffd24a"></div>
+ <div class="fl" style="left:165px;width:70px;height:150px;background:#ffe27a"></div>
+ <div class="log" style="left:40px;width:240px;transform:rotate(-6deg)"></div>
+ <div class="log" style="left:50px;width:230px;transform:rotate(7deg)"></div>`;
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
