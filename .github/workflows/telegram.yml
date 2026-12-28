@@ -12,7 +12,7 @@ jobs:
   post:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Navbatdagi postlarni yuborish
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
@@ -29,4 +29,16 @@ jobs:
           git config user.name "starsfuel-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A telegram
-          git diff --cached --quiet || (git commit -m "Telegram: holat" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram: holat"
+          # Shu orada main'ga boshqa commit tushgan bo'lsa, push rad etiladi va
+          # yuborilgan post navbatda qolib, keyingi safar qayta yuboriladi.
+          # Shuning uchun yangilab, bir necha marta qayta urinamiz.
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push rad etildi (urinish $i), yangilab qayta urinamiz"
+            sleep $((i * 5))
+            git pull --rebase --no-edit origin main || { git rebase --abort || true; }
+          done
+          echo "::error::Holatni saqlab bo'lmadi: yuborilgan post navbatda qolgan bo'lishi mumkin"
+          exit 1
