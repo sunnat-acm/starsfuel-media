@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:#c4553f}
+.grass{position:absolute;left:0;right:0;top:0;height:330px;background:repeating-linear-gradient(90deg,#3d8c4c 0 90px,#43974f 90px 180px)}
+.curb{position:absolute;left:0;right:0;top:330px;height:14px;background:#f4f1ea}
+.tr{position:absolute;left:0;right:0;top:344px;bottom:0;background:#c4553f;
+ background-image:radial-gradient(rgba(0,0,0,.08) 1.5px,transparent 2px),radial-gradient(rgba(255,255,255,.06) 1.5px,transparent 2px);background-size:9px 9px,13px 13px}
+.ln{position:absolute;left:0;right:0;height:5px;background:#f4f1ea;opacity:.92}
+.lno{position:absolute;left:18px;color:#f4f1ea;font:900 40px I;opacity:.85}
+.start{position:absolute;left:66px;top:344px;width:12px;bottom:0;background:#f4f1ea}
+.sun{position:absolute;right:-120px;top:-140px;width:520px;height:520px;border-radius:50%;background:radial-gradient(rgba(255,226,150,.8),rgba(255,226,150,0) 68%)}
+.hd{position:absolute;left:96px;top:58px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:70px;top:68px;padding:10px 22px;border-radius:30px;background:#fff;color:#225c30;font:700 26px M}
+.ttl{position:absolute;left:96px;top:146px;color:#fff;font-weight:900;font-size:96px;letter-spacing:-3px;line-height:1;text-shadow:0 6px 0 rgba(0,0,0,.15)}
+.ttl span{color:#ffd23f}
+.sub{position:absolute;left:100px;top:260px;color:#e6f4e4;font-weight:700;font-size:30px}
+.bib{position:absolute;width:214px;height:250px;background:#fbfaf6;border-radius:10px;overflow:hidden;box-shadow:0 12px 18px rgba(60,15,5,.35)}
+.bib .bd{height:54px;background:var(--k);display:flex;align-items:center;gap:8px;padding:0 12px;color:#fff;font-weight:800;font-size:18px;white-space:nowrap}
+.bib .bd img{width:34px;height:34px}
+.bib .v{margin:34px 0 0;text-align:center;font-weight:900;font-size:42px;color:#1b1b1b;letter-spacing:-1.2px;line-height:1;white-space:nowrap}
+.bib .u{text-align:center;margin-top:10px;font-weight:700;font-size:19px;color:#7b7b7b}
+.bib .ft{position:absolute;left:0;right:0;bottom:0;height:34px;background:repeating-linear-gradient(90deg,#1b1b1b 0 14px,#fbfaf6 14px 28px);opacity:.12}
+.pin{position:absolute;width:30px;height:12px;border-radius:6px;border:3px solid #b9bec4;background:linear-gradient(#eef0f2,#c6cbd0)}
+.rib{position:absolute;left:96px;right:70px;top:950px;height:96px;background:#fbfaf6;border-radius:12px;display:flex;align-items:center;gap:18px;padding:0 28px;color:#1b1b1b;font-weight:800;font-size:28px;box-shadow:0 12px 18px rgba(60,15,5,.35);border-left:16px solid #ffd23f}
+.rib img{width:48px;height:48px}
+.cta{position:absolute;left:96px;right:70px;top:1176px;height:112px;border-radius:26px;background:#1f3d27;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 34px}
+.cta b{font-weight:800;font-size:31px;color:#fff}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:28px;padding:20px 30px;border-radius:18px}
+</style></head><body><div id="b">
+<div class="grass"></div><div class="sun"></div><div class="curb"></div><div class="tr"></div>
+<div id="lanes"></div><div class="start"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Seshanba · 09:00</div>
+<div class="ttl">Tongi <span>start</span></div>
+<div class="sub">Ishtirokchi raqamlari = bugungi narxlar</div>
+<div id="bibs"></div>
+<div class="rib"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+let L='';[0,1,2,3,4,5,6].forEach(i=>{const y=344+i*130;L+=`<div class="ln" style="top:${y+125}px"></div>`;if(i<7)L+=`<div class="lno" style="top:${y+40}px">${i+1}</div>`});
+document.getElementById('lanes').innerHTML=L;
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ff9f1c'],
+['100 Stars','22 000',"so'm",'ios_093','#f06a1f'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#8e4ee8'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#e5488f'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#d93a3a'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#2f6fdb'],
+['Telegram raqam','10 000',"so'm",'ios_044','#22a35a'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#139a9a']];
+const R=[-2,1.5,-1,2,1.5,-2,2,-1.5];
+document.getElementById('bibs').innerHTML=Q.map((q,i)=>{const c=i%4,r=i>>2;
+ return `<div style="position:absolute;left:${96+c*230}px;top:${388+r*282}px;width:214px;height:250px;transform:rotate(${R[i]}deg)"><div class="bib" style="--k:${q[4]}"><div class="bd"><img src="../tg_icons/ios/png/${q[3]}.png">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div><div class="ft"></div></div>
+ <div class="pin" style="left:10px;top:60px;transform:rotate(-30deg)"></div><div class="pin" style="right:10px;top:60px;transform:rotate(30deg)"></div>
+ <div class="pin" style="left:10px;bottom:10px;transform:rotate(30deg)"></div><div class="pin" style="right:10px;bottom:10px;transform:rotate(-30deg)"></div></div>`}).join('');
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
