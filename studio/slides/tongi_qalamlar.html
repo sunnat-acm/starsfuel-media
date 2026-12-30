@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:#d9b98c;
+ background-image:radial-gradient(rgba(90,55,20,.10) 1.2px,transparent 1.8px),radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.6px);background-size:7px 7px,11px 11px}
+.glow{position:absolute;left:-200px;top:-260px;width:900px;height:700px;border-radius:50%;background:radial-gradient(rgba(255,240,200,.55),rgba(255,240,200,0) 65%)}
+.hd{position:absolute;left:80px;top:56px;display:flex;align-items:center;gap:16px;color:#3b2412;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:80px;top:68px;padding:10px 22px;border-radius:30px;background:#3b2412;color:#f6e7cf;font:700 26px M}
+.ttl{position:absolute;left:80px;top:148px;color:#2c1a0c;font-weight:900;font-size:90px;letter-spacing:-3px;line-height:1}
+.ttl span{background:linear-gradient(90deg,#e8412c,#ff9f1c,#f2c618,#2fa65a,#2f6fdb,#8e4ee8);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;left:84px;top:256px;color:#5d3c1f;font-weight:700;font-size:30px}
+.tin{position:absolute;left:60px;right:60px;top:320px;height:690px;border-radius:26px;background:linear-gradient(#c9ced4,#9aa1a9);box-shadow:0 18px 30px rgba(60,35,10,.35),inset 0 2px 0 rgba(255,255,255,.6)}
+.tin .in{position:absolute;left:18px;right:18px;top:18px;bottom:18px;border-radius:16px;background:#1f3d6b;box-shadow:inset 0 6px 14px rgba(0,0,0,.45)}
+.tin .lbl{position:absolute;right:34px;top:26px;font:700 20px M;color:#c8d6ee;opacity:.7}
+.p{position:absolute;left:30px;height:66px;filter:drop-shadow(0 6px 5px rgba(0,0,0,.35))}
+.p .wood{position:absolute;left:0;top:0;width:100px;height:66px;background:#f0d3a3;clip-path:polygon(100% 0,100% 100%,0 50%)}
+.p .lead{position:absolute;left:0;top:0;width:100px;height:66px;background:var(--k);clip-path:polygon(0 50%,34% 33%,34% 67%)}
+.p .body{position:absolute;left:100px;top:0;right:0;height:66px;border-radius:0 6px 6px 0;background:linear-gradient(var(--h) 0 30%,var(--k) 30% 72%,var(--d) 72%);display:flex;align-items:center;gap:14px;padding-left:22px;color:#fff;white-space:nowrap}
+.p .body img{width:40px;height:40px}
+.p .n{font-weight:800;font-size:28px;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.p .v{margin-left:auto;margin-right:22px;font-weight:900;font-size:34px;letter-spacing:-.8px;text-shadow:0 2px 0 rgba(0,0,0,.2)}
+.p .v small{font-weight:700;font-size:20px;opacity:.9;margin-left:6px}
+.p .end{position:absolute;right:-26px;top:3px;width:30px;height:60px;border-radius:0 8px 8px 0;background:linear-gradient(#e9e9e9,#9c9c9c);border-left:4px solid #777}
+.rib{position:absolute;left:80px;right:80px;top:1046px;height:96px;background:#fffaf0;border-radius:14px;display:flex;align-items:center;gap:18px;padding:0 28px;color:#2c1a0c;font-weight:800;font-size:28px;border:4px dashed #e8412c}
+.rib img{width:48px;height:48px}
+.cta{position:absolute;left:80px;right:80px;top:1182px;height:112px;border-radius:26px;background:#2c1a0c;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 34px}
+.cta b{font-weight:800;font-size:31px;color:#fff}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:28px;padding:20px 30px;border-radius:18px}
+</style></head><body><div id="b">
+<div class="glow"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Chorshanba · 09:00</div>
+<div class="ttl">Yilni <span>rangli</span> yakunlang</div>
+<div class="sub">Yangi yilgacha 2 kun — har rang o'z narxi bilan</div>
+<div class="tin"><div class="in"></div><div id="ps"></div></div>
+<div class="rib"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ff9f1c'],
+['100 Stars','22 000',"so'm",'ios_093','#e8412c'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#8e4ee8'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#e5488f'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#c9a400'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#2f6fdb'],
+['Telegram raqam','10 000',"so'm",'ios_044','#22a35a'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#139a9a']];
+function sh(h,a){let n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;const f=x=>Math.max(0,Math.min(255,Math.round(x+a)));return `rgb(${f(r)},${f(g)},${f(b)})`}
+const W=[830,800,850,815,840,790,825,810];
+document.getElementById('ps').innerHTML=Q.map((q,i)=>`<div class="p" style="top:${40+i*79}px;width:${W[i]}px;--k:${q[4]};--h:${sh(q[4],40)};--d:${sh(q[4],-35)}"><div class="wood"></div><div class="lead"></div><div class="body"><img src="../tg_icons/ios/png/${q[3]}.png"><span class="n">${q[0]}</span><span class="v">${q[1]}<small>${q[2]}</small></span></div><div class="end"></div></div>`).join('');
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
