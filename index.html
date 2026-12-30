@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O'z videoservisim (HLS)</title>
+<meta name="description" content="Internet tezligiga qarab sifatini o'zi o'zgartiradigan video pleyer. Kompyuter tarmoqlari fani, 3-topshiriq.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="uslub.css?v=1">
+</head>
+<body>
+<main>
+<header>
+<h1>O'z videoservisim</h1>
+<p>Internet tezlashsa yoki sekinlashsa, video sifati o'zi almashadi (HLS)</p>
+</header>
+<p class="xato" id="xato" role="alert" hidden></p>
+<div class="ekran"><video id="video" controls playsinline loop muted></video><span class="belgi" id="belgi" hidden></span></div>
+<div class="panel">
+<div class="sifat" role="group" aria-label="Video sifati" id="sifat"></div>
+<p class="rejim" id="rejim">Avto: sifatni pleyer tanlaydi</p>
+</div>
+<section aria-labelledby="s1">
+<h2 id="s1">Yuklangan qismlar</h2>
+<div class="qismlar" id="qismlar"></div>
+<ul class="izoh"><li class="q0">360p</li><li class="q1">720p</li><li class="q2">1080p</li><li class="yoq">hali yuklanmagan</li></ul>
+</section>
+<div class="ikki">
+<section aria-labelledby="s2">
+<h2 id="s2">Internet tezligi</h2>
+<p class="son"><b id="tezlik">0</b> <span>Mbit/s</span></p>
+<canvas id="grafik" aria-label="O'lchangan tezlik grafigi"></canvas>
+</section>
+<section aria-labelledby="s3">
+<h2 id="s3">So'nggi yuklashlar</h2>
+<table><thead><tr><th>Fayl</th><th>Sifat</th><th>Hajmi</th><th>Vaqti</th></tr></thead><tbody id="jurnal"><tr><td colspan="4">Videoni boshlang</td></tr></tbody></table>
+<p class="bufer">Bufer: <b id="bufer">0</b> s</p>
+</section>
+</div>
+<section aria-labelledby="s4">
+<h2 id="s4">Manifest</h2>
+<div class="tablar" role="group" aria-label="Manifest fayli" id="tablar"></div>
+<ol class="manifest" id="manifest"></ol>
+</section>
+<footer>Kompyuter tarmoqlari, 3-topshiriq. ffmpeg, HLS va hls.js</footer>
+</main>
+<script src="hls.min.js"></script>
+<script src="pleyer.js?v=1"></script>
+</body>
+</html>
