@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:linear-gradient(#070b24 0%,#121a4a 55%,#2a1f5e 78%,#3b2563 100%)}
+.dot{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.6}
+.hills{position:absolute;left:0;right:0;top:1000px;height:60px;background:#0a0d22;clip-path:polygon(0 60%,8% 30%,18% 55%,30% 20%,42% 50%,55% 25%,68% 55%,80% 15%,92% 45%,100% 30%,100% 100%,0 100%)}
+.water{position:absolute;left:0;right:0;top:1058px;bottom:0;background:linear-gradient(#141a44,#0a0d22)}
+.hd{position:absolute;left:80px;top:62px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:70px;top:72px;padding:10px 22px;border-radius:30px;background:#ffd34d;color:#1b1640;font:700 26px M}
+.ttl{position:absolute;left:80px;top:150px;color:#fff;font-weight:900;font-size:96px;letter-spacing:-3px;line-height:1}
+.ttl span{color:#ffd34d}
+.sub{position:absolute;left:84px;top:262px;color:#c9c6f0;font-weight:700;font-size:30px}
+.fw{position:absolute;width:250px;height:250px}
+.ray{position:absolute;left:50%;top:50%;width:6px;height:118px;margin-left:-3px;transform-origin:50% 0;border-radius:3px;background:linear-gradient(transparent 38%,var(--k) 75%,transparent)}
+.spk{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--k);box-shadow:0 0 10px var(--k)}
+.lab{position:absolute;left:40px;top:62px;width:170px;height:126px;background:#fbf6ee;border-radius:20px;text-align:center;padding-top:14px;box-shadow:0 0 0 5px var(--k),0 0 40px var(--k)}
+.lab .n{display:flex;align-items:center;justify-content:center;gap:5px;font-weight:800;font-size:15px;color:#2a2550;white-space:nowrap}
+.lab .n img{width:24px;height:24px}
+.lab .v{margin-top:12px;font-weight:900;font-size:33px;color:#111;letter-spacing:-1px;line-height:1;white-space:nowrap}
+.lab .u{margin-top:8px;font-weight:700;font-size:16px;color:#7a7592}
+.trail{position:absolute;width:3px;border-radius:2px;background:linear-gradient(transparent,rgba(255,220,150,.7))}
+.rib{position:absolute;left:80px;right:70px;top:1088px;height:84px;background:#1b1640;border-radius:16px;display:flex;align-items:center;gap:18px;padding:0 28px;color:#fff;font-weight:800;font-size:28px;outline:4px dashed #ffd34d;outline-offset:6px}
+.rib img{width:46px;height:46px}
+.cta{position:absolute;left:80px;right:70px;top:1210px;height:108px;border-radius:26px;background:#fbf6ee;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 34px}
+.cta b{font-weight:800;font-size:31px;color:#1b1640}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:28px;padding:20px 30px;border-radius:18px}
+</style></head><body><div id="b">
+<div id="sky"></div>
+<div class="hills"></div><div class="water"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Arafa · 18:00</div>
+<div class="ttl">Kechki <span>mushaklar</span></div>
+<div class="sub">Yil oxiri — har chaqnashda bugungi narx</div>
+<div id="fws"></div>
+<div class="rib"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+let s='';for(let i=0;i<90;i++){s+=`<div class="dot" style="left:${(i*137)%1080}px;top:${(i*263)%980}px;opacity:${.2+(i%5)*.12}"></div>`}
+document.getElementById('sky').innerHTML=s;
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ffb340'],
+['100 Stars','22 000',"so'm",'ios_093','#ff6a3d'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#b57bff'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#ff5fa8'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#ff4d5e'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#4da3ff'],
+['Telegram raqam','10 000',"so'm",'ios_044','#3fdc85'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#3fe0e0']];
+document.getElementById('fws').innerHTML=Q.map((q,i)=>{const c=i%4,r=i>>2;
+ const x=40+c*250+(r?0:0), y=r?700:350;
+ let rays='',sp='';for(let k=0;k<16;k++){rays+=`<div class="ray" style="transform:rotate(${k*22.5}deg)"></div>`;
+  const a=(k*22.5+11)*Math.PI/180,d=112;sp+=`<div class="spk" style="left:${125+Math.sin(a)*d-4}px;top:${125+Math.cos(a)*d-4}px"></div>`}
+ const trail=`<div class="trail" style="left:${x+124}px;top:${y+250}px;height:${1000-y-250}px"></div>`;
+ return trail+`<div class="fw" style="--k:${q[4]};left:${x}px;top:${y}px">${rays}${sp}
+ <div class="lab"><div class="n"><img src="../tg_icons/ios/png/${q[3]}.png">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div></div></div>`}).join('');
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
