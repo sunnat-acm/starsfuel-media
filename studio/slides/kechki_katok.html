@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:I;src:url(inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:I}
+#b{position:relative;width:1080px;height:1350px;overflow:hidden;background:linear-gradient(#0b1c3d 0%,#123063 45%,#0e2550 100%)}
+.sn{position:absolute;border-radius:50%;background:#fff}
+.hd{position:absolute;left:70px;top:58px;display:flex;align-items:center;gap:16px;color:#fff;font-weight:800;font-size:38px}
+.hd img{width:64px;height:64px;border-radius:16px}
+.tag{position:absolute;right:70px;top:68px;padding:10px 22px;border-radius:30px;background:#e8f6ff;color:#0b1c3d;font:700 26px M}
+.ttl{position:absolute;left:70px;top:146px;color:#fff;font-weight:900;font-size:92px;letter-spacing:-3px;line-height:1}
+.ttl span{color:#7fd3ff}
+.sub{position:absolute;left:74px;top:254px;color:#b9d3f2;font-weight:700;font-size:30px}
+.rink{position:absolute;left:60px;top:320px;width:960px;height:720px;border-radius:150px;background:radial-gradient(ellipse at 40% 30%,#ffffff 0%,#eef8ff 45%,#d6ecfa 100%);border:14px solid #fff;box-shadow:0 0 0 10px #e0473f,0 0 0 18px #fff,0 30px 60px rgba(0,0,0,.45);overflow:hidden}
+.rink svg{position:absolute;left:0;top:0}
+.pk{position:absolute;width:212px;height:212px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 16px var(--k),0 10px 0 rgba(20,40,80,.18),0 14px 24px rgba(20,40,80,.18);text-align:center;padding-top:30px}
+.pk .ic{width:30px;height:30px;display:block;margin:0 auto}
+.pk .n{margin-top:8px;font-weight:800;font-size:16px;color:#1c2b4a;white-space:nowrap}
+.pk .v{margin-top:8px;font-weight:900;font-size:38px;color:#0b1430;letter-spacing:-1px;line-height:1;white-space:nowrap}
+.pk .u{margin-top:8px;font-weight:700;font-size:17px;color:#6b7a96}
+.rib{position:absolute;left:70px;right:70px;top:1090px;height:84px;background:#e8f6ff;border-radius:16px;display:flex;align-items:center;gap:18px;padding:0 28px;color:#0b1c3d;font-weight:800;font-size:28px;outline:4px dashed #7fd3ff;outline-offset:6px}
+.rib img{width:46px;height:46px}
+.cta{position:absolute;left:70px;right:70px;top:1210px;height:108px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 34px}
+.cta b{font-weight:800;font-size:31px;color:#0b1c3d}
+.cta i{font-style:normal;background:#2fbf71;color:#fff;font-weight:800;font-size:28px;padding:20px 30px;border-radius:18px}
+</style></head><body><div id="b">
+<div id="snow"></div>
+<div class="hd"><img src="../../brand/logo.svg">StarsFuel</div><div class="tag">Shanba · 18:00</div>
+<div class="ttl">Kechki <span>katok</span></div>
+<div class="sub">Dam olish kuni — har shaybada bugungi narx</div>
+<div class="rink"><svg width="932" height="692" viewBox="0 0 932 692">
+ <g fill="none" stroke-linecap="round">
+  <path d="M60 180 C250 40 420 300 620 150 S880 120 900 260" stroke="#c4dff2" stroke-width="5"/>
+  <path d="M40 520 C220 640 380 400 560 560 S820 660 900 470" stroke="#c4dff2" stroke-width="5"/>
+  <path d="M120 360 C300 300 520 420 820 330" stroke="#cfe6f6" stroke-width="4"/>
+ </g>
+ <rect x="300" y="0" width="12" height="692" fill="#3d7fd9" opacity=".55"/>
+ <rect x="620" y="0" width="12" height="692" fill="#3d7fd9" opacity=".55"/>
+ <rect x="462" y="0" width="8" height="692" fill="#e0473f" opacity=".55"/>
+ <circle cx="466" cy="346" r="92" fill="none" stroke="#3d7fd9" stroke-width="5" opacity=".5"/>
+ <rect x="40" y="0" width="5" height="692" fill="#e0473f" opacity=".45"/>
+ <rect x="887" y="0" width="5" height="692" fill="#e0473f" opacity=".45"/>
+</svg><div id="pks"></div></div>
+<div class="rib"><img src="../tg_icons/ios/png/ios_094.png">Gift · NFT · PUBG UC · Free Fire — botda</div>
+<div class="cta"><b>StarsFuelApp — havola bio'da</b><i>Botni ochish</i></div>
+</div><script>
+let s='';for(let i=0;i<70;i++){const z=2+(i%3);s+=`<div class="sn" style="width:${z}px;height:${z}px;left:${(i*151)%1080}px;top:${(i*97)%320}px;opacity:${.25+(i%4)*.15}"></div>`}
+document.getElementById('snow').innerHTML=s;
+const Q=[['50 Stars','11 000',"so'm",'ios_093','#ffb340'],
+['100 Stars','22 000',"so'm",'ios_093','#ff6a3d'],
+['Premium 1 oy','45 000','admin orqali','ios_077','#a06bff'],
+['Premium 3 oy','190 000',"so'm",'ios_077','#ff5fa8'],
+['Premium 6 oy','250 000',"so'm",'ios_077','#e0473f'],
+['Premium 12 oy','400 000',"so'm",'ios_077','#3d7fd9'],
+['Telegram raqam','10 000',"so'm",'ios_044','#2fbf71'],
+['MLBB olmos','9 967',"so'mdan",'ios_094','#19b8c9']];
+document.getElementById('pks').innerHTML=Q.map((q,i)=>{const c=i%4,r=i>>2;
+ const x=20+c*226+(r?0:0), y=r?390:90;
+ return `<div class="pk" style="--k:${q[4]};left:${x}px;top:${y}px"><img class="ic" src="../tg_icons/ios/png/${q[3]}.png"><div class="n">${q[0]}</div><div class="v">${q[1]}</div><div class="u">${q[2]}</div></div>`}).join('');
+Promise.all([document.fonts.ready,...[...document.images].map(im=>im.complete?1:new Promise(z=>im.onload=im.onerror=z))]).then(()=>window.ready=true);
+</script></body></html>
